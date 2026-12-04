@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/images/banner.png" alt="HaqMera AI: voice-first worker-rights assistant in Urdu, Punjabi and English" width="100%">
+
 # حق میرا · HaqMera AI
 
 ### Your wages. Your rights. In your own voice.

@@ -27,7 +27,7 @@ from pathlib import Path
 import httpx
 
 IDENTITY = "https://identitytoolkit.googleapis.com/v1/accounts"
-API = os.environ.get("HAQMERA_API", "https://haqmera-preview.vercel.app").rstrip("/") + "/api/v1"
+API = os.environ.get("HAQMERA_API", "http://localhost:8000").rstrip("/") + "/api/v1"
 MAX_TURNS = 24
 
 ANSWERS = {
