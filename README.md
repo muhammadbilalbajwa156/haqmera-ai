@@ -28,6 +28,17 @@ GDG DevFest Pakistan 2026 Buildathon · Agents of Change
 | --- | --- | --- | --- |
 | <img src="docs/images/ur-11-voice-onboarding.png" width="185" alt="Urdu voice profile setup: the assistant confirms the spoken name and asks the next question"> | <img src="docs/images/en-02-home.png" width="185" alt="Pay dashboard showing received and expected wages"> | <img src="docs/images/pa-03-assistant.png" width="185" alt="Shahmukhi Punjabi assistant with microphone and text controls"> | <img src="docs/images/ur-05-rights.png" width="185" alt="Urdu rights screen with employment and wage topics"> |
 
+## Voice agent: measured improvement
+
+Same 18 spoken and typed questions (Urdu, Punjabi, English) run against the live app before and after the final voice work:
+
+| Measure | Before | After |
+| --- | --- | --- |
+| Typed answers correct | 12 / 18 | 18 / 18 |
+| Live voice answers correct | 13 / 18 | 14 / 18 (fixes for the remaining cases in progress) |
+| Typed replies slower than 2 s | 5 | 1 |
+| Pre-recorded answer clips | 0 | about 1,950 |
+
 ## Quick start
 
 Use Python 3.12, uv, Node.js 22.13+ in the 22.x series, npm and Make. The first install needs network access. With AI disabled (`AI_PROVIDER=disabled`) and `local-dev` storage, you can sign in, enter work and pay, and explore the bundled rights sources without a cloud account. Gemini and cloud speech features require provider setup. [uv](https://docs.astral.sh/uv/) · [Deployment guide](docs/DEPLOY.md) · [Model configuration](docs/MODEL_CONFIGURATION.md)
