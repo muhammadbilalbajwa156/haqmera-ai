@@ -61,7 +61,9 @@ _QUESTION = re.compile(
     r"[?؟]|\b(?:what|which|who|whom|how|when|where|why|can|could|is|are|do|does|tell|explain|show|help|"
     r"kya|kia|kaun|kon|kaise|kesay|kaisay|kitna|kitni|kitne|kinna|kinni|kinne|kab|kadon|kado|kahan|kidhar|kyun|kyon|batao|bataen|batayen|"
     r"bataiye|bata\s+dein|samjhao|dikhao)\b|کیا|کون|کیسے|کیسی|کتنا|کتنی|کتنے|کب|کہاں|کیوں|بتائیں|بتاؤ|بتا|سمجھائیں|دکھائیں|"
-    r"کی اے|کیہڑ|کنا|کنی|کنے|کدوں|کتھے|کیویں|کیوی|دسو|دس|وکھاؤ",
+    r"کی اے|کیہڑ|کنا|کنی|کنے|کدوں|کتھے|کیویں|کیوی|دسو|دس|وکھاؤ|"
+    # Reviewed short requests and speech transcripts whose question words were lost or split.
+    r"^(?:میرا نا(?:ں)? کی ہے|حاضری کی ویلاوا|ری?پورٹ کی میں بناواں|make report)[.!۔]?$",
     re.IGNORECASE,
 )
 _NUMBER = re.compile(r"\d")
@@ -85,7 +87,7 @@ def tokens(text: str) -> list[str]:
 
 
 def is_question(text: str) -> bool:
-    return bool(_QUESTION.search(normalize_text(text)))
+    return bool(_QUESTION.search(" ".join(normalize_text(text).split())))
 
 
 def routing_question(text: str) -> bool:

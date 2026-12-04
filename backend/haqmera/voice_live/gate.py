@@ -317,6 +317,9 @@ class Facts:
             self.grants |= kinds
         if isinstance(say := result.get("say"), str):
             self.say.append(_normalize(say))
+        if name == "answer_app_question":
+            # The echoed question is worker input, so it can't authorize any spoken amounts.
+            result = {key: value for key, value in result.items() if key != "question"}
         self._collect(result)
 
     def _collect(self, value: object) -> None:

@@ -12,6 +12,7 @@ from haqmera.assistant.knowledge import knowledge_base, matching_entry, personal
 from haqmera.assistant.knowledge.entries_live import LAST_PAYMENT, MONTH_ATTENDANCE, MONTH_RECEIVED, TODAY_PAY
 from haqmera.config import Settings
 from haqmera.core.interfaces import Principal
+from haqmera.core.localization import for_speech
 from haqmera.core.orchestrator import build_core
 from haqmera.core.routing import fast_route, route
 from haqmera.runtime.context import RequestExecutionContext
@@ -53,13 +54,13 @@ def context():
     return RequestExecutionContext("test-voice-answer", PRINCIPAL, SETTINGS)
 
 
-async def live_question(worker, language, question):
+def live_tools(worker, language):
     repo, _, core = worker
 
     async def emit(_event):
         pass
 
-    live = LiveTools(
+    return LiveTools(
         SimpleNamespace(repo=repo, settings=SETTINGS, orchestrator=core),
         VoiceLiveSettings(),
         PRINCIPAL,
@@ -69,7 +70,10 @@ async def live_question(worker, language, question):
         emit,
         operation_scope="test",
     )
-    return await live.call("answer_app_question", {"question": question}, "test")
+
+
+async def live_question(worker, language, question):
+    return await live_tools(worker, language).call("answer_app_question", {"question": question}, "test")
 
 
 def payment_record(identifier, work, paid, amount):
@@ -107,6 +111,44 @@ async def test_live_template_amount_passes_the_output_gate(worker):
         assert assess(result["say"].replace("1200.50", "5000"), facts).reason == MONEY
     earned = await live_question(worker, Language.URDU, "میری آج کی دیہاڑی کتنی ہے؟")
     assert earned["say"].startswith("آج کی دیہاڑی ابھی درج نہیں۔")
+
+
+async def test_live_answers_use_and_echo_the_latest_question_in_the_same_session(worker):
+    live = live_tools(worker, Language.PUNJABI)
+    kb = knowledge_base()
+    for turn, (question, expected) in enumerate(
+        [
+            ("What is my agreed wage?", "1400"),
+            ("میرا نا کی ہے", "تہاڈا محفوظ ناں بلال خان اے۔"),
+            ("حاضری کی ویلاوا", kb.by_id["wage.attendance"].say["pa"]),
+            ("ریپورٹ کی میں بناواں", kb.by_id["report.monthly"].say["pa"]),
+        ]
+    ):
+        result = await live.call("answer_app_question", {"question": question}, str(turn))
+        assert result["status"] == "success"
+        assert result["question"] == question
+        assert for_speech(expected) in result["say"]
+
+
+@pytest.mark.parametrize(
+    ("question", "entry_id"),
+    [("How do I make a report?", "report.monthly"), ("How do I make a complaint?", "complaint.how")],
+)
+async def test_live_report_and_complaint_answers_remain_distinct(worker, question, entry_id):
+    result = await live_question(worker, Language.ENGLISH, question)
+    assert result == {
+        "status": "success",
+        "question": question,
+        "say": for_speech(knowledge_base().by_id[entry_id].say["en"]),
+    }
+
+
+def test_live_question_echo_does_not_authorize_its_amounts():
+    facts = Facts()
+    facts.add(
+        "answer_app_question", {"status": "success", "say": "You received 200 rupees.", "question": "Was it 300?"}
+    )
+    assert facts.amounts == {Decimal("200")}
 
 
 async def test_turn_questions_use_ledger_not_a_router(worker):

@@ -623,7 +623,7 @@ function OnboardingForm({
   const [inputError, setInputError] = useState("");
   const review = turn.status === "awaiting_confirmation" && !editing;
   const step = editing ?? turn.step;
-  const amountInput = step === "wage" && !editing;
+  const amountInput = step === "wage";
   const dateInput = step === "start_date" && !editing;
   const editable = editing || ["text", "number", "date", "money"].includes(turn.input_kind);
   const options = editing ? [] : turn.options;

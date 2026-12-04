@@ -5,7 +5,7 @@ from decimal import Decimal
 import pytest
 from fakes import FakeApplier, FakeContext, FakeLLM, FakeRepo
 
-from haqmera.assistant.knowledge import LANGS, answer, knowledge_base
+from haqmera.assistant.knowledge import LANGS, answer, knowledge_base, semantic
 from haqmera.config import Settings
 from haqmera.core.interfaces import Principal
 from haqmera.core.orchestrator import build_core
@@ -49,6 +49,35 @@ def test_clear_questions_are_answered_before_the_model_router(question, entry):
     routed = fast_route(AgentMessageRequest(session_id="s", text=question), question)
     assert routed is not None and routed.primary.intent == Intent.GENERAL_HELP
     assert routed.primary.extracted == {"kb_id": entry}
+
+
+@pytest.mark.parametrize(
+    ("question", "entry_id"),
+    [
+        ("میرا نا کی ہے", "mine.name"),
+        ("میرا ناں کی اے", "mine.name"),
+        ("حاضری کی ویلاوا", "wage.attendance"),
+        ("ریپورٹ کی میں بناواں", "report.monthly"),
+        ("رپورٹ کی میں بناواں", "report.monthly"),
+        ("ریپورٹ کیویں بناواں", "report.monthly"),
+        ("How do I make a report?", "report.monthly"),
+        ("how can I make a report", "report.monthly"),
+        ("make report", "report.monthly"),
+    ],
+)
+async def test_voice_transcripts_resolve_before_a_model_or_embedding(question, entry_id, monkeypatch):
+    async def unexpected_embedding(*args, **kwargs):
+        pytest.fail("a reviewed match should not need an embedding")
+
+    monkeypatch.setattr(semantic, "embed_query", unexpected_embedding)
+    found = answer(KB, question, "en")
+    assert found is not None and found.entry_id == entry_id
+    routed = fast_route(AgentMessageRequest(session_id="s", text=question), question)
+    assert routed is not None and routed.primary.intent == Intent.GENERAL_HELP
+    assert routed.primary.extracted == {"kb_id": entry_id}
+    assert await semantic.rank_matches(KB, question) == [(entry_id, 1.0)]
+    assert await semantic.smart_pick(None, KB, question) == entry_id
+    assert await semantic.smart_pick(None, KB, question, ranked=[("complaint.how", 0.99)]) == entry_id
 
 
 @pytest.mark.parametrize(

@@ -100,14 +100,15 @@ _SPECS = {
         RightsArgs,
         "Find verified labour-rights information for the worker's question. Omit names and contact details.",
     ),
-    "start_complaint_review": (Empty, "Explain how to review a potential complaint in the app."),
+    "start_complaint_review": (Empty, "Use when the worker asks to prepare or review a complaint in the app."),
     "answer_app_question": (
         AppQuestionArgs,
         "Answer any question about the HaqMera app (how to use a screen or button, login, voice, privacy, settings) "
         "or about the worker's own saved details (name, city, job, agreed wage, hours, pay day, employer). "
         "Also use for today's recorded pay, this month's pay received, outstanding pay or workdays, "
         "and the last payment amount and date. "
-        "Pass the worker's question as spoken. Say the returned `say` text as it is.",
+        "Use for making or downloading a report too. Call afresh each turn with the worker's latest words "
+        "verbatim. The response echoes `question`. Speak `say` only when it answers the current question.",
     ),
     TOOL_NAME: (LibraryToolArgs, TOOL_DESCRIPTION),
 }
@@ -269,7 +270,8 @@ class LiveTools:
                 }
             return {"status": "success", "summary": ledger.model_dump(mode="json", include=fields)}
         if name == "answer_app_question":
-            return await self._app_question(args.question, ctx)
+            result = await self._app_question(args.question, ctx)
+            return {**result, "question": args.question}
         if name == "get_case_status":
             result = await self._message(
                 ctx, action=Intent.COMPLAINT_TRACKING, action_payload={"case_id": args.case_id} if args.case_id else {}

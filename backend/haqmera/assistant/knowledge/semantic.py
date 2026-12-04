@@ -143,11 +143,20 @@ async def embed_query(
 async def rank_matches(
     kb: KnowledgeBase, text: str, *, settings: Settings | None = None, ctx: ExecutionContext | None = None
 ) -> list[tuple[str, float]]:
-    if not text.strip() or legal(text) or (settings is not None and settings.ai_provider != AIProvider.VERTEX):
+    if not text.strip() or legal(text):
+        return []
+    if entry_id := _exact_entry_id(kb, text):
+        return [(entry_id, 1.0)]
+    if settings is not None and settings.ai_provider != AIProvider.VERTEX:
         return []
     index = semantic_index(kb)
     query = await embed_query(text, settings=settings, ctx=ctx) if index is not None else None
     return index.nearest(query) if index is not None and query is not None else []
+
+
+def _exact_entry_id(kb: KnowledgeBase, text: str) -> str | None:
+    match = kb.fast_match(text)
+    return match.entry.id if match is not None and match.score == 1.0 else None
 
 
 def clear_match(found: list[tuple[str, float]]) -> str | None:
@@ -169,6 +178,8 @@ async def smart_pick(
     """The bank entry that answers ``text``, or None. Rights and law questions are left to the Rights agent."""
     if not text.strip() or legal(text):
         return None
+    if ranked is not None and (entry_id := _exact_entry_id(kb, text)):
+        return entry_id
     found = await rank_matches(kb, text, settings=settings, ctx=ctx) if ranked is None else ranked
     if not found:
         # No usable similarity ranking: asking a model to choose among the whole catalogue is slow and often times
