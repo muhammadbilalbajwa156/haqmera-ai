@@ -35,7 +35,7 @@ Same 18 spoken and typed questions (Urdu, Punjabi, English) run against the live
 | Measure | Before | After |
 | --- | --- | --- |
 | Typed answers correct | 12 / 18 | 18 / 18 |
-| Live voice answers correct | 13 / 18 | 14 / 18 (all 6 English correct; misses are Punjabi speech-recognition cases) |
+| Live voice answers correct | 13 / 18 | 14 / 18 (all 6 English correct; misses: 3 Punjabi, 1 Urdu) |
 | Typed replies slower than 2 s | 5 | 1 |
 | Pre-recorded answer clips | 0 | about 1,950 |
 
