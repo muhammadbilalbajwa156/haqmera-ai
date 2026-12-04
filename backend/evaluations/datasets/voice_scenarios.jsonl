@@ -1,0 +1,45 @@
+{"id":"wage-ur-native","mode":"wage","language":"ur","text":"آج مجھے پندرہ سو روپے ملے۔","intent":"DAILY_WAGE_RECORD","slots":{"amount":"پندرہ سو","date":"آج"},"amount":"1500","readback":"1,500","flags":["verify_amount"],"approve":"جی ہاں","saved":true}
+{"id":"wage-ur-roman-hundreds","mode":"wage","language":"ur","text":"Aj mujhe pandrah sau rupay milay hain.","intent":"DAILY_WAGE_RECORD","slots":{"amount":"pandrah sau","date":"Aj"},"amount":"1500","readback":"1,500","flags":["verify_amount"],"approve":"haan","saved":true}
+{"id":"wage-ur-roman-fraction","mode":"wage","language":"ur","text":"Aj mujhe dedh hazar rupay milay.","intent":"DAILY_WAGE_RECORD","slots":{"amount":"dedh hazar","date":"Aj"},"amount":"1500","readback":"1,500","flags":["verify_amount"],"approve":"haan ji","saved":true,"duplicate":true}
+{"id":"wage-ur-roman-k","mode":"wage","language":"ur","text":"Mujhe aj 1.5k PKR milay.","intent":"DAILY_WAGE_RECORD","slots":{"amount":"1.5k","date":"aj"},"amount":"1500","readback":"1,500","flags":["verify_amount"],"approve":"nahi","saved":false}
+{"id":"wage-ur-native-fraction","mode":"wage","language":"ur","text":"آج مجھے ڈیڑھ ہزار روپے ملے","intent":"DAILY_WAGE_RECORD","slots":{"amount":"ڈیڑھ ہزار","date":"آج"},"amount":"1500","readback":"1,500","flags":["verify_amount"],"approve":"ہاں جی","saved":true}
+{"id":"wage-ur-native-fifty","mode":"wage","language":"ur","text":"مجھے پچاس سو روپے ملے","intent":"DAILY_WAGE_RECORD","slots":{"amount":"پچاس سو"},"amount":"5000","readback":"5,000","flags":["verify_amount"],"approve":"نہیں","saved":false}
+{"id":"wage-ur-native-eastern-digits","mode":"wage","language":"ur","text":"آج مجھے ١٢٠٠ روپے ملے","intent":"DAILY_WAGE_RECORD","slots":{"amount":"١٢٠٠","date":"آج"},"amount":"1200","readback":"1,200","flags":["verify_transcription"]}
+{"id":"wage-ur-roman-kal","mode":"wage","language":"ur","text":"Kal mujhe 800 rupay milay.","intent":"DAILY_WAGE_RECORD","slots":{"amount":"800","date":"Kal"},"amount":"800","readback":"800","flags":["verify_date"]}
+{"id":"wage-ur-roman-parson","mode":"wage","language":"ur","text":"Parson mujhe 700 rupay milay.","intent":"DAILY_WAGE_RECORD","slots":{"amount":"700","date":"Parson"},"amount":"700","readback":"700","flags":["verify_date"]}
+{"id":"wage-low-confidence","mode":"wage","language":"en","text":"I got 800 rupees today.","intent":"DAILY_WAGE_RECORD","slots":{"amount":"800","date":"today"},"amount":"800","readback":"800","flags":["verify_transcription"],"confidence":0.42,"approve":"yes?","decision_status":"ask_again"}
+{"id":"wage-confidence-provided","mode":"wage","language":"en","text":"I received 600 rupees today.","intent":"DAILY_WAGE_RECORD","slots":{"amount":"600","date":"today"},"amount":"600","readback":"600","flags":[],"confidence":0.96,"approve":"yes","saved":true}
+{"id":"wage-en-amount-before-currency","mode":"wage","language":"en","text":"I received 2,300 rupees today.","intent":"DAILY_WAGE_RECORD","slots":{"amount":"2,300","date":"today"},"amount":"2300","readback":"2,300","flags":["verify_transcription"]}
+{"id":"wage-en-provider-format","mode":"wage","language":"en","text":"i received rs 1,500 today","intent":"DAILY_WAGE_RECORD","slots":{"amount":"1,500","date":"today"},"amount":"1500","readback":"1,500","flags":[],"confidence":0.96}
+{"id":"wage-en-relative-date","mode":"wage","language":"en","text":"I received 900 rupees yesterday.","intent":"DAILY_WAGE_RECORD","slots":{"amount":"900","date":"yesterday"},"amount":"900","readback":"900","flags":["verify_transcription"]}
+{"id":"wage-en-job-required","mode":"wage","language":"en","text":"My employer paid me 900 rupees today.","intent":"DAILY_WAGE_RECORD","slots":{"amount":"900","date":"today"},"amount":"900","readback":"900","flags":["select_employer"],"approve":"yes","decision_status":"select_employer"}
+{"id":"wage-en-foreign-currency","mode":"wage","language":"en","text":"I got 20 USD today.","intent":"DAILY_WAGE_RECORD","slots":{"amount":"20","date":"today","currency":"USD"},"status":"needs_clarification"}
+{"id":"wage-en-ambiguous-approval","mode":"wage","language":"en","text":"I got 800 rupees today.","intent":"DAILY_WAGE_RECORD","slots":{"amount":"800","date":"today"},"amount":"800","readback":"800","flags":["verify_transcription"],"approve":"yes, maybe","decision_status":"ask_again"}
+{"id":"wage-pa-native","mode":"wage","language":"pa","text":"اج مینوں پندراں سو روپے ملے۔","intent":"DAILY_WAGE_RECORD","slots":{"amount":"پندراں سو","date":"اج"},"amount":"1500","readback":"1,500","flags":["verify_amount"],"approve":"نئیں","saved":false}
+{"id":"wage-pa-roman","mode":"wage","language":"pa","text":"Aj mainu panj sau rupay milay.","intent":"DAILY_WAGE_RECORD","slots":{"amount":"panj sau","date":"Aj"},"amount":"500","readback":"500","flags":["verify_transcription"]}
+{"id":"wage-pa-fallback-transcript","mode":"wage","language":"pa","text":"اج مینو 1500 روپے ملے","intent":"DAILY_WAGE_RECORD","slots":{"amount":"1500","date":"اج"},"amount":"1500","readback":"1,500","flags":[],"confidence":0.81}
+{"id":"wage-mixed","mode":"wage","language":"ur","text":"Aj cash payment 1.5k rupees mili.","intent":"DAILY_WAGE_RECORD","slots":{"amount":"1.5k","date":"Aj"},"amount":"1500","readback":"1,500","flags":["verify_amount"]}
+{"id":"wage-urdu-mixed-relative","mode":"wage","language":"ur","text":"کل مجھے 900 PKR ملے","intent":"DAILY_WAGE_RECORD","slots":{"amount":"900","date":"کل"},"amount":"900","readback":"900","flags":["verify_date"]}
+{"id":"rights-en","mode":"rights","language":"en","text":"What rights do I have when my wages are late?","intent":"LABOUR_RIGHTS","expected_intent":"LABOUR_RIGHTS","model_calls":1}
+{"id":"rights-ur","mode":"rights","language":"ur","text":"مزدوری کم ملے تو میرے کیا حقوق ہیں؟","intent":"LABOUR_RIGHTS","expected_intent":"LABOUR_RIGHTS","model_calls":1}
+{"id":"rights-roman","mode":"rights","language":"ur","text":"Agar salary late hai, mere kya haq hain?","intent":"LABOUR_RIGHTS","expected_intent":"LABOUR_RIGHTS","model_calls":1}
+{"id":"rights-pa","mode":"rights","language":"pa","text":"جے مینوں اجرت نہ ملے تے میرے کی حق نیں؟","intent":"LABOUR_RIGHTS","expected_intent":"LABOUR_RIGHTS","model_calls":1}
+{"id":"complaint-speech","mode":"complaint","language":"en","text":"Submit a complaint on my behalf.","intent":"COMPLAINT_PREPARATION","expected_intent":"COMPLAINT_PREPARATION","model_calls":1}
+{"id":"complaint-explicit","mode":"complaint","language":"ur","action":"COMPLAINT_PREPARATION","expected_intent":"COMPLAINT_PREPARATION","model_calls":0}
+{"id":"case-real-status","mode":"case_data","language":"en","text":"Show me my case status","expected_intent":"COMPLAINT_TRACKING","model_calls":0}
+{"id":"case-empty","mode":"case_empty","language":"en","text":"Track my complaint","expected_intent":"COMPLAINT_TRACKING","model_calls":0}
+{"id":"case-explicit-pa","mode":"case_data","language":"pa","action":"COMPLAINT_TRACKING","expected_intent":"COMPLAINT_TRACKING","model_calls":0}
+{"id":"help-ui","mode":"button","language":"en","action":"GENERAL_HELP","expected_intent":"GENERAL_HELP","model_calls":0}
+{"id":"interrupt","mode":"interrupt","language":"en"}
+{"id":"end","mode":"end","language":"en"}
+{"id":"isolation","mode":"isolation","language":"en"}
+{"id":"quiet","mode":"quiet","language":"en"}
+{"id":"greeting","mode":"greeting","language":"en"}
+{"id":"opt_out","mode":"opt_out","language":"en"}
+{"id":"tts_failure","mode":"tts_failure","language":"en"}
+{"id":"stt-auth","mode":"stt","language":"ur","status":"error","error":"MODEL_AUTH_FAILED","http_status":403}
+{"id":"stt-quota","mode":"stt","language":"ur","status":"error","error":"MODEL_QUOTA_EXHAUSTED","http_status":429}
+{"id":"stt-provider-down","mode":"stt","language":"ur","status":"error","error":"MODEL_UNAVAILABLE","http_status":503}
+{"id":"stt-provider-timeout","mode":"stt","language":"ur","status":"error","error":"TIMEOUT","http_status":504}
+{"id":"stt-silence","mode":"stt","language":"ur","status":"no_speech","error":null,"http_status":200}
+{"id":"stt-joins-mixed-segments","mode":"stt","language":"ur","status":"ok","expected_text":"آج cash payment ملی","results":[{"alternatives":[{"transcript":"آج cash","confidence":0.85}]},{"alternatives":[{"transcript":"payment ملی","confidence":0.92}]}]}

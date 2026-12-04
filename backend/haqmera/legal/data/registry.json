@@ -1,0 +1,1472 @@
+{
+  "sources": [
+    {
+      "source_id": "pk-constitution",
+      "title": "The Constitution of the Islamic Republic of Pakistan",
+      "issuing_authority": "National Assembly of Pakistan",
+      "jurisdiction": "federal",
+      "category": "statute",
+      "official_url": "https://portal.mohr.gov.pk/wp-content/uploads/2020/11/constitution_of_pakistan.pdf",
+      "effective_date": "1985-12-30",
+      "version_note": "Ministry of Human Rights copy marked Last Amended on 2017-03-31. Registry excerpts are confined to Article 11.",
+      "last_verified": "2026-11-30",
+      "verification_status": "verified",
+      "verification_note": "Fetched the Ministry PDF and cross-checked the Article 11 wording with the National Assembly Fourteenth Edition. The recorded effective date is the restoration of these provisions printed in the editions.",
+      "content_sha256": "41e534f13881dfe126f4e66d67256bc7466a747ec049d795e10823fbf0f3566b"
+    },
+    {
+      "source_id": "pk-workplace-harassment-2010",
+      "title": "The Protection Against Harassment of Women at the Workplace Act, 2010",
+      "issuing_authority": "Senate Secretariat",
+      "jurisdiction": "federal",
+      "category": "statute",
+      "official_url": "https://fospah.gov.pk/SiteImage/Misc/PAHAW%202010.pdf",
+      "publication_date": "2010-03-11",
+      "effective_date": "2010-03-09",
+      "effective_to": "2022-01-20",
+      "version_note": "Original text, Act IV of 2010. The cited wording was amended by Act V of 2022.",
+      "last_verified": "2026-11-30",
+      "verification_status": "superseded",
+      "verification_note": "Checked the printed assent date and immediate commencement in the FOSPAH copies. The federal General Clauses Act ties commencement to assent when no specific day is given.",
+      "content_sha256": "dfea93b3759f6b94242e75935f23d83a64cfcacf9855382fae1f208520361d5f"
+    },
+    {
+      "source_id": "pk-workplace-harassment-2022",
+      "title": "The Protection Against Harassment of Women at the Workplace Act, 2010 (amended)",
+      "issuing_authority": "Parliament of Pakistan",
+      "jurisdiction": "federal",
+      "category": "statute",
+      "official_url": "https://fospah.gov.pk/SiteImage/Misc/PAHAW_amend_2022.pdf",
+      "publication_date": "2010-03-11",
+      "effective_date": "2022-01-21",
+      "version_note": "Act IV of 2010 as amended by Act V of 2022. Effective date refers to the reviewed amended text.",
+      "last_verified": "2026-11-30",
+      "verification_status": "verified",
+      "verification_note": "Fetched the Federal Ombudsperson's consolidation and cross-checked the gazetted amendment. Its printed assent date is used for immediate commencement under the federal General Clauses Act.",
+      "content_sha256": "a85b4aebc9f5a31fb9a5a612b251700192f716b129fc5c1643103b411a7a503a"
+    },
+    {
+      "source_id": "pk-harassment-gazette-amendment",
+      "title": "The Protection against Harassment of women at the Workplace (Amendment) Act, 2022",
+      "issuing_authority": "National Assembly Secretariat",
+      "jurisdiction": "federal",
+      "category": "statute",
+      "official_url": "https://portal.mohr.gov.pk/wp-content/uploads/2022/02/Women-H_-Work_-Act-2022-Amendment.pdf",
+      "publication_date": "2022-01-25",
+      "effective_date": "2022-01-21",
+      "version_note": "Act V of 2022, Gazette of Pakistan Extraordinary.",
+      "last_verified": "2026-11-30",
+      "verification_status": "verified",
+      "verification_note": "Fetched the Ministry's Gazette PDF and checked its printed assent date and immediate commencement wording.",
+      "content_sha256": "1aa0a38a659d1ee9046f8de47114e5edf1ce158a07d6b48fa514d020d891c95b"
+    },
+    {
+      "source_id": "pb-harassment-act",
+      "title": "The Protection Against Harassment of Women at the Workplace Act, 2010 (Punjab text)",
+      "issuing_authority": "Parliament of Pakistan and Provincial Assembly of the Punjab",
+      "jurisdiction": "punjab",
+      "category": "statute",
+      "official_url": "https://wdd.punjab.gov.pk/system/files/Ombudsperson%20office.pdf",
+      "publication_date": "2010-03-11",
+      "version_note": "Punjab consolidation enclosed by the Office of the Ombudsperson; footnotes reflect the Punjab amendment (III of 2013). Publication date is the original act date.",
+      "last_verified": "2026-11-30",
+      "verification_status": "verified",
+      "verification_note": "Checked the Office of the Ombudsperson text hosted by WDD and corroborated the complaint route against WDD's public FAQ. The date on which the Punjab amendments took effect is not printed in the enclosing note.",
+      "content_sha256": "c012a3421543373cd5b5130c8bd8de51dd5d3f9350397038368d12dc9c1672c8"
+    },
+    {
+      "source_id": "pb-harassment-rules",
+      "title": "The Protection Against Harassment of Women at the Workplace Rules, 2013",
+      "issuing_authority": "Government of the Punjab",
+      "jurisdiction": "punjab",
+      "category": "rules",
+      "official_url": "https://wdd.punjab.gov.pk/system/files/Ombudsperson%20office.pdf",
+      "effective_date": "2013-12-30",
+      "version_note": "Rules enclosed with the Office of the Ombudsperson letter dated 18 September 2014.",
+      "last_verified": "2026-11-30",
+      "verification_status": "verified",
+      "verification_note": "Fetched the official WDD packet. Its annexure prints the date the rules were enforced in Punjab. Checked the rule on the complaint route against the WDD FAQ.",
+      "content_sha256": "c012a3421543373cd5b5130c8bd8de51dd5d3f9350397038368d12dc9c1672c8"
+    },
+    {
+      "source_id": "pb-domestic-workers-2019",
+      "title": "Punjab Domestic Workers Act, 2019",
+      "issuing_authority": "Provincial Assembly of the Punjab",
+      "jurisdiction": "punjab",
+      "category": "statute",
+      "official_url": "https://wdd.punjab.gov.pk/system/files/the-punjab-domestic-workers-act-2018-docx-pdf_2.pdf",
+      "publication_date": "2019-01-25",
+      "effective_date": "2019-01-25",
+      "version_note": "Act II of 2019. Historical assessment coverage through 2025-12-31 pending verification of the 2026 Labour Code transition.",
+      "last_verified": "2026-11-30",
+      "verification_status": "verified",
+      "verification_note": "Fetched the official WDD copy via its Governing Laws page. Verified Gazette date and immediate commencement. The registry date limit is a review cutoff, not an expiry date.",
+      "content_sha256": "3dfdb9cbc80c067be6ec4779004fd1767565731490066ccaa2e1130225273f2c"
+    },
+    {
+      "source_id": "pb-police-directory",
+      "title": "Emergency Help Directory",
+      "issuing_authority": "Capital City Police Lahore",
+      "jurisdiction": "punjab",
+      "category": "authority_page",
+      "official_url": "https://lahorepolice.punjab.gov.pk/index.php/emergency-help-directory",
+      "last_verified": "2026-11-30",
+      "verification_status": "verified",
+      "verification_note": "Fetched the official police directory and checked the listed Punjab Police emergency number.",
+      "content_sha256": "6cbe711b95266610a5a07af341fb42fa45fa26ca3ac7b04eaecc4f15cf20c2bb"
+    },
+    {
+      "source_id": "pb-rescue",
+      "title": "Emergency Services Department (Rescue 1122) - Official Website",
+      "issuing_authority": "Emergency Services Department, Government of the Punjab",
+      "jurisdiction": "punjab",
+      "category": "authority_page",
+      "official_url": "https://www.rescue.gov.pk/",
+      "last_verified": "2026-11-30",
+      "verification_status": "verified",
+      "verification_note": "Fetched the service homepage and cross-checked the emergency number against the official police directory.",
+      "content_sha256": "e5a2e5d72134aad4ba6ce3795103d3ac2b9fb4433112d5f20532ef0e3f6e77cd"
+    },
+    {
+      "source_id": "pb-wdd-faq",
+      "title": "Frequently Asked Questions",
+      "issuing_authority": "Women Development Department, Government of the Punjab",
+      "jurisdiction": "punjab",
+      "category": "authority_page",
+      "official_url": "https://wdd.punjab.gov.pk/faq",
+      "last_verified": "2026-11-30",
+      "verification_status": "verified",
+      "verification_note": "Fetched the official FAQ and checked the Ombudsperson referral. Cross-checked the women's helpline against WDD's FY 2025–26 annual report.",
+      "content_sha256": "70d9542ef4e05367f8ccc70f8f7ee87a03f1652a1fdd5e018b40fe07f1d7b1cc"
+    },
+    {
+      "source_id": "pk-fospah-contact",
+      "title": "Federal Ombudsperson Secretariat for Protection Against Harassment",
+      "issuing_authority": "Federal Ombudsperson Secretariat for Protection Against Harassment",
+      "jurisdiction": "federal",
+      "category": "authority_page",
+      "official_url": "https://fospah.gov.pk/Detail/ZTRhMjVhYTgtODY0MC00NzQ0LWFkNTctNWUyZWVhMWNmYmNm",
+      "last_verified": "2026-11-30",
+      "verification_status": "verified",
+      "verification_note": "Fetched the official Code of Conduct and contact page. The linked online portal could not be verified over TLS, so it is omitted from the referral.",
+      "content_sha256": "8f3c3274587638ff077000c38eedd790b47e0bd7563f5183cb16e8dc09146382"
+    },
+    {
+      "source_id": "pb-payment-wages",
+      "title": "The Payment of Wages Act, 1936",
+      "issuing_authority": "Governor General",
+      "jurisdiction": "punjab",
+      "category": "statute",
+      "official_url": "https://punjablaws.gov.pk/laws/45a.html",
+      "verification_status": "verified",
+      "verification_note": "Official document supplied by the project owner (downloaded from Punjab Laws Online) on 2026-12-01; hash recorded; online re-fetch blocked by network",
+      "last_verified": "2026-12-01",
+      "content_sha256": "32dfbf27b7483149db3a012b63569f5a9d8d1612b1b7a3d9e538627870372b51",
+      "publication_date": "1936-05-02",
+      "effective_date": "1937-03-28",
+      "version_note": "Act IV of 1936, official Punjab consolidation including the 2014 amendments published 19 March 2014. Dates are the original publication and commencement printed in footnotes 1 and 4. The Labour Code repeal depends on an unverified commencement notice."
+    },
+    {
+      "source_id": "pb-factories",
+      "title": "The Factories Act, 1934 (Punjab text)",
+      "issuing_authority": "Government of the Punjab",
+      "jurisdiction": "punjab",
+      "category": "statute",
+      "official_url": "https://punjablaws.gov.pk/laws/168a.html",
+      "verification_status": "unverified",
+      "verification_note": "Linked by the official District Government Multan legal framework index. Punjab Laws Online did not return the official text and current applicability across the 2026 Labour Code transition could not be confirmed."
+    },
+    {
+      "source_id": "pb-shops",
+      "title": "The Punjab Shops and Establishments Ordinance, 1969",
+      "issuing_authority": "Government of the Punjab",
+      "jurisdiction": "punjab",
+      "category": "statute",
+      "official_url": "https://punjablaws.gov.pk/laws/230.html",
+      "verification_status": "unverified",
+      "verification_note": "Linked by the official District Government Multan legal framework index. Punjab Laws Online did not return the official text and current applicability across the 2026 Labour Code transition could not be confirmed."
+    },
+    {
+      "source_id": "pb-osh",
+      "title": "The Punjab Occupational Safety and Health Act 2019",
+      "issuing_authority": "Government of the Punjab",
+      "jurisdiction": "punjab",
+      "category": "statute",
+      "official_url": "https://punjablaws.gov.pk/laws/2726.html",
+      "verification_status": "unverified",
+      "verification_note": "Linked by the official District Government Multan legal framework index. Punjab Laws Online did not return the official text and current applicability across the 2026 Labour Code transition could not be confirmed."
+    },
+    {
+      "source_id": "pb-bonded",
+      "title": "The Bonded Labour System (Abolition) Act, 1992 (Punjab text)",
+      "issuing_authority": "Government of the Punjab",
+      "jurisdiction": "punjab",
+      "category": "statute",
+      "official_url": "https://punjablaws.gov.pk/laws/1797a.html",
+      "verification_status": "unverified",
+      "verification_note": "Linked by the official District Government Multan legal framework index. Punjab Laws Online did not return the official text and current applicability across the 2026 Labour Code transition could not be confirmed."
+    },
+    {
+      "source_id": "pb-child-labour",
+      "title": "The Punjab Restriction on Employment of Children Act 2016",
+      "issuing_authority": "Government of the Punjab",
+      "jurisdiction": "punjab",
+      "category": "statute",
+      "official_url": "https://punjablaws.gov.pk/laws/2668.html",
+      "verification_status": "unverified",
+      "verification_note": "Linked by the official District Government Multan legal framework index. Punjab Laws Online did not return the official text and current applicability across the 2026 Labour Code transition could not be confirmed."
+    },
+    {
+      "source_id": "pb-minimum-wages-act",
+      "title": "The Punjab Minimum Wages Act 2019",
+      "issuing_authority": "Provincial Assembly of the Punjab",
+      "jurisdiction": "punjab",
+      "category": "statute",
+      "official_url": "https://punjablaws.gov.pk/laws/2750.html",
+      "verification_status": "verified",
+      "verification_note": "Official document supplied by the project owner (downloaded from Punjab Laws Online) on 2026-12-01; hash recorded; online re-fetch blocked by network",
+      "last_verified": "2026-12-01",
+      "content_sha256": "aae8da53fe9a11d2d0d92662db84c749a6a0d5b74c8c3a3b55e5c82f3b90e205",
+      "publication_date": "2019-12-13",
+      "effective_date": "2019-12-13",
+      "version_note": "Act XXVIII of 2019. Section 1(4) provides immediate commencement. The printed publication date is 13 December 2019, after assent on 10 December. The Labour Code repeal depends on an unverified commencement notice."
+    },
+    {
+      "source_id": "pb-labour-code-2026",
+      "title": "The Punjab Labour Code 2026",
+      "issuing_authority": "Provincial Assembly of the Punjab",
+      "jurisdiction": "punjab",
+      "category": "statute",
+      "verification_status": "unverified",
+      "verification_note": "Official document supplied by the project owner (downloaded from Punjab Code) on 2026-12-01; hash recorded; online re-fetch blocked by network",
+      "last_verified": "2026-12-01",
+      "content_sha256": "89c89ffd5ddd54de807439f0e547d1df85c822129d70557a9765d3957c660ed0",
+      "official_url": "https://punjabcode.punjab.gov.pk/uploads/articles/85-of-2025-the-punjab-labour-code-2025_with_contents-pdf.pdf",
+      "publication_date": "2026-02-10",
+      "version_note": "Act IX of 2026. The text, including section 435 repeal and savings, was checked. Section 1(3) requires a separate commencement date notified in the official Gazette. That notice and the operative date remain unverified."
+    },
+    {
+      "source_id": "pb-minimum-wage-2024",
+      "title": "Notification No. SO(L&P)MW/2024",
+      "issuing_authority": "Government of the Punjab, Labour & Human Resource Department",
+      "jurisdiction": "punjab",
+      "category": "notification",
+      "publication_date": "2024-09-06",
+      "verification_status": "superseded",
+      "verification_note": "The successor notification identifies this notice as dated 05.09.2024 and published in the Punjab Gazette (Extraordinary) dated 06.09.2024 at page 721. Superseded from 01.07.2025. The original is unavailable. Its rates, effective start, URL and digest are unknown.",
+      "effective_to": "2025-06-30",
+      "last_verified": "2026-12-01"
+    },
+    {
+      "source_id": "pb-minimum-wage-2025",
+      "title": "Notification No. SO(L&P) MW/2024",
+      "issuing_authority": "Government of the Punjab, Labour & Human Resource Department",
+      "jurisdiction": "punjab",
+      "category": "notification",
+      "official_url": "https://labour.punjab.gov.pk/system/files/Notification%20of%20Unskilled%20Workers%20Rs.%2040%2C000.pdf",
+      "verification_status": "verified",
+      "verification_note": "Official document supplied by the project owner (downloaded from the Punjab Labour & Human Resource Department) on 2026-12-01; hash recorded; online re-fetch blocked by network",
+      "last_verified": "2026-12-01",
+      "content_sha256": "73eaa91aa3e0242a1bcfe02bf06c47f093d71fca2952442de655dbc87cff1c6d",
+      "publication_date": "2025-09-09",
+      "effective_date": "2025-07-01",
+      "version_note": "Notification dated 8 September 2025, Punjab Gazette (Extraordinary), p. 1207. Verified from the rasterised Gazette page. Supersedes the 5 September 2024 notification from 1 July 2025."
+    },
+    {
+      "source_id": "pk-fospah-faq",
+      "title": "FAQs",
+      "issuing_authority": "Federal Ombudsperson Secretariat for Protection Against Harassment",
+      "jurisdiction": "federal",
+      "category": "authority_page",
+      "official_url": "https://fospah.gov.pk/Detail/NDQwNzYyODktYTMzZi00ZmM4LTliOWItNTZhNTA5MDE5OTFi",
+      "last_verified": "2026-12-02",
+      "verification_status": "verified",
+      "verification_note": "Re-fetched on 2026-12-02 with identical bytes. Read the English and Urdu workplace harassment FAQ, the address and helpline, and the FAQ's online complaint portal link to complaints.fospah.gov.pk. The portal was reached over HTTPS after completing its certificate chain from the published issuer.",
+      "content_sha256": "446cffdd82e79d89c4ab9f28316216e2136711d92f311fda3bf8d0f7765d7fa7"
+    },
+    {
+      "source_id": "pk-citizen-portal",
+      "title": "Prime Minister's Performance Delivery Unit - Pakistan Citizen's Portal",
+      "issuing_authority": "Prime Minister's Performance Delivery Unit, Prime Minister's Office",
+      "jurisdiction": "federal",
+      "category": "authority_page",
+      "official_url": "https://citizenportal.gov.pk/",
+      "last_verified": "2026-12-02",
+      "verification_status": "verified",
+      "verification_note": "Fetched over HTTPS on 2026-12-02. Checked the Lodge A Complaint link to web.citizenportal.gov.pk, the official Android and iOS app links and the four-step How to use PCP app instructions. No helpline number is published on the page.",
+      "content_sha256": "f838f35bac78c95c37e4c7ac03c9e241ee14d22f0d82ac27961711e09d836eef"
+    },
+    {
+      "source_id": "pk-wafaqi-mohtasib-making-complaint",
+      "title": "Making a Complaint",
+      "issuing_authority": "Office of the Wafaqi Mohtasib (Ombudsman), Government of Pakistan",
+      "jurisdiction": "federal",
+      "category": "authority_page",
+      "official_url": "https://mohtasib.gov.pk/Detail/ODE2MWM4M2QtNDM5NS00OTc2LThlZmEtYzQ0NzViYWFmMTgz",
+      "last_verified": "2026-12-02",
+      "verification_status": "verified",
+      "verification_note": "Fetched over HTTPS on 2026-12-02. Checked the CNIC and correspondence documents, prior representation to the agency, the 72-hour receipt, the 1055 complaint line and the head office address. The page is dynamic, so its bytes change between fetches.",
+      "content_sha256": "ae6711fa2bdfe5ca862e240329a210bc51c306aee23c30571dcc7a749f053c6c"
+    },
+    {
+      "source_id": "pk-wafaqi-mohtasib-online",
+      "title": "Online Complaint",
+      "issuing_authority": "Office of the Wafaqi Mohtasib (Ombudsman), Government of Pakistan",
+      "jurisdiction": "federal",
+      "category": "authority_page",
+      "official_url": "https://mohtasib.gov.pk/Detail/NWRkZDJmMTYtZmRiOC00MTAyLTk2ZDItZGVlNTkxMTdmNTEz",
+      "last_verified": "2026-12-02",
+      "verification_status": "verified",
+      "verification_note": "Fetched over HTTPS on 2026-12-02. The page embeds the official form at complaints.mohtasib.gov.pk and requires OTP identity verification and a valid mobile number. The page is dynamic, so its bytes change between fetches.",
+      "content_sha256": "1990c608a9067551ac76e5d429dbf25a6f336965d65d62e50da1fc221ce745d6"
+    },
+    {
+      "source_id": "pb-ombudsman-e-complaint",
+      "title": "E-Complaint",
+      "issuing_authority": "Office of the Ombudsman (Mohtasib) Punjab",
+      "jurisdiction": "punjab",
+      "category": "authority_page",
+      "official_url": "https://ombudsmanpunjab.gov.pk/e_complaint",
+      "last_verified": "2026-12-02",
+      "verification_status": "verified",
+      "verification_note": "Fetched over HTTPS on 2026-12-02 after completing the server's certificate chain from its published issuer (Starfield G2). Checked the Register a Complaint (Residential Pakistanis) and Track Complaint Status links and the Helpline 1050 link. The registration page embeds a form on opmispunjab.gov.pk that its firewall blocked for this environment, so the form itself was not inspected.",
+      "content_sha256": "ac0bc8a1a59da692f3daf2bcda13d297bd577ff3251bf42031fab64f936fbe33"
+    },
+    {
+      "source_id": "pb-ombudsman-who-can-lodge",
+      "title": "Who Can Lodge a Complaint",
+      "issuing_authority": "Office of the Ombudsman (Mohtasib) Punjab",
+      "jurisdiction": "punjab",
+      "category": "authority_page",
+      "official_url": "https://ombudsmanpunjab.gov.pk/who_can_lodge_complaint",
+      "last_verified": "2026-12-02",
+      "verification_status": "verified",
+      "verification_note": "Fetched over HTTPS on 2026-12-02. Checked who may lodge a complaint about maladministration, neglect, delay or unjust decisions.",
+      "content_sha256": "308b05939d0cf476d32ab776b4145c81bb03b8c5e0237f1bb509dc2ba6416fe8"
+    }
+  ],
+  "provisions": [
+    {
+      "provision_id": "pk-constitution-11-2",
+      "source_id": "pk-constitution",
+      "section_ref": "11.",
+      "heading": "Slavery, forced labour, etc., prohibited",
+      "text": "All forms of forced labour and traffic in human beings are prohibited.",
+      "summary_en": "The Constitution prohibits forced labour and human trafficking. Article 11 provides exceptions for certain compulsory public service and service imposed as lawful punishment.",
+      "topics": [
+        "forced_labour"
+      ]
+    },
+    {
+      "provision_id": "pk-constitution-11-3",
+      "source_id": "pk-constitution",
+      "section_ref": "11.",
+      "heading": "Slavery, forced labour, etc., prohibited",
+      "text": "No child below the age of fourteen years",
+      "summary_en": "The Constitution bars children below fourteen from factories, mines and other hazardous employment. Applicable legislation may impose further restrictions.",
+      "topics": [
+        "child_labour"
+      ]
+    },
+    {
+      "provision_id": "pk-harassment-2010-8",
+      "source_id": "pk-workplace-harassment-2010",
+      "section_ref": "8.",
+      "heading": "Ombudsman to enquire into complaint",
+      "text": "option to prefer a complaint either to the Ombudsman or the Inquiry Committee.",
+      "summary_en": "The original federal wording allowed an employee to choose between those complaint channels.",
+      "topics": [
+        "harassment",
+        "complaint_procedure"
+      ]
+    },
+    {
+      "provision_id": "pk-harassment-2022-2",
+      "source_id": "pk-workplace-harassment-2022",
+      "section_ref": "2.",
+      "heading": "Definitions",
+      "text": "domestic worker, a home-based worker or an apprentice",
+      "summary_en": "The amended federal employee definition includes these workers as well as, among others, temporary, part-time, freelance and gig workers.",
+      "topics": [
+        "harassment",
+        "domestic_work"
+      ]
+    },
+    {
+      "provision_id": "pk-harassment-2022-8",
+      "source_id": "pk-workplace-harassment-2022",
+      "section_ref": "8.",
+      "heading": "Ombudsperson to enquire into complaint",
+      "text": "shall have the option to prefer a complaint",
+      "summary_en": "Under the federal Act, a complainant may choose the relevant Ombudsperson or the Inquiry Committee. Which Ombudsperson can take a case depends on the employer and jurisdiction.",
+      "topics": [
+        "harassment",
+        "complaint_procedure"
+      ]
+    },
+    {
+      "provision_id": "pk-harassment-amendment-1",
+      "source_id": "pk-harassment-gazette-amendment",
+      "section_ref": "1.",
+      "heading": "Short title and commencement",
+      "text": "It shall come into force at once.",
+      "summary_en": "The amendment came into force immediately on presidential assent.",
+      "topics": [
+        "harassment"
+      ]
+    },
+    {
+      "provision_id": "pb-harassment-act-8",
+      "source_id": "pb-harassment-act",
+      "section_ref": "8.",
+      "heading": "Ombudsperson to enquire into complaint",
+      "text": "prefer a complaint either to the",
+      "summary_en": "The Punjab text provides a choice between the Punjab Ombudsperson and the Inquiry Committee where the provincial law applies.",
+      "topics": [
+        "harassment",
+        "complaint_procedure"
+      ]
+    },
+    {
+      "provision_id": "pb-harassment-rules-4",
+      "source_id": "pb-harassment-rules",
+      "section_ref": "4.",
+      "heading": "Complaint",
+      "text": "prefer a complaint either to the Inquiry Committee",
+      "summary_en": "The Punjab rules describe a complaint to the Inquiry Committee through a member or to the Ombudsperson.",
+      "topics": [
+        "harassment",
+        "complaint_procedure"
+      ]
+    },
+    {
+      "provision_id": "pb-domestic-5",
+      "source_id": "pb-domestic-workers-2019",
+      "section_ref": "5.",
+      "heading": "Employment on work",
+      "text": "eight hours in a day",
+      "summary_en": "The Act says a domestic worker must not be required to work beyond eight hours a day. The same provision makes room for freely chosen work on prescribed terms and provides for weekly overtime and a weekly limit.",
+      "topics": [
+        "domestic_work",
+        "working_hours",
+        "overtime",
+        "employment_conditions"
+      ]
+    },
+    {
+      "provision_id": "pb-domestic-6",
+      "source_id": "pb-domestic-workers-2019",
+      "section_ref": "6.",
+      "heading": "Leave and holidays",
+      "text": "a holiday of at least one whole day in a week.",
+      "summary_en": "The Act provides a weekly whole-day holiday and also provides for sick leave, festival holidays and maternity leave.",
+      "topics": [
+        "domestic_work",
+        "leave"
+      ]
+    },
+    {
+      "provision_id": "pb-domestic-18",
+      "source_id": "pb-domestic-workers-2019",
+      "section_ref": "18.",
+      "heading": "Time and conditions of payment of wages",
+      "text": "before the expiry of the fifth day",
+      "summary_en": "The ordinary wage deadline is five days after the wage period ends. The provision also requires payment on a working day and sets different timing on employer termination.",
+      "topics": [
+        "domestic_work",
+        "wage_payment"
+      ]
+    },
+    {
+      "provision_id": "pk-fospah-conduct",
+      "source_id": "pk-fospah-contact",
+      "section_ref": "Code of Conduct",
+      "heading": "Code of Conduct",
+      "text": "Designating a Competent Authority and displaying their name",
+      "summary_en": "FOSPAH advises employers to identify the designated authority and post the workplace code of conduct.",
+      "topics": [
+        "harassment",
+        "complaint_procedure"
+      ]
+    },
+    {
+      "provision_id": "pk-fospah-faq-4",
+      "source_id": "pk-fospah-faq",
+      "section_ref": "4.",
+      "heading": "How can I file a harassment complaint with FOSPAH?",
+      "text": "submit a written complaint at the FOSPAH office",
+      "summary_en": "FOSPAH describes a written complaint filed in person or by post, as well as online and email options. Confirm the correct office for your case.",
+      "topics": [
+        "harassment",
+        "complaint_procedure"
+      ]
+    },
+    {
+      "provision_id": "pb-minimum-wage-2025-rates",
+      "source_id": "pb-minimum-wage-2025",
+      "section_ref": "(a)",
+      "heading": "Punjab minimum wage rates",
+      "text": "(a) Rs. 40,000/- per month (for 26 working days)\n(b) Rs. 1,538.46/- per day (for eight working hours)\n(c) Rs. 192.31/- per hour",
+      "summary_en": "From 1 July 2025, the notice sets minimum wages for adult and adolescent workers in Punjab industrial and commercial establishments at Rs 40,000 per month for 26 working days, Rs 1,538.46 per day for eight working hours, or Rs 192.31 per hour.",
+      "topics": [
+        "minimum_wage"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-minimum-wage-2025-deductions",
+      "source_id": "pb-minimum-wage-2025",
+      "section_ref": "2.",
+      "heading": "Deductions for food, transport and accommodation",
+      "text": "The employer shall be allowed for following deductions in lieu of food, transport facility and accommodation provided to the worker subject to agreement between the employer and worker:\n(a) For food Rs. 100/- per meal\n(b) For transport facility Rs. 1,800/- per month\n(c) For accommodation Rs. 2,000/- per month",
+      "summary_en": "For services provided to a worker covered by this notice, the employer and worker must agree to deductions. The stated amounts are Rs 100 per meal, Rs 1,800 per month for transport and Rs 2,000 per month for accommodation.",
+      "topics": [
+        "deductions"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-minimum-wage-2025-higher-rates",
+      "source_id": "pb-minimum-wage-2025",
+      "section_ref": "3.",
+      "heading": "Existing higher wages",
+      "text": "The existing rates of wages, if higher than the minimum rates of wages as fixed aforesaid, shall not be reduced.",
+      "summary_en": "The notice protects existing wages that are above the minimum. Employers may pay more.",
+      "topics": [
+        "employment_conditions"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-minimum-wage-2025-equal-value",
+      "source_id": "pb-minimum-wage-2025",
+      "section_ref": "4.",
+      "heading": "Equal wages for work of equal value",
+      "text": "For work of equal value, a woman worker shall get the equal rates of wages as allowed to a man worker of the category for such work.",
+      "summary_en": "The notice gives a woman worker the same wage rate as a man in the same category for work of equal value.",
+      "topics": [
+        "employment_conditions"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-payment-wages-4",
+      "source_id": "pb-payment-wages",
+      "section_ref": "4.",
+      "heading": "Fixation of wage-periods",
+      "text": "No wage-period shall exceed one month.",
+      "summary_en": "For workers covered by the Act, the employer must set a wage period of one month or less.",
+      "topics": [
+        "wage_payment"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-payment-wages-5",
+      "source_id": "pb-payment-wages",
+      "section_ref": "5.",
+      "heading": "Time of payment of wages",
+      "text": "Where the employment of any person is terminated by or on behalf of the employer, the wages earned by him shall be paid before the expiry of the second working day from the day on which his employment is terminated.",
+      "summary_en": "For a covered establishment with fewer than 1,000 workers, pay is due by the seventh day after the wage period. Otherwise it is due by the tenth day. If the employer ends employment, earned wages are due by the second working day. Section 5 allows certain railway exemptions and requires payment on a working day.",
+      "topics": [
+        "wage_payment"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-payment-wages-7",
+      "source_id": "pb-payment-wages",
+      "section_ref": "7.",
+      "heading": "Deductions which may be made from wages",
+      "text": "Deductions from the wages of an employed person shall be made only in accordance with the provisions of this Act",
+      "summary_en": "Wage deductions must be of a type allowed by the Act and must follow its conditions.",
+      "topics": [
+        "deductions"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-payment-wages-11",
+      "source_id": "pb-payment-wages",
+      "section_ref": "11.",
+      "heading": "Deductions for services rendered",
+      "text": "unless the house-accommodation amenity or service has been accepted by him, as a term of employment or otherwise",
+      "summary_en": "For employer-provided housing or an eligible service, the worker must have accepted it. The deduction cannot exceed the value supplied. Government conditions may apply to other services.",
+      "topics": [
+        "deductions"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-payment-wages-15",
+      "source_id": "pb-payment-wages",
+      "section_ref": "15.",
+      "heading": "Claims arising out of deductions from wages or delay in payment of wages and penalty for malicious or vexatious claims",
+      "text": "for any specified area all claims arising out of deductions of the wages,",
+      "summary_en": "Covered workers can take claims about unauthorised deductions or delayed wages to the authority appointed for the area. The ordinary filing period is three years from the deduction or due date. The authority may accept a later claim for sufficient cause.",
+      "topics": [
+        "complaint_procedure",
+        "wage_payment",
+        "deductions"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-minimum-wages-act-6",
+      "source_id": "pb-minimum-wages-act",
+      "section_ref": "6.",
+      "heading": "Power to declare minimum rates of wages",
+      "text": "the declaration thereunder shall take effect on the date of publication of such notification.",
+      "summary_en": "The Punjab Government can set category-specific minimum wages by Gazette notification. A notification may specify its own effective date and exceptions.",
+      "topics": [
+        "minimum_wage"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-minimum-wages-act-11",
+      "source_id": "pb-minimum-wages-act",
+      "section_ref": "11.",
+      "heading": "Prohibition to pay wages at a rate below the minimum rates of wages",
+      "text": "the wages at a rate lower than the rate declared under this Act to be the minimum rate of wages for such worker.",
+      "summary_en": "An employer must pay at least the declared rate for the worker, subject to authorised deductions. A worker's entitlement to a higher rate is protected.",
+      "topics": [
+        "minimum_wage"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-minimum-wages-act-12",
+      "source_id": "pb-minimum-wages-act",
+      "section_ref": "12.",
+      "heading": "Claims arising out of wages paid lower than the minimum wages and penalty for malicious or vexatious claims",
+      "text": "apply to the Authority having jurisdiction, for an order directing the payment to him of such wage differential:",
+      "summary_en": "A covered worker paid below the declared minimum may claim the difference before the Payment of Wages Act authority for the area. The usual deadline is six months from the due date. With sufficient cause, the authority may accept the claim up to one year from that date.",
+      "topics": [
+        "complaint_procedure",
+        "minimum_wage"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-1",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "1.",
+      "heading": "Short title, extent and commencement",
+      "text": "It shall come into force on such date as the Government may, by notification in the official Gazette, specify.",
+      "summary_en": "The Code extends across Punjab and will take effect on the date the Government specifies in the official Gazette.",
+      "topics": [
+        "employment_conditions"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-165-period",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "165.",
+      "heading": "Determination and payment of remuneration",
+      "text": "The employer shall fix periods in respect of which such remuneration shall be payable and no such period shall exceed one month.",
+      "summary_en": "The Code limits the pay period to one month and normally requires pay in Pakistani rupees into the employee's bank account. Section 223 permits other payment methods for domestic work.",
+      "topics": [
+        "wage_payment"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-165-due",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "165.",
+      "heading": "Determination and payment of remuneration",
+      "text": "monthly basis, before the expiry of the seventh day of the succeeding month.",
+      "summary_en": "The Code sets pay deadlines at the end of the workday or shift for daily pay, the last workday for weekly pay, the second day after the fortnight for fortnightly pay and the seventh day of the next month for monthly pay. Final dues are payable within two working days. The Chief Inspector can set other ordinary deadlines.",
+      "topics": [
+        "wage_payment"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-167",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "167.",
+      "heading": "Prohibition against paying remuneration at a rate below the minimum rates of wages",
+      "text": "lower than the rate notified under the Code to be the minimum rate of wages for such employees.",
+      "summary_en": "The Code prohibits pay below the notified minimum for an employee, subject to authorised deductions. It protects existing higher wages.",
+      "topics": [
+        "minimum_wage"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-168",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "168.",
+      "heading": "Permissible deductions from remuneration",
+      "text": "Every employee shall be paid remuneration without deductions of any kind except those authorised by or under the Code.",
+      "summary_en": "The Code allows only listed deductions subject to its conditions. Examples include statutory contributions, income tax, certain court orders and deductions for qualifying services.",
+      "topics": [
+        "deductions"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-172",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "172.",
+      "heading": "Deductions for services rendered",
+      "text": "unless the house-accommodation, transport, amenity or service has been accepted by the employee, as a term of employment or otherwise,",
+      "summary_en": "The Code requires employees to accept the housing, transport or other service before a deduction. The amount cannot exceed the value supplied, and departmental conditions may apply.",
+      "topics": [
+        "deductions"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-176",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "176.",
+      "heading": "Normal working hours",
+      "text": "Normal hours of work shall not exceed eight hours per day or forty-eight hours per week.",
+      "summary_en": "The Code normally allows eight hours a day and 48 a week. It sets nine a day and 50 a week for seasonal establishments, and 56 a week for technically continuous work. Sections 175–187 cover exclusions, redistribution and exceptions.",
+      "topics": [
+        "working_hours",
+        "overtime"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-179",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "179.",
+      "heading": "Overtime",
+      "text": "an employee shall for each hour of ordinary overtime be paid at the rate of two times the normal hourly remuneration;",
+      "summary_en": "The Code generally requires agreement and limits overtime to two hours a day and eight a week. It specifies double hourly pay for ordinary and weekly-rest-day overtime and triple for public holidays. It allows agreed substitute rest in specified cases and an approved five-day schedule exception.",
+      "topics": [
+        "overtime"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-180",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "180.",
+      "heading": "Rest break",
+      "text": "An employer shall give an employee who works continuously for more than six hours a rest break of at least one hour.",
+      "summary_en": "The Code gives at least a one-hour break for more than six hours of continuous work.",
+      "topics": [
+        "working_hours"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-181",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "181.",
+      "heading": "Daily rest periods",
+      "text": "An employer shall allow an employee a daily rest period of at least twelve consecutive hours between ending and recommencing work.",
+      "summary_en": "The Code gives at least 12 consecutive hours of rest between finishing and restarting work.",
+      "topics": [
+        "working_hours"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-182",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "182.",
+      "heading": "Weekly rest periods",
+      "text": "at least twenty-four consecutive hours which, unless otherwise agreed in writing, may include Sunday:",
+      "summary_en": "The Code sets at least 24 consecutive hours of rest each week. Sunday may be included unless otherwise agreed in writing. Young persons may receive two uninterrupted days.",
+      "topics": [
+        "leave",
+        "working_hours"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-183",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "183.",
+      "heading": "Public holidays",
+      "text": "An employer shall allow an employee holidays with pay on all such days declared by the Government to be public holidays.",
+      "summary_en": "The Code grants paid leave on days the Government declares public holidays.",
+      "topics": [
+        "leave"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-192",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "192.",
+      "heading": "Annual leave",
+      "text": "An employee shall be entitled to eighteen calendar days of annual leave with pay after twelve months of continuous service",
+      "summary_en": "The Code sets 18 calendar days of paid annual leave after 12 months of continuous work and provides for proportionate leave for shorter service.",
+      "topics": [
+        "leave"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-193",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "193.",
+      "heading": "Sick leave",
+      "text": "Every employee shall be entitled to sick leave with full remuneration for a total period of eight days in a calendar year:",
+      "summary_en": "The Code gives eight paid sick days a year, prorated for seasonal workers. Beyond two days, a registered doctor must certify the need for leave. Accrual is limited to 16 days.",
+      "topics": [
+        "leave"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-194",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "194.",
+      "heading": "Quarantine leave",
+      "text": "14 days of paid quarantine leave in a calendar year:",
+      "summary_en": "The Code provides up to 14 paid quarantine days per calendar year for qualifying infectious illness on the district medical superintendent’s recommendation. It excludes employees secured under the applicable provincial social security law.",
+      "topics": [
+        "leave"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-195",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "195.",
+      "heading": "Casual leave",
+      "text": "Every employee shall be entitled to casual leave with full remuneration for ten days in a calendar year",
+      "summary_en": "The Code gives ten paid casual days a year, prorated for seasonal workers. The days cannot accumulate or be taken with other leave, and ordinarily up to three are taken at once.",
+      "topics": [
+        "leave"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-196",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "196.",
+      "heading": "Iddat leave",
+      "text": "The paid iddat leave shall not, in any case, exceed 130 days.",
+      "summary_en": "The Code allows paid iddat leave according to the employee’s faith on her husband’s death, capped at 130 days and separate from other leave. It excludes employees secured under the applicable provincial social security law.",
+      "topics": [
+        "leave"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-197",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "197.",
+      "heading": "Maternity leave",
+      "text": "eight weeks post-natal leave immediately following the day she delivers the child,",
+      "summary_en": "The Code generally provides six weeks of paid leave before and through childbirth and eight weeks after. Section 197 sets eligibility, notice and evidence requirements and special periods. Mines follow separate legislation. Section 434 allows reductions for specified small establishments.",
+      "topics": [
+        "leave"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-198",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "198.",
+      "heading": "Paternity leave",
+      "text": "Every male employee shall be allowed seven calendar days paternity leave, with full pay,",
+      "summary_en": "The Code gives an eligible father seven calendar days with full pay starting at or just before childbirth. It excludes an employee with two or more surviving children. Section 434 allows reductions for specified small establishments.",
+      "topics": [
+        "leave"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-222",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "222.",
+      "heading": "Prohibition on employment",
+      "text": "No person under the age of eighteen years shall be engaged in a household as a live-in domestic worker.",
+      "summary_en": "The Code bars children from domestic work and anyone under 18 from live-in domestic work. Where lawful, domestic work by a person under 18 must be part-time light work that does not risk their health, safety or education.",
+      "topics": [
+        "domestic_work",
+        "child_labour"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-223",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "223.",
+      "heading": "Rights and entitlements of domestic workers",
+      "text": "any work by a domestic worker in excess of forty-eight hours in a week shall be paid at the rate of two times (200%) the normal hourly basic remuneration;",
+      "summary_en": "The Code limits compulsory domestic work to eight hours a day and requires 12 consecutive hours of daily rest. Hours above 48 a week are paid at double the basic hourly rate. Full-time or live-in workers have a notified minimum and part-time workers an hourly minimum. Leave and rest arrangements can be mutually agreed.",
+      "topics": [
+        "domestic_work",
+        "working_hours",
+        "overtime",
+        "minimum_wage",
+        "leave"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-224",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "224.",
+      "heading": "Written agreements",
+      "text": "Every engagement of a live-in or a domestic worker engaged for more than 24 hours per week shall be subject to issuance of a written agreement",
+      "summary_en": "The Code requires a written agreement for a live-in domestic worker or a domestic worker working more than 24 hours a week. The agreement must set out the work and pay.",
+      "topics": [
+        "domestic_work",
+        "employment_conditions"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-293",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "293.",
+      "heading": "Payment of Wages Authority",
+      "text": "to hear and decide for any specified area all claims arising out of underpayments, payment below the notified rates of minimum wages, deductions from remuneration",
+      "summary_en": "The Code permits appointment of a Payment of Wages Authority for an area. Its remit includes underpayment, payment below minimum, deductions, delayed pay and unpaid dues including overtime.",
+      "topics": [
+        "complaint_procedure"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-318",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "318.",
+      "heading": "Power to declare minimum rates of wages",
+      "text": "declare the minimum rates of wages recommended by the Board for employees in the province, applicable to all types of establishments;",
+      "summary_en": "The Code allows the Government to notify minimum rates recommended by the Minimum Wages Board. The declaration takes effect on Gazette publication unless a different date is specified under section 318.",
+      "topics": [
+        "minimum_wage"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-335",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "335.",
+      "heading": "Application by a worker",
+      "text": "may bring a grievance in respect of any right to the notice of an employer in writing,",
+      "summary_en": "Subject to the separate routes listed in section 335, the Code allows a worker to notify the employer in writing of a rights grievance within three months. It provides employer response deadlines and escalation to the Labour Court.",
+      "topics": [
+        "complaint_procedure"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-338",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "338.",
+      "heading": "Special procedure for recovering under payments and non-payments",
+      "text": "presented within three years from the date on which the deduction from the remuneration was made or from the date on which the payment of the remuneration was due to be made",
+      "summary_en": "The Code gives workers a claim route to the Authority for qualifying unlawful deductions and delay. The ordinary filing limit is three years from deduction or due date. Sufficient cause may allow a late application.",
+      "topics": [
+        "complaint_procedure",
+        "wage_payment",
+        "deductions"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-344",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "344.",
+      "heading": "Special procedure for certain workers in Part IV",
+      "text": "may raise a rights dispute with respect to a contravention of the Code with Dispute Resolution Committee established in section 295.",
+      "summary_en": "The Code gives domestic and certain other Part IV workers a dispute route through the Dispute Resolution Committee. The ordinary time is 90 days from the violation or due date. An employee eligible for either this route or section 335 cannot use both at once.",
+      "topics": [
+        "complaint_procedure",
+        "domestic_work"
+      ],
+      "text_language": "en"
+    },
+    {
+      "provision_id": "pb-labour-code-435",
+      "source_id": "pb-labour-code-2026",
+      "section_ref": "435.",
+      "heading": "Repeal and savings",
+      "text": "subject to conformity with the provisions of the Code, remain in force",
+      "summary_en": "On commencement, the Code repeals the 26 laws listed in section 435(1). Conforming instruments, appointments and prior actions carry over until repealed or amended. Pending cases continue under the prior laws as specified. Older statutory references point to corresponding Code provisions.",
+      "topics": [
+        "employment_conditions"
+      ],
+      "text_language": "en"
+    }
+  ],
+  "authorities": [
+    {
+      "authority_id": "punjab-police",
+      "name": "Punjab Police",
+      "name_ur": "پنجاب پولیس",
+      "kind": "police",
+      "topics": [
+        "forced_labour",
+        "health_safety"
+      ],
+      "jurisdiction": "punjab",
+      "source_url": "https://lahorepolice.punjab.gov.pk/index.php/emergency-help-directory",
+      "verification_status": "verified",
+      "last_verified": "2026-11-30",
+      "phone": "15",
+      "emergency": true
+    },
+    {
+      "authority_id": "punjab-rescue",
+      "name": "Punjab Emergency Services Department (Rescue 1122)",
+      "name_ur": "پنجاب ایمرجنسی سروسز (ریسکیو 1122)",
+      "kind": "helpline",
+      "topics": [
+        "health_safety"
+      ],
+      "jurisdiction": "punjab",
+      "source_url": "https://www.rescue.gov.pk/",
+      "verification_status": "verified",
+      "last_verified": "2026-11-30",
+      "phone": "1122",
+      "emergency": true
+    },
+    {
+      "authority_id": "punjab-women-helpline",
+      "name": "Punjab Women Helpline",
+      "name_ur": "پنجاب خواتین ہیلپ لائن",
+      "kind": "helpline",
+      "topics": [
+        "harassment"
+      ],
+      "jurisdiction": "punjab",
+      "source_url": "https://wdd.punjab.gov.pk/faq",
+      "verification_status": "verified",
+      "last_verified": "2026-11-30",
+      "phone": "1043"
+    },
+    {
+      "authority_id": "punjab-ombudsperson",
+      "name": "Punjab Ombudsperson for workplace harassment",
+      "name_ur": "کام کی جگہ پر ہراسانی کے لیے پنجاب محتسب",
+      "kind": "ombudsperson",
+      "topics": [
+        "harassment"
+      ],
+      "jurisdiction": "punjab",
+      "source_url": "https://wdd.punjab.gov.pk/faq",
+      "verification_status": "verified",
+      "last_verified": "2026-11-30"
+    },
+    {
+      "authority_id": "fospah",
+      "name": "Federal Ombudsperson Secretariat for Protection Against Harassment (FOSPAH)",
+      "name_ur": "وفاقی محتسب برائے انسداد ہراسانی",
+      "kind": "ombudsperson",
+      "topics": [
+        "harassment"
+      ],
+      "jurisdiction": "federal",
+      "source_url": "https://fospah.gov.pk/Detail/NDQwNzYyODktYTMzZi00ZmM4LTliOWItNTZhNTA5MDE5OTFi",
+      "verification_status": "verified",
+      "last_verified": "2026-12-02",
+      "phone": "92 51 9218845",
+      "address": "First Floor, LG&RD Complex, Behind SBP, Opposite ILO, Sector G-5/2, Islamabad, Pakistan",
+      "submission_steps": [
+        "Prepare a written account with your name and contact details, the incident dates and location, and details of the person named in the complaint.",
+        "Include any available supporting evidence, such as messages or witness statements.",
+        "Submit the written complaint in person at the FOSPAH office or send a written application addressed to the Federal Ombudsperson.",
+        "Or register on the FOSPAH online complaint portal and submit the complaint yourself. Complaints cannot be anonymous."
+      ],
+      "portal_url": "https://complaints.fospah.gov.pk/"
+    },
+    {
+      "authority_id": "pk-citizen-portal",
+      "name": "Pakistan Citizen's Portal (Prime Minister's Performance Delivery Unit)",
+      "name_ur": "پاکستان سٹیزن پورٹل (وزیر اعظم پرفارمنس ڈلیوری یونٹ)",
+      "kind": "other",
+      "topics": [
+        "minimum_wage",
+        "working_hours",
+        "overtime",
+        "wage_payment",
+        "deductions",
+        "employment_conditions",
+        "termination",
+        "health_safety",
+        "leave",
+        "complaint_procedure"
+      ],
+      "jurisdiction": "federal",
+      "portal_url": "https://web.citizenportal.gov.pk/",
+      "required_documents": [
+        "CNIC number",
+        "Mobile number for the verification SMS"
+      ],
+      "submission_steps": [
+        "Open the Pakistan Citizen's Portal website or install the official app.",
+        "Register with your CNIC and mobile number.",
+        "Enter the verification code sent by SMS.",
+        "Write and send your complaint yourself, then keep the complaint ID it gives you."
+      ],
+      "source_url": "https://citizenportal.gov.pk/",
+      "verification_status": "verified",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "authority_id": "pk-wafaqi-mohtasib",
+      "name": "Office of the Wafaqi Mohtasib (Federal Ombudsman)",
+      "name_ur": "دفتر وفاقی محتسب",
+      "kind": "ombudsperson",
+      "topics": [
+        "complaint_procedure"
+      ],
+      "jurisdiction": "federal",
+      "portal_url": "https://mohtasib.gov.pk/Detail/NWRkZDJmMTYtZmRiOC00MTAyLTk2ZDItZGVlNTkxMTdmNTEz",
+      "phone": "1055",
+      "address": "Office of the Wafaqi Mohtasib, 36 Constitution Avenue, G-5/2, Islamabad",
+      "required_documents": [
+        "Copy of your CNIC",
+        "Latest correspondence with the federal government agency"
+      ],
+      "submission_steps": [
+        "Use this office only for a complaint about a federal government ministry, department or institution.",
+        "Normally first write to senior officers of that agency and keep their reply.",
+        "Verify your identity with the one-time code sent to your mobile number or email, then fill in the online form.",
+        "Attach copies of your CNIC and your correspondence with the agency.",
+        "Keep the complaint number sent to you by SMS."
+      ],
+      "source_url": "https://mohtasib.gov.pk/Detail/ODE2MWM4M2QtNDM5NS00OTc2LThlZmEtYzQ0NzViYWFmMTgz",
+      "verification_status": "verified",
+      "last_verified": "2026-12-02"
+    },
+    {
+      "authority_id": "pb-ombudsman",
+      "name": "Ombudsman (Mohtasib) Punjab",
+      "name_ur": "محتسب پنجاب",
+      "kind": "ombudsperson",
+      "topics": [
+        "complaint_procedure"
+      ],
+      "jurisdiction": "punjab",
+      "portal_url": "https://ombudsmanpunjab.gov.pk/register-complaint-residential-pakistanis",
+      "phone": "1050",
+      "submission_steps": [
+        "Use this office only for a complaint about maladministration, delay or neglect by a Punjab government department or institution.",
+        "Open Register a Complaint (Residential Pakistanis) and fill in the form yourself.",
+        "Keep your complaint number and check progress on the official Track Complaint Status page."
+      ],
+      "source_url": "https://ombudsmanpunjab.gov.pk/e_complaint",
+      "verification_status": "verified",
+      "last_verified": "2026-12-02"
+    }
+  ],
+  "minimum_wages": [
+    {
+      "provision_id": "pb-minimum-wage-2025-rates",
+      "jurisdiction": "punjab",
+      "monthly_pkr": "40000",
+      "daily_pkr": "1538.46",
+      "hourly_pkr": "192.31",
+      "applies_to": "Adult and adolescent workers in industrial and commercial establishments in Punjab",
+      "effective_from": "2025-07-01",
+      "workplaces": [
+        "factory",
+        "industrial",
+        "shop",
+        "commercial"
+      ],
+      "monthly_days": 26,
+      "daily_hours": "8",
+      "requires_worker_category": true
+    }
+  ],
+  "employment_rules": [
+    {
+      "provision_id": "pb-domestic-5",
+      "workplaces": [
+        "domestic"
+      ],
+      "kind": "daily_hours",
+      "value": "8"
+    },
+    {
+      "provision_id": "pb-domestic-18",
+      "workplaces": [
+        "domestic"
+      ],
+      "kind": "payment_days",
+      "value": "5"
+    }
+  ],
+  "reviewed_from": {
+    "pb-payment-wages": "2014-03-19"
+  },
+  "reviewed_through": {
+    "pb-domestic-workers-2019": "2025-12-31"
+  },
+  "provision_summaries": {
+    "pk-constitution-11-2": {
+      "ur": "آئین جبری مشقت اور انسانی اسمگلنگ پر پابندی لگاتا ہے۔ آرٹیکل 11 میں بعض لازمی عوامی خدمات اور قانونی سزا کے تحت لازم کی گئی خدمت کی گنجائش ہے۔",
+      "ur-roman": "Aain jabri mashaqqat aur insani trafficking par pabandi lagata hai. Article 11 mein kuch lazmi awami khidmaat aur qanooni saza ke tehat lazmi ki gayi khidmat ki gunjaish hai.",
+      "pa": "آئین جبری مزدوری تے انساناں دی سمگلنگ اُتے پابندی لاندا اے۔ آرٹیکل 11 وچ کجھ لازمی عوامی خدمتاں تے قانون مطابق سزا دے تحت لازم کیتی خدمت دی گنجائش اے۔"
+    },
+    "pk-constitution-11-3": {
+      "ur": "آئین چودہ سال سے کم عمر بچوں کو کارخانوں، کانوں اور دوسرے خطرناک کاموں میں لگانے سے روکتا ہے۔ متعلقہ قوانین مزید پابندیاں بھی لگا سکتے ہیں۔",
+      "ur-roman": "Aain chaudah saal se kam umar bachon ko karkhanon, kaanon aur doosre khatarnak kaamon mein lagane se rokta hai. Mutaliqa qawaneen mazeed pabandiyan bhi laga sakte hain.",
+      "pa": "آئین چوداں سال توں گھٹ عمر دے بچیاں نوں کارخانیاں، کاناں تے ہور خطرناک کماں تے لاؤن توں روکدا اے۔ متعلقہ قانون ہور پابندیاں وی لا سکدے نیں۔"
+    },
+    "pk-harassment-2010-8": {
+      "ur": "اصل وفاقی متن کے مطابق ملازم محتسب یا انکوائری کمیٹی میں سے کسی ایک کو شکایت دے سکتا تھا۔",
+      "ur-roman": "Asal wifaqi matn ke mutabiq mulazim mohtasib ya inquiry committee mein se kisi ek ko shikayat de sakta tha.",
+      "pa": "اصلی وفاقی متن مطابق ملازم محتسب یا انکوائری کمیٹی وچوں کسے اک نوں شکایت دے سکدا سی۔"
+    },
+    "pk-harassment-2022-2": {
+      "ur": "ترمیم شدہ وفاقی تعریف میں گھریلو ملازم، گھر سے کام کرنے والے اور زیر تربیت کارکن شامل ہیں۔ اس میں عارضی، جز وقتی، فری لانس اور گیگ ورکر بھی شامل ہیں۔",
+      "ur-roman": "Tarmeem shuda wifaqi tareef mein gharelu mulazim, ghar se kaam karne wale aur zair e tarbiyat karkun shamil hain. Is mein aarzi, juz waqti, freelance aur gig workers bhi shamil hain.",
+      "pa": "ترمیم والے وفاقی قانون وچ گھریلو ملازم، گھر توں کم کرن والے تے کم سکھن والے کارکن شامل نیں۔ ایس وچ عارضی تے جز وقتی کارکن، فری لانس تے گِگ ورکر وی شامل نیں۔"
+    },
+    "pk-harassment-2022-8": {
+      "ur": "وفاقی قانون کے تحت شکایت کرنے والا متعلقہ محتسب یا انکوائری کمیٹی میں سے کسی ایک سے رجوع کر سکتا ہے۔ کون سا محتسب شکایت سن سکتا ہے، یہ آجر اور دائرہ اختیار پر منحصر ہے۔",
+      "ur-roman": "Wifaqi qanoon ke tehat shikayat karne wala mutaliqa mohtasib ya inquiry committee mein se kisi ek se rujoo kar sakta hai. Kaunsa mohtasib shikayat sun sakta hai, yeh aajir aur daira e ikhtiyar par munhasir hai.",
+      "pa": "وفاقی قانون تحت شکایت کرن والا متعلقہ محتسب یا انکوائری کمیٹی وچوں کسے اک کول جا سکدا اے۔ کیہڑا محتسب شکایت سن سکدا اے، ایہ کم دین والے تے دائرہ اختیار اُتے منحصر اے۔"
+    },
+    "pk-harassment-amendment-1": {
+      "ur": "یہ ترمیم صدر کی منظوری ملتے ہی نافذ ہو گئی۔",
+      "ur-roman": "Yeh tarmeem sadar ki manzoori milte hi nafiz ho gayi.",
+      "pa": "ایہ ترمیم صدر دی منظوری ملدیاں ای لاگو ہو گئی۔"
+    },
+    "pb-harassment-act-8": {
+      "ur": "جہاں پنجاب کا قانون لاگو ہوتا ہے، وہاں شکایت پنجاب کے محتسب یا انکوائری کمیٹی میں سے کسی ایک کو دی جا سکتی ہے۔",
+      "ur-roman": "Jahan Punjab ka qanoon lagoo hota hai, wahan shikayat Punjab ke mohtasib ya inquiry committee mein se kisi ek ko di ja sakti hai.",
+      "pa": "جتھے پنجاب دا قانون لاگو ہوندا اے، اوتھے شکایت پنجاب دے محتسب یا انکوائری کمیٹی وچوں کسے اک نوں دِتّی جا سکدی اے۔"
+    },
+    "pb-harassment-rules-4": {
+      "ur": "پنجاب کے قواعد کے مطابق شکایت انکوائری کمیٹی کے کسی رکن کے ذریعے کمیٹی کو یا محتسب کو دی جا سکتی ہے۔",
+      "ur-roman": "Punjab ke qawaid ke mutabiq shikayat inquiry committee ke kisi rukn ke zariye committee ko ya mohtasib ko di ja sakti hai.",
+      "pa": "پنجاب دے قاعدیاں مطابق شکایت انکوائری کمیٹی دے کسے ممبر راہیں کمیٹی نوں یا محتسب نوں دِتّی جا سکدی اے۔"
+    },
+    "pb-domestic-5": {
+      "ur": "قانون کے مطابق گھریلو کارکن سے ایک دن میں آٹھ گھنٹے سے زیادہ کام لازمی نہیں لیا جا سکتا۔ اسی دفعہ میں مقررہ شرائط پر اپنی مرضی سے اضافی کام کی گنجائش ہے۔ اس میں ہفتہ وار اوور ٹائم اور ہفتہ وار حد بھی بیان کی گئی ہے۔",
+      "ur-roman": "Qanoon ke mutabiq gharelu karkun se ek din mein aath ghanton se zyada kaam lazmi nahi liya ja sakta. Isi dafa mein muqarrara sharaait par apni marzi se izafi kaam, haftawar overtime aur haftawar had ka zikr hai.",
+      "pa": "قانون مطابق گھریلو کارکن توں اک دن وچ اٹھ گھنٹیاں توں ودھ کم لازمی نئیں لیا جا سکدا۔ ایس دفعہ وچ مقرر شرطاں تے اپنی مرضی نال ودھ کم، ہفتے دے اوور ٹائم تے ہفتے دی حد دا ذکر اے۔"
+    },
+    "pb-domestic-6": {
+      "ur": "قانون ہر ہفتے پورے ایک دن کی چھٹی دیتا ہے۔ اس میں بیماری، تہوار اور زچگی کی چھٹی کا بھی ذکر ہے۔",
+      "ur-roman": "Qanoon har haftay poore ek din ki chhutti deta hai. Is mein bimari, tehwaron aur zachgi ki chhutti ka bhi zikr hai.",
+      "pa": "قانون ہر ہفتے پورے اک دن دی چھٹی دیندا اے۔ ایس وچ بیماری، تہواراں تے جنےپے دی چھٹی دا وی ذکر اے۔"
+    },
+    "pb-domestic-18": {
+      "ur": "عام طور پر اجرت اس مدت کے ختم ہونے کے پانچ دن کے اندر دینی ہوتی ہے جس کی اجرت بنتی ہے۔ اس دفعہ کے مطابق ادائیگی کام کے دن ہونی چاہیے۔ اگر آجر ملازمت ختم کرے تو ادائیگی کا وقت مختلف ہے۔",
+      "ur-roman": "Aam taur par ujrat us muddat ke khatam hone ke paanch din ke andar deni hoti hai jis ki ujrat banti hai. Is dafa ke mutabiq adaigi kaam ke din honi chahiye. Agar aajir mulazmat khatam kare to adaigi ka waqt mukhtalif hai.",
+      "pa": "عام طور تے جس مدت دی مزدوری بندی اے، اوہدے مکّن دے پنج دناں اندر مزدوری دینی ہوندی اے۔ ایس دفعہ مطابق ادائیگی کم والے دن ہونی چاہیدی اے۔ جے کم دین والا نوکری ختم کرے تے ادائیگی دا ویلا وکھرا اے۔"
+    },
+    "pk-fospah-conduct": {
+      "ur": "وفاقی محتسب کا دفتر آجروں کو نامزد ذمہ دار کی شناخت واضح کرنے اور کام کی جگہ پر ضابطۂ اخلاق آویزاں کرنے کی ہدایت دیتا ہے۔",
+      "ur-roman": "Wifaqi mohtasib ka daftar aajiron ko naamzad zimmedar ki shanakht wazeh karne aur kaam ki jagah par zabta e ikhlaq lagane ki hidayat deta hai.",
+      "pa": "وفاقی محتسب دا دفتر کم دین والیاں نوں نامزد ذمہ دار دی پہچان واضح کرن تے کم والی تھاں اُتے ضابطہ اخلاق لاؤن دی ہدایت دیندا اے۔"
+    },
+    "pk-fospah-faq-4": {
+      "ur": "وفاقی محتسب کے دفتر کے مطابق تحریری شکایت خود جا کر یا ڈاک سے دی جا سکتی ہے۔ آن لائن اور ای میل سے بھی شکایت کا اختیار ہے۔ اپنے معاملے کے لیے درست دفتر کی تصدیق کر لیں۔",
+      "ur-roman": "Wifaqi mohtasib ke daftar ke mutabiq tehreeri shikayat khud ja kar ya daak se di ja sakti hai. Online aur email se bhi shikayat ka ikhtiyar hai. Apne mamlay ke liye durust daftar ki tasdeeq kar lein.",
+      "pa": "وفاقی محتسب دے دفتر مطابق لکھی ہوئی شکایت آپ جا کے یا ڈاک راہیں دِتّی جا سکدی اے۔ آن لائن تے ای میل راہیں وی شکایت دِتّی جا سکدی اے۔ اپنے معاملے لئی صحیح دفتر دی تصدیق کر لو۔"
+    },
+    "pb-minimum-wage-2025-rates": {
+      "ur": "یکم جولائی 2025 سے پنجاب کے صنعتی اور تجارتی اداروں میں بالغ اور نو عمر کارکنوں کی کم از کم اجرت 26 کام کے دنوں کے لیے ماہانہ 40,000 روپے، آٹھ گھنٹے کے دن کے لیے 1,538.46 روپے، یا فی گھنٹہ 192.31 روپے ہے۔",
+      "ur-roman": "1 July 2025 se Punjab ke sanati aur tijarati idaron mein baligh aur nau-umar karkunon ki kam az kam ujrat 26 kaam ke dinon ke liye 40,000 rupay mahana, aath ghanton ke din ke liye 1,538.46 rupay, ya 192.31 rupay fi ghanta hai.",
+      "pa": "یکم جولائی 2025 توں پنجاب دے صنعتی تے تجارتی اداریاں وچ بالغ تے نویں عمر دے مزدوراں دی گھٹ توں گھٹ مزدوری 26 کم والے دناں لئی مہینے دی 40,000 روپے، اٹھ گھنٹے دے دن لئی 1,538.46 روپے، یا فی گھنٹہ 192.31 روپے اے۔"
+    },
+    "pb-minimum-wage-2025-deductions": {
+      "ur": "اس نوٹیفکیشن کے تحت آنے والے کارکن کے لیے فراہم کردہ سہولت کی کٹوتی پر آجر اور کارکن دونوں کا اتفاق ضروری ہے۔ کھانے کے فی وقت 100 روپے، آمدورفت کے ماہانہ 1,800 روپے اور رہائش کے ماہانہ 2,000 روپے درج ہیں۔",
+      "ur-roman": "Is notification ke mutabiq di gayi sahulat ki katoti par aajir aur karkun dono ka ittefaq zaroori hai. Khaanay ke 100 rupay fi khana, safar ke 1,800 rupay mahana aur rehaish ke 2,000 rupay mahana darj hain.",
+      "pa": "ایس نوٹیفکیشن تھلے مزدور نوں دتی سہولت دی کٹوتی لئی مالک تے مزدور دی رضامندی ضروری اے۔ اک ویلے دے کھانے دے 100 روپے، آؤن جان دے مہینے دے 1,800 روپے تے رہائش دے مہینے دے 2,000 روپے درج نیں۔"
+    },
+    "pb-minimum-wage-2025-higher-rates": {
+      "ur": "نوٹیفکیشن کے مطابق پہلے سے مقرر اجرت اگر کم از کم شرح سے زیادہ ہے تو اسے کم نہیں کیا جا سکتا۔ آجر زیادہ اجرت دے سکتا ہے۔",
+      "ur-roman": "Agar pehle se milne wali ujrat is kam az kam ujrat se zyada hai to use kam nahi kiya ja sakta. Aajir zyada ujrat de sakta hai.",
+      "pa": "جے پہلاں توں ملن والی مزدوری گھٹ توں گھٹ شرح توں ودھ اے، اوہ گھٹائی نہیں جا سکدی۔ مالک ودھ مزدوری دے سکدا اے۔"
+    },
+    "pb-minimum-wage-2025-equal-value": {
+      "ur": "برابر قدر کے کام پر خاتون کارکن کو اسی زمرے کے مرد کارکن کے برابر اجرت ملنی چاہیے۔",
+      "ur-roman": "Barabar qeemat ke kaam par khatoon karkun ko usi darjay ke mard karkun ke barabar ujrat milni chahiye.",
+      "pa": "برابر قدر دے کم لئی عورت مزدور نوں اوسے درجے دے مرد مزدور دے برابر مزدوری ملنی چاہیدی اے۔"
+    },
+    "pb-payment-wages-4": {
+      "ur": "اس قانون کے تحت آنے والے کارکنوں کے لیے اجرت کا دورانیہ ایک ماہ یا اس سے کم مقرر کرنا ہوگا۔",
+      "ur-roman": "Is qanoon ke tehat karkunon ki ujrat ka doraniya aik maah ya us se kam hona chahiye.",
+      "pa": "ایس قانون تھلے مزدوراں دی مزدوری دا عرصہ اک مہینہ یا ایہدے توں گھٹ ہونا چاہیدا اے۔"
+    },
+    "pb-payment-wages-5": {
+      "ur": "قانون کے تحت ایک ہزار سے کم کارکنوں والے ادارے میں اجرت دورانیہ ختم ہونے کے ساتویں دن تک اور دوسرے اداروں میں دسویں دن تک ادا ہوتی ہے۔ آجر ملازمت ختم کرے تو کمائی ہوئی اجرت دوسرے کام کے دن تک دینی ہے۔ دفعہ 5 ادائیگی کام کے دن پر رکھتی ہے اور بعض ریلوے استثنا کی اجازت دیتی ہے۔",
+      "ur-roman": "Qanoon ke tehat 1,000 se kam karkunon wale idare mein ujrat doraniya khatam hone ke saatwein din tak, baqi mein daswein din tak due hai. Aajir naukri khatam kare to kamai doosray kaam ke din tak deni hai. Dafa 5 kaam ke din adaigi aur kuch railway istisna batati hai.",
+      "pa": "قانون تھلے 1,000 توں گھٹ مزدوراں والے ادارے وچ عرصہ مکّن توں ستویں دن تک تے باقی اداریاں وچ دسویں دن تک مزدوری دینی اے۔ مالک کم ختم کرے تے کمائی دوجے کم والے دن تک دینی اے۔ دفعہ 5 کم والے دن ادائیگی تے کجھ ریلوے چھوٹاں دی اجازت دیندی اے۔"
+    },
+    "pb-payment-wages-7": {
+      "ur": "اجرت سے صرف وہ کٹوتی ہو سکتی ہے جس کی قانون اجازت دیتا ہے اور اس کی شرائط پوری ہونی چاہییں۔",
+      "ur-roman": "Ujrat se sirf woh katoti ho sakti hai jis ki qanoon ijazat deta hai aur us ki sharaait poori honi chahiye.",
+      "pa": "مزدوری وچوں اوہی کٹوتی ہو سکدی اے جیہڑی قانون مندا اے تے اوہدیاں شرطاں پوریاں ہونیاں چاہیدیاں نیں۔"
+    },
+    "pb-payment-wages-11": {
+      "ur": "آجر کی دی ہوئی رہائش یا جائز سہولت کی کٹوتی تب ہو سکتی ہے جب کارکن نے اسے قبول کیا ہو۔ کٹوتی دی گئی سہولت کی قیمت سے زیادہ نہیں ہو سکتی۔ دوسری سہولتوں پر حکومتی شرطیں لاگو ہو سکتی ہیں۔",
+      "ur-roman": "Aajir ki di hui rehaish ya jaiz sahulat karkun ne qabool ki ho. Katoti di gayi sahulat ki qeemat se zyada nahi ho sakti. Doosri sahulaton par sarkari sharaait lag sakti hain.",
+      "pa": "مالک دی دتی رہائش یا جائز سہولت مزدور نے منی ہووے۔ کٹوتی دتی سہولت دی قیمت توں ودھ نہیں ہو سکدی۔ ہور سہولتاں تے سرکاری شرطاں لگ سکدیاں نیں۔"
+    },
+    "pb-payment-wages-15": {
+      "ur": "ناجائز کٹوتی یا تاخیر سے اجرت کی درخواست علاقے کے لیے مقرر اتھارٹی کو دی جا سکتی ہے۔ عام مدت کٹوتی یا ادائیگی کی مقررہ تاریخ سے تین سال ہے۔ کافی وجہ ہو تو اتھارٹی بعد کی درخواست بھی قبول کر سکتی ہے۔",
+      "ur-roman": "Najaiz katoti ya ujrat mein takheer ki darkhwast ilaqay ki muqarrar authority ko di ja sakti hai. Aam muddat katoti ya adaigi ki tareekh se teen saal hai. Kafi wajah ho to dair ki darkhwast qabool ho sakti hai.",
+      "pa": "ناجائز کٹوتی یا مزدوری وچ دیر دی درخواست علاقے دی مقرر اتھارٹی نوں دتی جا سکدی اے۔ عام مدت کٹوتی یا ادائیگی دی مِتھی تریخ توں تن سال اے۔ کافی وجہ ہووے تے چِر دی درخواست وی منی جا سکدی اے۔"
+    },
+    "pb-minimum-wages-act-6": {
+      "ur": "حکومت پنجاب گزٹ کے نوٹیفکیشن سے مختلف زمروں کی کم از کم اجرت مقرر کر سکتی ہے۔ نوٹیفکیشن میں الگ تاریخ نفاذ اور استثنا دیے جا سکتے ہیں۔",
+      "ur-roman": "Punjab hukumat Gazette notification se mukhtalif darjon ki kam az kam ujrat muqarrar kar sakti hai. Notification apni nafaz ki tareekh aur istisna bata sakta hai.",
+      "pa": "پنجاب حکومت گزٹ نوٹیفکیشن نال وکھرے درجیاں دی گھٹ توں گھٹ مزدوری مقرر کر سکدی اے۔ نوٹیفکیشن لاگو ہون دی تریخ تے چھوٹاں دس سکدا اے۔"
+    },
+    "pb-minimum-wages-act-11": {
+      "ur": "آجر کو کارکن کے لیے مقرر کم از کم شرح کے مطابق اجرت دینی ہے، جائز کٹوتیوں کی اجازت ہے۔ زیادہ اجرت کا پہلے سے موجود حق برقرار رہتا ہے۔",
+      "ur-roman": "Aajir ko karkun ki muqarrar kam az kam sharah par ujrat deni hai, jaiz katotiyon ki ijazat hai. Zyada ujrat ka pehle se mojood haq barqarar rehta hai.",
+      "pa": "مالک نوں مزدور دی مقرر گھٹ توں گھٹ شرح مطابق مزدوری دینی اے، جائز کٹوتیاں دی اجازت اے۔ ودھ مزدوری دا پہلاں توں موجود حق قائم رہندا اے۔"
+    },
+    "pb-minimum-wages-act-12": {
+      "ur": "کم از کم مقرر اجرت سے کم ملنے پر متعلقہ ادائیگی اجرت اتھارٹی سے فرق مانگا جا سکتا ہے۔ عام مدت مقررہ ادائیگی کی تاریخ سے چھ ماہ ہے۔ کافی وجہ پر اسی تاریخ سے ایک سال تک درخواست منظور ہو سکتی ہے۔",
+      "ur-roman": "Muqarrar kam az kam ujrat se kam milay to ilaqay ki ujrat adaigi authority se farq manga ja sakta hai. Aam muddat due tareekh se chhay mahine hai. Kafi wajah par us tareekh se aik saal tak darkhwast qabool ho sakti hai.",
+      "pa": "مقرر گھٹ توں گھٹ مزدوری توں گھٹ ملے تے علاقے دی مزدوری ادائیگی اتھارٹی کولوں فرق منگیا جا سکدا اے۔ عام مدت ادائیگی دی مِتھی تریخ توں چھ مہینے اے۔ کافی وجہ تے اوس تریخ توں اک سال تک درخواست منی جا سکدی اے۔"
+    },
+    "pb-labour-code-1": {
+      "ur": "کوڈ پورے پنجاب کے لیے ہے۔ یہ اس تاریخ سے نافذ ہوگا جو حکومت سرکاری گزٹ میں مقرر کرے۔",
+      "ur-roman": "Code poore Punjab ke liye hai. Yeh us tareekh se nafiz hoga jo hukumat sarkari Gazette mein muqarrar kare.",
+      "pa": "کوڈ سارے پنجاب لئی اے۔ ایہ اوس تریخ توں لاگو ہووے گا جیہڑی حکومت سرکاری گزٹ وچ مقرر کرے۔"
+    },
+    "pb-labour-code-165-period": {
+      "ur": "کوڈ اجرت کا دورانیہ زیادہ سے زیادہ ایک ماہ رکھتا ہے۔ عام طور پر پاکستانی روپے کارکن کے بینک اکاؤنٹ میں ادا ہوں گے۔ دفعہ 223 گھریلو کارکنوں کے لیے دوسرے طریقے بھی دیتی ہے۔",
+      "ur-roman": "Code ujrat ka doraniya zyada se zyada aik maah rakhta hai. Aam tor par Pakistani rupay karkun ke bank account mein ada honge. Dafa 223 gharelu kaam ke liye doosre tareeqay bhi deti hai.",
+      "pa": "کوڈ مزدوری دا عرصہ ودھ توں ودھ اک مہینہ رکھدا اے۔ عام طور تے پاکستانی روپے مزدور دے بینک کھاتے وچ پین گے۔ دفعہ 223 گھریلو کم لئی ہور طریقے وی دیندی اے۔"
+    },
+    "pb-labour-code-165-due": {
+      "ur": "کوڈ میں روزانہ اجرت کام یا شفٹ کے اختتام پر، ہفتہ وار اجرت آخری کام کے دن، پندرہ روزہ اجرت اگلے دوسرے دن تک، اور ماہانہ اجرت اگلے مہینے کی سات تاریخ تک دینی ہے۔ ملازمت ختم ہو تو واجبات دو کام کے دنوں میں ادا ہوں۔ چیف انسپکٹر عام ادائیگی کے لیے دوسری مدت مقرر کر سکتا ہے۔",
+      "ur-roman": "Code mein rozana ujrat kaam ya shift ke aakhir, haftawar aakhri kaam ke din, pandrah roza ujrat aglay doosre din tak aur mahana ujrat aglay maah ki saat tareekh tak hai. Naukri khatam ho to dues do kaam ke dinon mein dene hain. Chief Inspector aam adaigi ka doosra waqt rakh sakta hai.",
+      "pa": "کوڈ وچ روز دی مزدوری کم یا شفٹ مکّن تے، ہفتے دی آخری کم والے دن، پندرواڑے دی اگلے دوجے دن تک، تے مہینے دی اگلے مہینے دی ست تریخ تک دینی اے۔ کم مک جائے تے باقی رقم دو کم والے دناں وچ دینی اے۔ چیف انسپکٹر عام ادائیگی لئی ہور ویلا رکھ سکدا اے۔"
+    },
+    "pb-labour-code-167": {
+      "ur": "کوڈ کے تحت ملازم کو اس کے لیے مقرر کم از کم اجرت سے کم نہیں دیا جا سکتا۔ جائز کٹوتی کی اجازت ہے اور پہلے کی زیادہ اجرت محفوظ ہے۔",
+      "ur-roman": "Code mein mulazim ko muqarrar kam az kam ujrat se kam nahi diya ja sakta. Jaiz katoti ki ijazat hai aur pehle ki zyada ujrat mehfooz hai.",
+      "pa": "کوڈ تھلے ملازم نوں مقرر گھٹ توں گھٹ مزدوری توں گھٹ نہیں مل سکدی۔ جائز کٹوتی دی اجازت اے تے پہلی ودھ مزدوری محفوظ اے۔"
+    },
+    "pb-labour-code-168": {
+      "ur": "کوڈ صرف درج شدہ کٹوتیوں کی شرائط کے ساتھ اجازت دیتا ہے۔ مثالیں قانونی ادائیگیاں، انکم ٹیکس، بعض عدالتی احکام اور مجاز سہولتوں کی کٹوتیاں ہیں۔",
+      "ur-roman": "Code sirf darj shuda katotiyon ki sharaait ke saath ijazat deta hai. Misalain qanooni contributions, income tax, kuch adalati hukum aur jaiz sahulaton ki katotiyan hain.",
+      "pa": "کوڈ صرف درج ہوئیاں کٹوتیاں دی شرطاں نال اجازت دیندا اے۔ مثالاں قانونی حصہ، انکم ٹیکس، کجھ عدالتی حکم تے جائز سہولتاں دیاں کٹوتیاں نیں۔"
+    },
+    "pb-labour-code-176": {
+      "ur": "کوڈ کے تحت عام کام آٹھ گھنٹے روزانہ اور 48 ہفتہ وار ہے۔ موسمی ادارے کے لیے نو روزانہ اور 50 ہفتہ وار، مسلسل تکنیکی کام کے لیے 56 ہفتہ وار ہیں۔ دفعات 175 تا 187 میں استثنا اور اوقات کی تقسیم ہے۔",
+      "ur-roman": "Code mein aam kaam aath ghantay roz aur 48 haftay ke hain. Mausami idaron mein nau roz aur 50 haftay ke, aur musalsal technical kaam mein 56 haftay ke hain. Dafaat 175 se 187 istisna aur auqat ki taqseem batati hain.",
+      "pa": "کوڈ وچ عام کم اٹھ گھنٹے روز تے 48 ہفتے دے اے۔ موسمی اداریاں وچ نو روز تے 50 ہفتے دے، تے لگاتار تکنیکی کم وچ 56 ہفتے دے نیں۔ دفعہ 175 توں 187 چھوٹاں تے گھنٹے ونڈن بارے نیں۔"
+    },
+    "pb-labour-code-179": {
+      "ur": "کوڈ میں عام طور پر اوور ٹائم کے لیے رضامندی اور روزانہ دو، ہفتہ وار آٹھ گھنٹے کی حد ہے۔ عام اور ہفتہ وار چھٹی کے اوور ٹائم کی فی گھنٹہ دوگنی، عام تعطیل کی تین گنا اجرت ہے۔ کچھ صورتوں میں باہمی اتفاق سے بدلے کی چھٹی یا منظور شدہ پانچ روزہ نظام کی گنجائش ہے۔",
+      "ur-roman": "Code mein aam tor par overtime par razamandi aur do ghantay roz, aath haftay ki had hai. Aam aur haftawar chhutti ka overtime dugna, sarkari chhutti ka tiguna hai. Kuch surat mein razamandi se badlay ki chhutti ya manzoor shuda paanch din ka schedule mumkin hai.",
+      "pa": "کوڈ وچ عام طور تے اوور ٹائم لئی رضامندی تے دو گھنٹے روز، اٹھ ہفتے دی حد اے۔ عام تے ہفتے دی چھٹی دا اوور ٹائم دوگنا، سرکاری چھٹی دا تگنا اے۔ کجھ حالتاں وچ رضامندی نال بدلی چھٹی یا منظور شدہ پنج دن دی ونڈ ممکن اے۔"
+    },
+    "pb-labour-code-182": {
+      "ur": "کوڈ میں ہر ہفتے کم از کم 24 مسلسل گھنٹے آرام ہے۔ تحریری طور پر کچھ اور طے نہ ہو تو اتوار شامل ہو سکتا ہے۔ کم عمر افراد کو دو مسلسل دن مل سکتے ہیں۔",
+      "ur-roman": "Code har haftay kam az kam 24 lagatar ghantay araam deta hai. Likhi hui mukhtalif razamandi na ho to Itwar shamil ho sakta hai. Kam umar afraad ko do lagatar din mil sakte hain.",
+      "pa": "کوڈ وچ ہر ہفتے گھٹ توں گھٹ 24 لگاتار گھنٹے آرام اے۔ لکھت وچ ہور طے نہ ہووے تے اتوار شامل ہو سکدا اے۔ نکی عمر دے لوکاں نوں دو لگاتار دن مل سکدے نیں۔"
+    },
+    "pb-labour-code-183": {
+      "ur": "کوڈ کے تحت حکومت کی مقرر کردہ عام تعطیلات پر اجرت سمیت چھٹی ہے۔",
+      "ur-roman": "Code ke tehat hukumat ki muqarrar aam chhuttiyon par ujrat ke saath chhutti milti hai.",
+      "pa": "کوڈ تھلے حکومت دیاں مقرر سرکاری چھٹیاں تے مزدوری سمیت چھٹی ملدی اے۔"
+    },
+    "pb-labour-code-192": {
+      "ur": "کوڈ میں مسلسل 12 ماہ کام کے بعد اجرت سمیت 18 تقویمی دن سالانہ چھٹی ہے۔ کم مدت کی ملازمت پر متناسب چھٹی کا اصول ہے۔",
+      "ur-roman": "Code mein lagatar 12 mahine kaam ke baad ujrat ke saath 18 calendar din salana chhutti hai. Kam muddat par us ke hisaab se chhutti milti hai.",
+      "pa": "کوڈ وچ لگاتار 12 مہینے کم پچھوں مزدوری سمیت 18 کیلنڈر دن سال دی چھٹی اے۔ گھٹ مدت دے کم لئی اوہدے حساب نال چھٹی اے۔"
+    },
+    "pb-labour-code-193": {
+      "ur": "کوڈ میں سال کے آٹھ دن بیماری کی اجرت سمیت چھٹی ہے، موسمی کارکنوں کے لیے متناسب۔ دو دن سے زیادہ پر رجسٹرڈ ڈاکٹر کی تصدیق چاہیے۔ زیادہ سے زیادہ 16 دن جمع ہو سکتے ہیں۔",
+      "ur-roman": "Code mein saal ke aath bimari ke din ujrat ke saath hain, mausami karkunon ke liye muddat ke hisaab se. Do din se zyada par registered doctor ki tasdeeq chahiye. Zyada se zyada 16 din jama ho sakte hain.",
+      "pa": "کوڈ وچ سال دے اٹھ بیماری دے دن مزدوری سمیت نیں، موسمی مزدوراں لئی مدت دے حساب نال۔ دو دناں توں ودھ لئی رجسٹرڈ ڈاکٹر دی تصدیق چاہیدی اے۔ ودھ توں ودھ 16 دن جمع ہو سکدے نیں۔"
+    },
+    "pb-labour-code-195": {
+      "ur": "کوڈ میں سالانہ دس دن اجرت سمیت اتفاقی چھٹی ہے، موسمی کارکن کے لیے متناسب۔ یہ جمع نہیں ہوتی اور دوسری چھٹی کے ساتھ نہیں لی جا سکتی۔ عموماً ایک بار میں تین دن تک ملتے ہیں۔",
+      "ur-roman": "Code mein saal ke das ittefaqi chhutti ke din ujrat ke saath hain, mausami karkun ke liye muddat ke hisaab se. Yeh jama ya doosri chhutti ke saath nahi li ja sakti. Aam tor par aik baar mein teen din tak milte hain.",
+      "pa": "کوڈ وچ سال دی دس دن اتفاقی چھٹی مزدوری سمیت اے، موسمی مزدور لئی مدت دے حساب نال۔ ایہ جمع نہیں ہوندی تے ہور چھٹی نال نہیں لئی جا سکدی۔ عام طور تے اک واری تن دن تک ملدے نیں۔"
+    },
+    "pb-labour-code-223": {
+      "ur": "کوڈ میں گھریلو کارکن سے روز آٹھ گھنٹے سے زیادہ کام زبردستی نہیں لیا جا سکتا۔ مسلسل 12 گھنٹے روزانہ آرام اور ہفتے میں 48 سے زیادہ گھنٹوں پر دگنی بنیادی اجرت ہے۔ رہائشی یا کل وقتی کارکن کے لیے مقرر کم از کم اور جز وقتی کے لیے فی گھنٹہ شرح ہے۔ چھٹی اور آرام باہمی اتفاق سے طے ہو سکتے ہیں۔",
+      "ur-roman": "Code mein gharelu karkun se roz aath ghantay se zyada zabardasti kaam nahi liya ja sakta. Roz 12 lagatar ghantay araam aur haftay mein 48 se ooper dugni bunyadi ujrat hai. Rehaishi ya kul waqti karkun ki muqarrar kam az kam aur juz waqti ki fi ghanta sharah hai. Chhutti aur araam baahmi ittefaq se tay ho sakte hain.",
+      "pa": "کوڈ وچ گھریلو مزدور توں روز اٹھ گھنٹے توں ودھ دھکے نال کم نہیں لیا جا سکدا۔ روز 12 لگاتار گھنٹے آرام تے ہفتے دے 48 توں ودھ گھنٹیاں دی دوگنی بنیادی مزدوری اے۔ رہائشی یا کل وقتی مزدور دی مقرر گھٹ توں گھٹ تے جز وقتی دی فی گھنٹہ شرح اے۔ چھٹی تے آرام رل کے طے ہو سکدے نیں۔"
+    },
+    "pb-labour-code-224": {
+      "ur": "کوڈ کے تحت رہائشی یا ہفتے میں 24 گھنٹے سے زیادہ کام کرنے والے گھریلو کارکن کے لیے تحریری معاہدہ لازم ہے۔ اس میں کام اور اجرت درج ہوں۔",
+      "ur-roman": "Code ke tehat rehaishi ya haftay mein 24 ghantay se zyada kaam karne wale gharelu karkun ke liye likha hua muaahida lazmi hai. Is mein kaam aur ujrat darj hon.",
+      "pa": "کوڈ تھلے رہائشی یا ہفتے دے 24 گھنٹے توں ودھ کم کرن والے گھریلو مزدور لئی لکھتی سمجھوتا ضروری اے۔ اوہدے وچ کم تے مزدوری درج ہون۔"
+    },
+    "pb-labour-code-293": {
+      "ur": "کوڈ علاقے کے لیے ادائیگی اجرت اتھارٹی مقرر کرنے دیتا ہے۔ یہ کم ادائیگی، کم از کم شرح سے کم اجرت، کٹوتی، تاخیر اور اوور ٹائم سمیت بقایا جات کے دعوے سن سکتی ہے۔",
+      "ur-roman": "Code ilaqay ke liye Payment of Wages Authority muqarrar karne deta hai. Yeh kam adaigi, kam az kam se kam ujrat, katoti, takheer aur overtime samait baqaya jaat ke daway sun sakti hai.",
+      "pa": "کوڈ علاقے لئی مزدوری ادائیگی اتھارٹی مقرر کرن دی اجازت دیندا اے۔ ایہ گھٹ ادائیگی، گھٹ توں گھٹ شرح توں گھٹ مزدوری، کٹوتی، دیر تے اوور ٹائم سمیت باقی رقم دے دعوے سن سکدی اے۔"
+    },
+    "pb-labour-code-318": {
+      "ur": "کوڈ حکومت کو بورڈ کی سفارش کردہ کم از کم اجرت گزٹ میں مقرر کرنے دیتا ہے۔ دفعہ 318 کے تحت دوسری تاریخ مقرر نہ ہو تو اعلان اشاعت کی تاریخ سے مؤثر ہے۔",
+      "ur-roman": "Code hukumat ko Board ki sifarish wali kam az kam ujrat Gazette mein muqarrar karne deta hai. Dafa 318 ke tehat doosri tareekh na di ho to ishtihar ki tareekh se nafaz hai.",
+      "pa": "کوڈ حکومت نوں بورڈ دی سفارش والی گھٹ توں گھٹ مزدوری گزٹ وچ مقرر کرن دی اجازت دیندا اے۔ دفعہ 318 تھلے ہور تریخ نہ ہووے تے گزٹ چھپن توں لاگو اے۔"
+    },
+    "pb-labour-code-338": {
+      "ur": "کوڈ میں ناجائز کٹوتی یا ادائیگی میں تاخیر کا دعویٰ اتھارٹی کو دیا جا سکتا ہے۔ عام مدت کٹوتی یا مقررہ ادائیگی سے تین سال ہے۔ کافی وجہ ہو تو دیر کی درخواست بھی ممکن ہے۔",
+      "ur-roman": "Code mein najaiz katoti ya adaigi mein takheer ka dawa authority ko diya ja sakta hai. Aam muddat katoti ya due tareekh se teen saal hai. Kafi wajah se dair ki darkhwast mumkin hai.",
+      "pa": "کوڈ وچ ناجائز کٹوتی یا ادائیگی وچ دیر دا دعویٰ اتھارٹی نوں دتا جا سکدا اے۔ عام مدت کٹوتی یا مِتھی تریخ توں تن سال اے۔ کافی وجہ ہووے تے دیر دی درخواست وی ممکن اے۔"
+    },
+    "pb-labour-code-344": {
+      "ur": "کوڈ گھریلو اور بعض دوسرے کارکنوں کو تنازع حل کمیٹی سے رجوع کی اجازت دیتا ہے۔ عام مدت خلاف ورزی یا واجب ادائیگی کی تاریخ سے 90 دن ہے۔ دونوں راستوں کا اہل ملازم دفعہ 335 اور یہ راستہ ایک ساتھ اختیار نہیں کر سکتا۔",
+      "ur-roman": "Code gharelu aur kuch doosre karkunon ko Dispute Resolution Committee se rujoo ka rasta deta hai. Aam muddat khilaf warzi ya due tareekh se 90 din hai. Dono raston ka ahal mulazim dafa 335 aur yeh rasta saath nahi apna sakta.",
+      "pa": "کوڈ گھریلو تے کجھ ہور مزدوراں نوں تنازع حل کمیٹی کول جان دا رستہ دیندا اے۔ عام مدت خلاف ورزی یا مِتھی تریخ توں 90 دن اے۔ دوواں رستیاں دا اہل ملازم دفعہ 335 تے ایہ رستہ اک ویلے نہیں ورت سکدا۔"
+    },
+    "pb-labour-code-435": {
+      "ur": "نفاذ پر دفعہ 435 میں درج 26 قوانین منسوخ ہوں گے۔ کوڈ سے مطابقت رکھنے والے احکامات، تقرریاں اور اقدامات منسوخی یا ترمیم تک برقرار رہیں گے۔ زیر التوا مقدمے طے شدہ طریقے سے پرانے قانون کے تحت چلیں گے۔ پرانے قانونی حوالوں سے کوڈ کی متعلقہ دفعات مراد ہوں گی۔",
+      "ur-roman": "Nafaz par dafa 435 ke 26 qawaneen mansookh honge. Code se milne wale hukm, taqarruri aur pehle ke iqdamaat tabdeeli ya mansookhi tak rahenge. Zair iltawa muqadmay purane qanoon ke tehat chalenge. Purane hawalay Code ki mutaliqa dafaat ko samjhay jayenge.",
+      "pa": "لاگو ہون تے دفعہ 435 دے 26 قانون منسوخ ہون گے۔ کوڈ نال میل کھاندے حکم، تقرریاں تے پچھلے کم ترمیم یا منسوخی تک قائم رہن گے۔ چل دے مقدمے پرانے قانون تھلے چلن گے۔ پرانے حوالے کوڈ دیاں متعلقہ دفعات ول ہون گے۔"
+    },
+    "pb-labour-code-172": {
+      "ur": "کوڈ کے مطابق رہائش، آمدورفت یا دوسری سہولت کی کٹوتی سے پہلے ملازم اسے قبول کرے۔ رقم دی گئی سہولت کی قیمت سے زیادہ نہیں ہو سکتی۔ محکمے کی شرطیں بھی لاگو ہو سکتی ہیں۔",
+      "ur-roman": "Code ke mutabiq rehaish, aamad-o-raft ya doosri sahulat ki katoti se pehle mulazim ki qabooliyat chahiye. Katoti sahulat ki qeemat se zyada nahi ho sakti. Mehkme ki sharaait bhi lag sakti hain.",
+      "pa": "کوڈ وچ رہائش، آؤن جان یا ہور سہولت دی کٹوتی توں پہلاں ملازم دی منظوری چاہیدی اے۔ کٹوتی دتی سہولت دی قیمت توں ودھ نہیں ہو سکدی۔ محکمے دیاں شرطاں وی لگ سکدیاں نیں۔"
+    },
+    "pb-labour-code-180": {
+      "ur": "کوڈ میں مسلسل چھ گھنٹے سے زیادہ کام پر کم از کم ایک گھنٹے کا وقفہ ہے۔",
+      "ur-roman": "Code mein lagatar chhay ghantay se zyada kaam par kam az kam aik ghantay ka waqfa hai.",
+      "pa": "کوڈ وچ لگاتار چھ گھنٹے توں ودھ کم تے گھٹ توں گھٹ اک گھنٹے دی بریک اے۔"
+    },
+    "pb-labour-code-181": {
+      "ur": "کوڈ میں کام ختم کرنے اور دوبارہ شروع کرنے کے درمیان کم از کم 12 مسلسل گھنٹے آرام ہے۔",
+      "ur-roman": "Code mein kaam khatam karne aur dobara shuru karne ke darmiyan kam az kam 12 lagatar ghantay araam hai.",
+      "pa": "کوڈ وچ کم مکّن تے مُڑ شروع کرن دے وچکار گھٹ توں گھٹ 12 لگاتار گھنٹے آرام اے۔"
+    },
+    "pb-labour-code-194": {
+      "ur": "کوڈ میں متعدی بیماری کی مقررہ صورت میں ضلعی میڈیکل سپرنٹنڈنٹ کی سفارش پر سال میں اجرت سمیت 14 دن تک قرنطینہ چھٹی ہے۔ صوبائی سماجی تحفظ کے متعلقہ قانون میں شامل کارکنوں پر یہ دفعہ لاگو نہیں ہوتی۔",
+      "ur-roman": "Code mein mutaaddi bimari ki muqarrar surat mein district Medical Superintendent ki sifarish par saal mein ujrat ke saath 14 din tak quarantine chhutti hai. Mutaliqa subai samaji tahaffuz ke qanoon mein shamil karkunon par yeh dafa lagu nahi hoti.",
+      "pa": "کوڈ وچ چھوت دی بیماری دی مقرر حالت تے ضلعے دے میڈیکل سپرنٹنڈنٹ دی سفارش نال سال وچ مزدوری سمیت 14 دن تک قرنطینہ چھٹی اے۔ صوبائی سماجی تحفظ دے متعلقہ قانون تھلے آؤندے مزدوراں تے ایہ دفعہ نہیں لگدی۔"
+    },
+    "pb-labour-code-196": {
+      "ur": "کوڈ میں شوہر کی وفات پر ملازمہ کے مذہب کے مطابق تنخواہ سمیت عدت کی چھٹی ہے، زیادہ سے زیادہ 130 دن۔ یہ دوسری چھٹیوں سے الگ ہے۔ صوبائی سماجی تحفظ کے متعلقہ قانون میں شامل کارکنوں پر یہ دفعہ لاگو نہیں ہوتی۔",
+      "ur-roman": "Code mein shohar ki wafat par mulazima ke mazhab ke mutabiq tankhwah ke saath iddat ki chhutti hai, zyada se zyada 130 din. Yeh doosri chhuttiyon se alag hai. Mutaliqa subai samaji tahaffuz ke qanoon mein shamil karkunon par yeh dafa lagu nahi hoti.",
+      "pa": "کوڈ وچ خاوند دی وفات تے ملازمہ دے مذہب مطابق تنخواہ سمیت عدت دی چھٹی اے، ودھ توں ودھ 130 دن۔ ایہ ہور چھٹیاں توں وکھ اے۔ صوبائی سماجی تحفظ دے متعلقہ قانون تھلے آؤندے مزدوراں تے ایہ دفعہ نہیں لگدی۔"
+    },
+    "pb-labour-code-197": {
+      "ur": "کوڈ میں عام طور پر بچے کی پیدائش تک چھ ہفتے اور بعد میں آٹھ ہفتے اجرت سمیت چھٹی ہے۔ دفعہ 197 اہلیت، اطلاع، ثبوت اور خاص مدت بتاتی ہے۔ کانوں کے لیے الگ قانون ہے۔ دفعہ 434 بعض چھوٹے اداروں میں کمی کی گنجائش دیتی ہے۔",
+      "ur-roman": "Code mein aam tor par bachay ki paidaish tak chhay haftay aur baad mein aath haftay ujrat ke saath chhutti hai. Dafa 197 ahliyat, ittila, saboot aur khaas muddat batati hai. Kaanon ka alag qanoon hai. Dafa 434 kuch chhotay idaron mein kami ki gunjaish deti hai.",
+      "pa": "کوڈ وچ عام طور تے بچے دی پیدائش تک چھ ہفتے تے پچھوں اٹھ ہفتے مزدوری سمیت چھٹی اے۔ دفعہ 197 اہلیت، اطلاع، ثبوت تے خاص مدت دسدی اے۔ کانواں دا وکھرا قانون اے۔ دفعہ 434 کجھ نکے اداریاں وچ کمی دی گنجائش دیندی اے۔"
+    },
+    "pb-labour-code-198": {
+      "ur": "کوڈ میں اہل والد کو بچے کی پیدائش پر یا اس سے فوراً پہلے سات تقویمی دن پوری اجرت سمیت چھٹی ہے۔ جس کے دو یا زیادہ بچے زندہ ہوں، اس پر یہ حق لاگو نہیں ہوتا۔ دفعہ 434 بعض چھوٹے اداروں میں کمی کی اجازت دیتی ہے۔",
+      "ur-roman": "Code mein ahal walid ko bachay ki paidaish par ya foran pehle saat calendar din poori tankhwah ke saath milte hain. Do ya zyada zinda bachon wale mulazim par yeh haq lagu nahi. Dafa 434 kuch chhotay idaron mein kami ki ijazat deti hai.",
+      "pa": "کوڈ وچ اہل پیو نوں بچے دی پیدائش تے یا اوہدے توں عین پہلاں ست کیلنڈر دن پوری مزدوری سمیت چھٹی اے۔ دو یا ودھ جیوندے بچیاں والے ملازم تے ایہ حق نہیں لگدا۔ دفعہ 434 کجھ نکے اداریاں وچ کمی دی اجازت دیندی اے۔"
+    },
+    "pb-labour-code-222": {
+      "ur": "کوڈ بچوں کی گھریلو ملازمت اور 18 سال سے کم عمر کی رہائشی گھریلو ملازمت روکتا ہے۔ جہاں اجازت ہو وہاں 18 سال سے کم عمر صرف جز وقتی ہلکا کام کر سکتا ہے جو صحت، حفاظت یا تعلیم کو نقصان نہ دے۔",
+      "ur-roman": "Code bachon ki gharelu naukri aur 18 saal se kam umar ki rehaishi gharelu naukri rokta hai. Jahan ijazat ho, kam umar sirf juz waqti halka kaam kar sakta hai jo sehat, hifazat ya taleem ko nuqsan na de.",
+      "pa": "کوڈ بچیاں دا گھریلو کم تے 18 سال توں گھٹ عمر دا رہائشی گھریلو کم روکدا اے۔ جتھے اجازت اے اوتھے گھٹ عمر والا صرف جز وقتی ہلکا کم کر سکدا اے جہڑا صحت، حفاظت یا پڑھائی نوں نقصان نہ دے۔"
+    },
+    "pb-labour-code-335": {
+      "ur": "دفعہ 335 کے مخصوص استثنا کے ساتھ کارکن تین ماہ کے اندر حقوق کی شکایت آجر کو لکھ کر دے سکتا ہے۔ کوڈ جواب کی مدت اور لیبر عدالت تک جانے کا طریقہ بتاتا ہے۔",
+      "ur-roman": "Dafa 335 ke alag raston ko madde nazar rakh kar karkun teen maah mein haq ki shikayat aajir ko likh kar de sakta hai. Code jawab ki muddat aur Labour Court tak janay ka tareeqa batata hai.",
+      "pa": "دفعہ 335 دے وکھرے رستیاں نوں سامنے رکھ کے مزدور تن مہینیاں اندر حق دی شکایت مالک نوں لکھ کے دے سکدا اے۔ کوڈ جواب دی مدت تے لیبر عدالت جان دا رستہ دسدا اے۔"
+    }
+  }
+}

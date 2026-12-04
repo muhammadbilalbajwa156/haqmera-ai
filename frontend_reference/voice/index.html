@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ur" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HaqMera · Voice</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>HaqMera</h1>
+      <label><span data-copy="language"></span>
+        <select id="language">
+          <option value="ur">اردو</option>
+          <option value="pa">پنجابی</option>
+          <option value="en">English</option>
+        </select>
+      </label>
+    </header>
+    <section id="auth" aria-labelledby="authTitle">
+      <h2 id="authTitle" data-copy="signIn"></h2>
+      <form id="tokenForm">
+        <label><span data-copy="token"></span><input id="token" type="password" autocomplete="off" maxlength="8192" required dir="ltr"></label>
+        <button data-copy="useToken"></button>
+      </form>
+      <details>
+        <summary data-copy="emailChoice"></summary>
+        <form id="emailForm">
+          <label><span data-copy="firebaseKey"></span><input id="firebaseKey" required autocomplete="off" dir="ltr"></label>
+          <label><span data-copy="email"></span><input id="email" type="email" required autocomplete="username" dir="ltr"></label>
+          <label><span data-copy="password"></span><input id="password" type="password" required autocomplete="current-password" dir="ltr"></label>
+          <button data-copy="signIn"></button>
+        </form>
+      </details>
+    </section>
+    <p id="status" role="status" data-state="idle"></p>
+    <section id="assistant" hidden aria-label="HaqMera">
+      <p id="activeVoice" role="status" hidden></p>
+      <div class="controls">
+        <button id="mic" class="mic" data-copy="mic"></button>
+        <p data-copy="micHint"></p>
+        <label class="check"><input id="resume" type="checkbox"><span data-copy="resume"></span></label>
+        <div class="actions">
+          <button id="retryVoice" data-copy="retryVoice" hidden></button>
+          <button id="interrupt" data-copy="interrupt"></button>
+          <button id="mute" data-copy="mute" aria-pressed="false"></button>
+          <button id="repeat" data-copy="repeat" disabled></button>
+          <button id="hearMore" data-copy="hearMore" hidden></button>
+          <button id="switchText" data-copy="switchText"></button>
+          <button id="end" data-copy="end"></button>
+          <button id="signOut" data-copy="signOut"></button>
+        </div>
+      </div>
+      <section class="transcript">
+        <h2 data-copy="transcript"></h2>
+        <ol id="lines" role="log" aria-live="polite"></ol>
+        <p id="liveLine" dir="auto"></p>
+      </section>
+      <div id="reviews" aria-live="polite"></div>
+      <form id="textForm">
+        <label for="text" data-copy="message"></label>
+        <div class="composer"><input id="text" maxlength="4000" required dir="auto"><button data-copy="send"></button></div>
+      </form>
+      <form id="documentForm">
+        <label for="document" data-copy="document"></label>
+        <input id="document" type="file" accept="application/pdf,image/jpeg,image/png,image/webp" required>
+        <button data-copy="upload"></button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

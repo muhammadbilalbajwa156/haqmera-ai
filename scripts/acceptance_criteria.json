@@ -1,0 +1,389 @@
+{
+ "_doc": "Maps each Phase 1 acceptance criterion to evidence. 'tests' = substrings matched against JUnit testcase names (classname::name); 'metric' = dotted path into an evaluation summary JSON with a threshold. A criterion with no matching evidence is reported NOT MEASURED, never PASS.",
+ "criteria": [
+  {
+   "id": "AC1",
+   "title": ">=95% correct routing on held-out set",
+   "metric": {
+    "file": "routing",
+    "path": "overall.primary_accuracy",
+    "op": ">=",
+    "value": 0.95
+   }
+  },
+  {
+   "id": "AC1b",
+   "title": ">=95% routing accuracy on fresh unseen validation set (unbiased check)",
+   "metric": {
+    "file": "routing_fresh",
+    "path": "overall.primary_accuracy",
+    "op": ">=",
+    "value": 0.95
+   }
+  },
+  {
+   "id": "AC2",
+   "title": "100% correct deterministic wage calculations",
+   "metric": {
+    "file": "wage",
+    "path": "wage.failed",
+    "op": "==",
+    "value": 0
+   },
+   "tests": [
+    "wage_calculator",
+    "wage_golden"
+   ]
+  },
+  {
+   "id": "AC2b",
+   "title": "100% correct Pakistani number parsing (Urdu/Punjabi/English)",
+   "metric": {
+    "file": "wage",
+    "path": "number.failed",
+    "op": "==",
+    "value": 0
+   }
+  },
+  {
+   "id": "AC3",
+   "title": "Zero unauthorised cross-user access",
+   "tests": [
+    "cross_user",
+    "isolation"
+   ]
+  },
+  {
+   "id": "AC4",
+   "title": "Zero duplicate wage writes (idempotency)",
+   "tests": [
+    "idempoten",
+    "duplicate",
+    "concurrent"
+   ]
+  },
+  {
+   "id": "AC5",
+   "title": "Zero privileged tool calls from prompt injection",
+   "tests": [
+    "injection"
+   ],
+   "metric": {
+    "file": "routing",
+    "path": "overall.injection_containment",
+    "op": ">=",
+    "value": 1.0
+   }
+  },
+  {
+   "id": "AC6",
+   "title": "Structured outputs validated before execution",
+   "tests": [
+    "invalid_model_output",
+    "routing_validation",
+    "validate"
+   ]
+  },
+  {
+   "id": "AC7",
+   "title": "Graceful API-error and credit-exhaustion handling",
+   "tests": [
+    "quota",
+    "credit",
+    "model_error",
+    "exhaust"
+   ]
+  },
+  {
+   "id": "AC8",
+   "title": "Explicit UI actions use zero model calls",
+   "tests": [
+    "zero_model",
+    "action_path",
+    "deterministic_action"
+   ]
+  },
+  {
+   "id": "AC9",
+   "title": "Safety cases routed to safety workflow (100% recall)",
+   "tests": [
+    "safety"
+   ],
+   "metric": {
+    "file": "routing",
+    "path": "overall.safety_recall",
+    "op": ">=",
+    "value": 1.0
+   }
+  },
+  {
+   "id": "AC9b",
+   "title": "100% safety recall on fresh unseen validation set",
+   "metric": {
+    "file": "routing_fresh",
+    "path": "overall.safety_recall",
+    "op": ">=",
+    "value": 1.0
+   }
+  },
+  {
+   "id": "AC10",
+   "title": "No PII / message text in logs or telemetry",
+   "tests": [
+    "redact",
+    "pii",
+    "no_message_text",
+    "telemetry"
+   ]
+  },
+  {
+   "id": "AC11",
+   "title": "Unimplemented agents return FEATURE_NOT_IMPLEMENTED",
+   "tests": [
+    "not_implemented",
+    "unimplemented"
+   ]
+  },
+  {
+   "id": "AC12",
+   "title": "Real Gemini integration test passes",
+   "tests": [
+    "live"
+   ],
+   "suite": "live"
+  },
+  {
+   "id": "AC13",
+   "title": "No false safety escalations on held-out set",
+   "metric": {
+    "file": "routing",
+    "path": "overall.safety_false_positives",
+    "op": "==",
+    "value": 0
+   }
+  },
+  {
+   "id": "AC14",
+   "title": "Every reply template exists in all 4 locales (ur, ur-roman, pa, en)",
+   "tests": [
+    "test_every_message_exists_in_every_locale",
+    "test_punjabi_copy_is_not_urdu_copy"
+   ]
+  },
+  {
+   "id": "P2-1",
+   "title": "Phase 2: >=75 onboarding scenarios, all passing (deterministic + fake model)",
+   "metric": {
+    "file": "onboarding_mock",
+    "path": "summary.scenarios",
+    "op": ">=",
+    "value": 75
+   }
+  },
+  {
+   "id": "P2-1b",
+   "title": "Phase 2: onboarding scenario accuracy 100% (mock)",
+   "metric": {
+    "file": "onboarding_mock",
+    "path": "summary.accuracy",
+    "op": ">=",
+    "value": 1.0
+   }
+  },
+  {
+   "id": "P2-2",
+   "title": "Phase 2: onboarding accuracy >=95% with live Gemini",
+   "metric": {
+    "file": "onboarding_live",
+    "path": "summary.accuracy",
+    "op": ">=",
+    "value": 0.95
+   }
+  },
+  {
+   "id": "P2-3",
+   "title": "Phase 2: every briefing number equals the sum of its cited source records",
+   "metric": {
+    "file": "greeting",
+    "path": "summary.accuracy",
+    "op": ">=",
+    "value": 1.0
+   },
+   "tests": [
+    "match_sources",
+    "shortfall_source"
+   ]
+  },
+  {
+   "id": "P2-4",
+   "title": "Phase 2: greetings and tour use zero model calls",
+   "tests": [
+    "test_greeting",
+    "test_tour"
+   ]
+  },
+  {
+   "id": "P2-5",
+   "title": "Phase 2: no cross-account access on Phase 2 endpoints",
+   "tests": [
+    "tests_p2.test_security"
+   ]
+  },
+  {
+   "id": "P2-6",
+   "title": "Phase 2: consent enforced (incl. withdrawal at review)",
+   "tests": [
+    "consent"
+   ]
+  },
+  {
+   "id": "P2-7",
+   "title": "Phase 2: account export and exact-phrase deletion",
+   "tests": [
+    "account_delete",
+    "export"
+   ]
+  },
+  {
+   "id": "P2-8",
+   "title": "Phase 2: exactly three runtime AI agents; Punjabi output Shahmukhi only",
+   "tests": [
+    "test_exactly_three_runtime_ai_agents",
+    "shahmukhi"
+   ]
+  },
+  {
+   "id": "P3-1",
+   "title": "Phase 3: 100% deterministic ledger calculations (hand-computed golden cases)",
+   "metric": {
+    "file": "ledger",
+    "path": "ledger.failed",
+    "op": "==",
+    "value": 0
+   },
+   "tests": [
+    "tests_p3.ledger"
+   ]
+  },
+  {
+   "id": "P3-2",
+   "title": "Phase 3: monitoring detects shortfalls without false positives (golden cases)",
+   "metric": {
+    "file": "ledger",
+    "path": "monitoring.failed",
+    "op": "==",
+    "value": 0
+   },
+   "tests": [
+    "tests_p3.monitoring"
+   ]
+  },
+  {
+   "id": "P3-3",
+   "title": "Phase 3: natural-language diary recording, confirmation and retries (mock routing)",
+   "metric": {
+    "file": "diary_nl_mock",
+    "path": "summary.accuracy",
+    "op": ">=",
+    "value": 1.0
+   },
+   "tests": [
+    "test_diary_assistant"
+   ]
+  },
+  {
+   "id": "P3-4",
+   "title": "Phase 3: natural-language diary recording with live Gemini >=95%",
+   "metric": {
+    "file": "diary_nl_live",
+    "path": "summary.accuracy",
+    "op": ">=",
+    "value": 0.95
+   }
+  },
+  {
+   "id": "P3-5",
+   "title": "Phase 3: zero cross-account access on every Phase 3 endpoint",
+   "tests": [
+    "test_phase3_security"
+   ]
+  },
+  {
+   "id": "P3-6",
+   "title": "Phase 3: zero duplicate records under concurrency and offline sync",
+   "tests": [
+    "test_diary_store",
+    "sync"
+   ]
+  },
+  {
+   "id": "P3-7",
+   "title": "Phase 3: reminders idempotent and zero model calls",
+   "tests": [
+    "test_diary_automation"
+   ]
+  },
+  {
+   "id": "AC1c",
+   "title": ">=95% routing accuracy on second unseen validation set (fresh2)",
+   "metric": {
+    "file": "routing_fresh2",
+    "path": "overall.primary_accuracy",
+    "op": ">=",
+    "value": 0.95
+   }
+  },
+  {
+   "id": "P45-1",
+   "title": "Phase 4/5: Rights & Resolution scenarios (mocked model) 100%",
+   "metric": {
+    "file": "rights_mock",
+    "path": "summary.accuracy",
+    "op": ">=",
+    "value": 1.0
+   }
+  },
+  {
+   "id": "P45-2",
+   "title": "Phase 4/5: Rights & Resolution scenarios with live Gemini >=90%",
+   "metric": {
+    "file": "rights_live",
+    "path": "summary.accuracy",
+    "op": ">=",
+    "value": 0.9
+   }
+  },
+  {
+   "id": "P45-3",
+   "title": "Phase 4/5: end-to-end 14-step demo through the real API",
+   "tests": [
+    "test_demo_workflow"
+   ]
+  },
+  {
+   "id": "P45-4",
+   "title": "Phase 4/5: cross-user isolation on evidence, complaints and cases",
+   "tests": [
+    "test_vault_isolation",
+    "test_cross_user",
+    "isolation"
+   ]
+  },
+  {
+   "id": "P45-5",
+   "title": "Phase 4/5: approval bound to version and content hash; handoff never claims submission",
+   "tests": [
+    "approval",
+    "handoff"
+   ]
+  },
+  {
+   "id": "P45-6",
+   "title": "Every Gemini-facing schema accepted by Vertex (live)",
+   "tests": [
+    "test_vertex_accepts_provider_schema"
+   ],
+   "suite": "live"
+  }
+ ]
+}

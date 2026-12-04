@@ -1,0 +1,14 @@
+{
+  "chirp_2": {
+    "unit": "billed_second",
+    "usd_per_minute": "0.016",
+    "source_url": "https://cloud.google.com/speech-to-text/pricing",
+    "retrieved_on": "2026-12-01"
+  },
+  "chirp3-hd": {
+    "unit": "character",
+    "usd_per_million": "30",
+    "source_url": "https://cloud.google.com/text-to-speech/pricing",
+    "retrieved_on": "2026-12-01"
+  }
+}

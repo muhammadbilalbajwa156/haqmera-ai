@@ -1,0 +1,55 @@
+name: CI
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.32"
+      - run: uv sync --frozen
+      - run: uv run ruff check backend scripts
+      - run: uv run ruff format --check backend scripts
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: google-github-actions/setup-gcloud@v3
+        with:
+          install_components: cloud-firestore-emulator
+      - name: Start Firestore emulator and run pytest
+        env:
+          FIRESTORE_EMULATOR_HOST: 127.0.0.1:8150
+          GOOGLE_CLOUD_PROJECT: demo-haqmera
+        run: |
+          gcloud emulators firestore start --host-port="$FIRESTORE_EMULATOR_HOST" --project="$GOOGLE_CLOUD_PROJECT" > "$RUNNER_TEMP/firestore.log" 2>&1 &
+          emulator_pid=$!
+          trap 'kill "$emulator_pid" 2>/dev/null || true' EXIT
+          if ! curl --silent --show-error --fail --retry 30 --retry-connrefused --retry-delay 2 --max-time 3 "http://$FIRESTORE_EMULATOR_HOST/" > /dev/null; then
+            cat "$RUNNER_TEMP/firestore.log"
+            exit 1
+          fi
+          uv run pytest -q
+
+  web:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: mobile
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: mobile/package-lock.json
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - run: npm run build:web

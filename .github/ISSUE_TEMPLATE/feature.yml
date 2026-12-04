@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest an improvement to a worker or developer workflow.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Describe who encounters the problem and what they are trying to do. Use fictional worker data.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: Explain what would improve the workflow and how you would verify it.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and sources
+      description: Include relevant languages, scripts, accessibility needs or platforms. Link verified official sources for any proposed changes to legal or wage information.

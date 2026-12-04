@@ -1,0 +1,12 @@
+node_modules
+.expo
+.vercel
+dist
+test-results
+playwright-report
+.env
+.env.*
+*.pem
+*.key
+*service-account*.json
+*credentials*.json

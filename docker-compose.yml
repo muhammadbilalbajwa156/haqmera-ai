@@ -1,0 +1,49 @@
+services:
+  backend:
+    build: .
+    environment:
+      ENVIRONMENT: development
+      STORAGE_BACKEND: local-dev
+      LOCAL_DATA_FILE: .local_data/haqmera.local.json
+      AUTH_MODE: dev
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      ROUTER_MODEL: ${ROUTER_MODEL:-gemini-3.5-flash-lite}
+      LIGHTWEIGHT_MODEL: ${LIGHTWEIGHT_MODEL:-gemini-3.5-flash-lite}
+      REASONING_MODEL: ${REASONING_MODEL:-gemini-3.8-flash}
+      OTEL_EXPORTER: "none"
+    command:
+      - sh
+      - -ec
+      - |
+        umask 077
+        python -c 'import secrets; print(secrets.token_urlsafe(48))' > /tmp/haqmera-dev-auth
+        export DEV_AUTH_SECRET="$$(cat /tmp/haqmera-dev-auth)"
+        export AI_PROVIDER=disabled
+        if [ -n "$$GEMINI_API_KEY" ]; then
+          export AI_PROVIDER=gemini_api
+          export PRICING_TABLE_PATH=backend/haqmera/observability/gemini_api_pricing.json
+        fi
+        exec uvicorn haqmera.main:app --host 0.0.0.0 --port 8000 --no-access-log --ws-max-size 16384 --ws-max-queue 8
+    ports:
+      - "127.0.0.1:${BACKEND_PORT:-8000}:8000"
+    volumes:
+      - local-data:/app/.local_data
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://localhost:8000/ready', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 15
+  web:
+    build:
+      context: mobile
+      args:
+        EXPO_PUBLIC_LOCAL_DEV_LOGIN: "true"
+    environment:
+      HAQMERA_API_ORIGIN: http://backend:8000
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${WEB_PORT:-3000}:8080"
+volumes:
+  local-data:

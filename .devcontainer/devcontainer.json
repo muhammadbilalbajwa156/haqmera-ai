@@ -1,0 +1,14 @@
+{
+  "name": "HaqMera",
+  "build": { "dockerfile": "Dockerfile" },
+  "features": {
+    "ghcr.io/devcontainers/features/node:2": { "version": "22" }
+  },
+  "remoteUser": "vscode",
+  "postCreateCommand": "make setup",
+  "forwardPorts": [3000, 8000],
+  "portsAttributes": {
+    "3000": { "label": "HaqMera web" },
+    "8000": { "label": "FastAPI" }
+  }
+}

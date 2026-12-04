@@ -1,0 +1,95 @@
+{"id": "number-01", "category": "ascii", "text": "800", "expected": "800"}
+{"id": "number-02", "category": "ascii", "text": "0009", "expected": "9"}
+{"id": "number-03", "category": "ascii", "text": "750.5", "expected": "750.5"}
+{"id": "number-04", "category": "ascii", "text": "0.75", "expected": "0.75"}
+{"id": "number-05", "category": "ascii", "text": "100000", "expected": "100000"}
+{"id": "number-06", "category": "ascii", "text": "400.00", "expected": "400"}
+{"id": "number-07", "category": "grouped", "text": "1,200", "expected": "1200"}
+{"id": "number-08", "category": "grouped", "text": "10,500.75", "expected": "10500.75"}
+{"id": "number-09", "category": "grouped", "text": "125,000", "expected": "125000"}
+{"id": "number-10", "category": "grouped", "text": "1,00,000", "expected": "100000"}
+{"id": "number-11", "category": "grouped", "text": "12,34,567", "expected": "1234567"}
+{"id": "number-12", "category": "grouped", "text": "2,050", "expected": "2050"}
+{"id": "number-13", "category": "grouped", "text": "۱٬۲۵۰", "expected": "1250"}
+{"id": "number-14", "category": "grouped", "text": "۲٬۵۰۰٫۵۰", "expected": "2500.50"}
+{"id": "number-15", "category": "grouped", "text": "٤٬١٠٠٫٢٥", "expected": "4100.25"}
+{"id": "number-16", "category": "arabic_indic", "text": "٨٠٠", "expected": "800"}
+{"id": "number-17", "category": "arabic_indic", "text": "١٣٧٥", "expected": "1375"}
+{"id": "number-18", "category": "arabic_indic", "text": "٠٫٥", "expected": "0.5"}
+{"id": "number-19", "category": "arabic_indic", "text": "١٢٥٠.٥٠", "expected": "1250.50"}
+{"id": "number-20", "category": "arabic_indic", "text": "٩٩٩٩", "expected": "9999"}
+{"id": "number-21", "category": "arabic_indic", "text": "١٢٣.٤٥", "expected": "123.45"}
+{"id": "number-22", "category": "eastern_arabic", "text": "۸۰۰", "expected": "800"}
+{"id": "number-23", "category": "eastern_arabic", "text": "۱۶۵۰", "expected": "1650"}
+{"id": "number-24", "category": "eastern_arabic", "text": "۹۰۰.۲۵", "expected": "900.25"}
+{"id": "number-25", "category": "eastern_arabic", "text": "۷۵۰", "expected": "750"}
+{"id": "number-26", "category": "eastern_arabic", "text": "۶۰۰٫۵۰", "expected": "600.50"}
+{"id": "number-27", "category": "eastern_arabic", "text": "۱۲۳۴۵", "expected": "12345"}
+{"id": "number-28", "category": "compact", "text": "1.5k", "expected": "1500"}
+{"id": "number-29", "category": "compact", "text": "1.2k", "expected": "1200"}
+{"id": "number-30", "category": "compact", "text": "2.75K", "expected": "2750"}
+{"id": "number-31", "category": "compact", "text": "0.8k", "expected": "800"}
+{"id": "number-32", "category": "compact", "text": "3k", "expected": "3000"}
+{"id": "number-33", "category": "compact", "text": "۱٫۵k", "expected": "1500"}
+{"id": "number-34", "category": "compact", "text": "10.25k", "expected": "10250"}
+{"id": "number-35", "category": "compact", "text": "1.25K", "expected": "1250"}
+{"id": "number-36", "category": "urdu_words", "text": "آٹھ سو", "expected": "800"}
+{"id": "number-37", "category": "urdu_words", "text": "نو سو", "expected": "900"}
+{"id": "number-38", "category": "urdu_words", "text": "بارہ سو", "expected": "1200"}
+{"id": "number-39", "category": "urdu_words", "text": "ڈیڑھ ہزار", "expected": "1500"}
+{"id": "number-40", "category": "urdu_words", "text": "ساڑھے بارہ سو", "expected": "1250"}
+{"id": "number-41", "category": "urdu_words", "text": "پونے دو ہزار", "expected": "1750"}
+{"id": "number-42", "category": "urdu_words", "text": "سوا ہزار", "expected": "1250"}
+{"id": "number-43", "category": "urdu_words", "text": "دو ہزار پانچ سو", "expected": "2500"}
+{"id": "number-44", "category": "urdu_words", "text": "پانچ سو", "expected": "500"}
+{"id": "number-45", "category": "urdu_words", "text": "سات سو", "expected": "700"}
+{"id": "number-46", "category": "urdu_words", "text": "پندرہ سو", "expected": "1500"}
+{"id": "number-47", "category": "urdu_words", "text": "ساڑھے سات سو", "expected": "750"}
+{"id": "number-48", "category": "urdu_words", "text": "تین ہزار", "expected": "3000"}
+{"id": "number-49", "category": "urdu_words", "text": "ایک لاکھ", "expected": "100000"}
+{"id": "number-50", "category": "urdu_words", "text": "چھ سو", "expected": "600"}
+{"id": "number-51", "category": "roman_words", "text": "baara sau", "expected": "1200"}
+{"id": "number-52", "category": "roman_words", "text": "bara sau", "expected": "1200"}
+{"id": "number-53", "category": "roman_words", "text": "dedh hazar", "expected": "1500"}
+{"id": "number-54", "category": "roman_words", "text": "derh hazaar", "expected": "1500"}
+{"id": "number-55", "category": "roman_words", "text": "aath sau", "expected": "800"}
+{"id": "number-56", "category": "roman_words", "text": "nau so", "expected": "900"}
+{"id": "number-57", "category": "roman_words", "text": "do hazar", "expected": "2000"}
+{"id": "number-58", "category": "roman_words", "text": "sawa hazar", "expected": "1250"}
+{"id": "number-59", "category": "roman_words", "text": "pone do hazar", "expected": "1750"}
+{"id": "number-60", "category": "roman_words", "text": "saarhay saat sau", "expected": "750"}
+{"id": "number-61", "category": "roman_words", "text": "paanch sau", "expected": "500"}
+{"id": "number-62", "category": "roman_words", "text": "saat so", "expected": "700"}
+{"id": "number-63", "category": "roman_words", "text": "das hazaar", "expected": "10000"}
+{"id": "number-64", "category": "roman_words", "text": "aik lakh", "expected": "100000"}
+{"id": "number-65", "category": "roman_words", "text": "che sau", "expected": "600"}
+{"id": "number-66", "category": "invalid", "text": "unknown", "expected": null}
+{"id": "number-67", "category": "invalid", "text": "pata nahin", "expected": null}
+{"id": "number-68", "category": "invalid", "text": "8,00,0", "expected": null}
+{"id": "number-69", "category": "invalid", "text": "123..45", "expected": null}
+{"id": "number-70", "category": "invalid", "text": "1.2.3k", "expected": null}
+{"id": "number-71", "category": "invalid", "text": "NaN", "expected": null}
+{"id": "number-72", "category": "invalid", "text": "aaj", "expected": null}
+{"id": "number-73", "category": "invalid", "text": "۸۰۰ یا ۹۰۰", "expected": null}
+{"id": "number-pa-001", "category": "punjabi", "text": "اٹھ سو", "expected": "800"}
+{"id": "number-pa-002", "category": "punjabi", "text": "پنج سو", "expected": "500"}
+{"id": "number-pa-003", "category": "punjabi", "text": "ستّ سو", "expected": "700"}
+{"id": "number-pa-004", "category": "punjabi", "text": "باراں سو", "expected": "1200"}
+{"id": "number-pa-005", "category": "punjabi", "text": "یاراں سو", "expected": "1100"}
+{"id": "number-pa-006", "category": "punjabi", "text": "تیراں سو", "expected": "1300"}
+{"id": "number-pa-007", "category": "punjabi", "text": "پندراں سو", "expected": "1500"}
+{"id": "number-pa-008", "category": "punjabi", "text": "ستاراں سو", "expected": "1700"}
+{"id": "number-pa-009", "category": "punjabi", "text": "ساڈھے نو سو", "expected": "950"}
+{"id": "number-pa-010", "category": "punjabi", "text": "ڈیڑھ ہزار", "expected": "1500"}
+{"id": "number-pa-011", "category": "punjabi", "text": "ڈھائی ہزار", "expected": "2500"}
+{"id": "number-pa-012", "category": "punjabi", "text": "سوا سو", "expected": "125"}
+{"id": "number-pa-013", "category": "punjabi", "text": "nau sau", "expected": "900"}
+{"id": "number-pa-014", "category": "punjabi", "text": "chhe sau", "expected": "600"}
+{"id": "number-pa-015", "category": "punjabi", "text": "dhai sau", "expected": "250"}
+{"id": "number-pa-016", "category": "punjabi", "text": "dedh sau", "expected": "150"}
+{"id": "number-pa-017", "category": "punjabi", "text": "paune do hazar", "expected": "1750"}
+{"id": "number-pa-018", "category": "punjabi", "text": "sava do hazar", "expected": "2250"}
+{"id": "number-pa-019", "category": "punjabi", "text": "baaran sau", "expected": "1200"}
+{"id": "number-pa-020", "category": "punjabi", "text": "tera sau", "expected": "1300"}
+{"id": "number-pa-021", "category": "punjabi", "text": "das hazar", "expected": "10000"}
+{"id": "number-pa-022", "category": "punjabi", "text": "١٬٢٠٠", "expected": "1200"}

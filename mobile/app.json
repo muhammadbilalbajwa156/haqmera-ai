@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "HaqMera",
+    "slug": "haqmera",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.haqmera.mobile"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": ["expo-font"]
+  }
+}

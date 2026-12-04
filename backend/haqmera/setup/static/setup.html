@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Set up HaqMera</title>
+  <link rel="stylesheet" href="/manage-assets/console.css">
+  <script type="module" src="/manage-assets/setup.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="shell navigation">
+      <a class="brand" href="/" aria-label="HaqMera app"><span class="brand-mark" aria-hidden="true">H</span>HaqMera</a>
+      <nav aria-label="Main navigation">
+        <a href="/setup" aria-current="page">Setup</a><a href="/admin">Admin console</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell">
+    <section class="hero">
+      <div>
+        <p class="eyebrow"><span></span> Self-hosted installation</p>
+        <h1>Set up HaqMera</h1>
+        <p>Connect your services and create the administrator password for this installation.</p>
+      </div>
+      <div class="hero-mark" aria-hidden="true"><span>H</span></div>
+    </section>
+
+    <section id="wizard" aria-label="Setup wizard">
+      <ol class="steps" aria-label="Setup progress">
+        <li id="step-code" aria-current="step"><span>1</span> Authorize setup</li>
+        <li id="step-services"><span>2</span> Verify services</li>
+        <li id="step-password"><span>3</span> Create password</li>
+      </ol>
+
+      <section id="authorize" class="panel authorization" aria-labelledby="authorize-title">
+        <div>
+          <h2 id="authorize-title">Enter your setup code</h2>
+          <p>Find the one-time code in the server’s startup output.</p>
+        </div>
+        <form id="code-form" class="inline-form">
+          <label for="setup-code">Setup code</label>
+          <div class="input-row">
+            <input id="setup-code" name="setup_code" type="text" placeholder="XXXX-XXXX" maxlength="9"
+                   required autocomplete="off" autocapitalize="characters" spellcheck="false">
+            <button class="primary" type="submit">Verify code <span aria-hidden="true">→</span></button>
+          </div>
+        </form>
+      </section>
+      <p id="setup-note" class="notice" role="status" hidden></p>
+
+      <section class="service-section" aria-labelledby="services-title">
+        <div class="section-head">
+          <div><h2 id="services-title" tabindex="-1">Service connections</h2><p>Configure provider credentials on the server.</p></div>
+          <button id="run-all" class="secondary" type="button" disabled>Check all connections</button>
+        </div>
+        <div id="check-progress" class="check-progress" hidden>
+          <label for="required-progress" id="required-progress-label">Required checks</label>
+          <progress id="required-progress" value="0" max="1"></progress>
+        </div>
+        <div id="setup-services" class="service-grid"></div>
+      </section>
+
+      <section id="create-password" class="panel password-panel" aria-labelledby="password-title" hidden>
+        <div><h2 id="password-title">Create an admin password</h2><p>Use at least 12 characters.</p></div>
+        <form id="password-form" class="password-form">
+          <div><label for="first-password">New password</label>
+            <input id="first-password" type="password" required minlength="12" maxlength="1024"
+                   autocomplete="new-password"></div>
+          <div><label for="confirm-password">Confirm password</label>
+            <input id="confirm-password" type="password" required minlength="12" maxlength="1024"
+                   autocomplete="new-password"></div>
+          <button id="complete" class="primary" type="submit" disabled>Finish setup <span aria-hidden="true">→</span></button>
+          <p id="password-note" class="notice" role="status" hidden></p>
+        </form>
+      </section>
+    </section>
+
+    <section id="ready" class="panel ready" aria-labelledby="ready-title" hidden>
+      <span class="ready-check" aria-hidden="true">✓</span>
+      <h2 id="ready-title" tabindex="-1">Your HaqMera is ready</h2>
+      <p>Sign in to manage service health, features, and usage for this installation.</p>
+      <div class="button-row"><a class="primary button" href="/admin">Open admin console <span aria-hidden="true">→</span></a>
+        <a class="secondary button" href="/">Open the app</a></div>
+    </section>
+  </main>
+  <footer class="shell footer"><span>HaqMera</span><a href="/docs">API documentation ↗</a></footer>
+</body>
+</html>

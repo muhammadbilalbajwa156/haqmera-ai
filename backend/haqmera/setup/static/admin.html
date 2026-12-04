@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>HaqMera Admin Console</title>
+  <link rel="stylesheet" href="/manage-assets/console.css">
+  <script type="module" src="/manage-assets/admin.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="shell navigation">
+      <a class="brand" href="/" aria-label="HaqMera app"><span class="brand-mark" aria-hidden="true">H</span>HaqMera</a>
+      <nav aria-label="Main navigation">
+        <a href="/">Open app ↗</a><a href="/showcase.html">Judges showcase ↗</a><a href="/docs">API docs ↗</a>
+        <button id="signout" type="button" class="secondary" hidden>Sign out</button>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell">
+    <section class="hero">
+      <div>
+        <p class="eyebrow"><span></span> Self-hosted installation</p>
+        <h1>Admin console</h1>
+        <p>Monitor services, manage features, and review production readiness.</p>
+      </div>
+      <div class="hero-mark" aria-hidden="true"><span>H</span></div>
+    </section>
+
+    <section id="sign-in" class="panel authorization" aria-labelledby="signin-title">
+      <div>
+        <h2 id="signin-title">Sign in as administrator</h2>
+        <p>Use the password you created during setup.</p>
+        <a href="/setup">Go to setup wizard ↗</a>
+      </div>
+      <form id="login-form" class="inline-form">
+        <label for="login-password">Admin password</label>
+        <div class="input-row">
+          <input id="login-password" type="password" required maxlength="1024" autocomplete="current-password">
+          <button type="submit" class="primary">Sign in <span aria-hidden="true">→</span></button>
+        </div>
+      </form>
+    </section>
+    <p id="admin-note" class="notice" role="status" hidden></p>
+
+    <div id="dashboard" hidden>
+      <section aria-labelledby="usage-title" class="usage">
+        <div class="section-head"><div><h2 id="usage-title" tabindex="-1">Agent usage</h2>
+          <p>Recent requests handled by this server process.</p></div>
+          <button id="refresh-usage" class="secondary" type="button">Refresh usage</button>
+        </div>
+        <dl class="metrics">
+          <div class="panel"><dt>Requests</dt><dd id="usage-requests">—</dd></div>
+          <div class="panel"><dt>Model calls</dt><dd id="usage-calls">—</dd></div>
+          <div class="panel"><dt>Estimated cost</dt><dd id="usage-cost">—</dd></div>
+          <div class="panel"><dt>Recorded errors</dt><dd id="usage-errors">—</dd></div>
+        </dl>
+      </section>
+
+      <div class="dashboard-grid">
+        <section aria-labelledby="health-title" class="health">
+          <div class="section-head">
+            <div><h2 id="health-title">Service health</h2><p>Connectivity for your configured providers.</p></div>
+            <button type="button" id="refresh-health" class="secondary">Re-check all</button>
+          </div>
+          <p id="health-note" class="notice" role="status" hidden></p>
+          <div id="admin-services" class="service-grid dense"></div>
+        </section>
+        <section aria-labelledby="features-title">
+          <div class="section-head"><div><h2 id="features-title">Feature controls</h2>
+            <p>Changes apply to this installation.</p></div></div>
+          <div id="features" class="panel features"></div>
+          <p id="features-note" class="notice" role="status" hidden></p>
+        </section>
+      </div>
+
+      <section aria-labelledby="checklist-title" class="production">
+        <div class="section-head">
+          <div><h2 id="checklist-title">Production checklist</h2>
+            <p>Review these items before opening the app to workers.</p></div>
+          <button type="button" id="refresh-checklist" class="secondary">Refresh checklist</button>
+        </div>
+        <ul id="checklist" class="panel checklist"></ul>
+      </section>
+
+      <section class="panel password-panel" aria-labelledby="change-title">
+        <div><h2 id="change-title">Change admin password</h2><p>Saving a new password signs out active admin sessions.</p></div>
+        <form id="change-password" class="password-form">
+          <div><label for="old-password">Current password</label>
+            <input id="old-password" type="password" required maxlength="1024" autocomplete="current-password"></div>
+          <div><label for="new-password">New password (12+ characters)</label>
+            <input id="new-password" type="password" required minlength="12" maxlength="1024" autocomplete="new-password"></div>
+          <button class="primary" type="submit">Change password</button>
+          <p id="change-note" class="notice" role="status" hidden></p>
+        </form>
+      </section>
+    </div>
+  </main>
+  <footer class="shell footer"><span>HaqMera</span><a href="/setup">Setup wizard ↗</a></footer>
+</body>
+</html>

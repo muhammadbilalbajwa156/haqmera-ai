@@ -1,0 +1,302 @@
+# ruff: noqa: E501 - reviewed catalogue text in Urdu and Punjabi reads best unwrapped
+"""What each screen is for, tour controls, profile-question controls and the dashboard cards."""
+
+from __future__ import annotations
+
+from haqmera.assistant.knowledge import Entry
+
+
+def K(
+    id: str, topic: str, asks: list[str], ur: str, pa: str, en: str, *, action: str | None = None, fast: bool = True
+) -> Entry:
+    return Entry(id=id, topic=topic, asks=tuple(asks), say={"ur": ur, "pa": pa, "en": en}, action=action, fast=fast)
+
+
+SCREENS = [
+    K(
+        "screen.diary",
+        "screens",
+        [
+            "what can i do on the diary screen",
+            "diary screen",
+            "ڈائری میں کیا کر سکتا ہوں",
+            "ڈائری والا صفحہ",
+            "ڈائری وچ کی کر سکدا واں",
+            "diary ki screen par kya kar sakta hun",
+        ],
+        "ڈائری میں روزانہ ریکارڈ، حاضری اور ماہانہ آمدنی کے حصے ہیں۔ وہاں ادائیگی درج، پرانا ریکارڈ درست یا رپورٹ ڈاؤن لوڈ کر سکتے ہیں۔",
+        "ڈائری وچ روز دا ریکارڈ، حاضری تے مہینے دی کمائی دے حصے نیں۔ اُتھے ادائیگی لکھ، پرانا ریکارڈ ٹھیک یا رپورٹ ڈاؤن لوڈ کر سکدے او۔",
+        "Diary has Daily Record, Attendance and Monthly Earnings. You can add payments, edit records and download reports.",
+        action="wage_history",
+    ),
+    K(
+        "screen.cases",
+        "screens",
+        [
+            "what can i do in cases",
+            "cases screen",
+            "کیسز میں کیا کر سکتا ہوں",
+            "کیسز والا صفحہ",
+            "کیسز وچ کی کر سکدا واں",
+            "cases ke page par kya kya hai",
+        ],
+        "کیسز میں آپ شکایت کا مسودہ تیار کر سکتے ہیں، اسے دیکھ اور بدل سکتے ہیں، اور ہر کیس کی صورتحال دیکھ سکتے ہیں۔",
+        "کیسز وچ تسی شکایت دا مسودہ تیار کر سکدے او، ایہنوں ویکھ تے بدل سکدے او، تے ہر کیس دی حالت ویکھ سکدے او۔",
+        "In Cases you can prepare a complaint draft, review and change it, and see each case's status.",
+        action="complaint",
+    ),
+    K(
+        "screen.maps",
+        "screens",
+        [
+            "what is the maps screen for",
+            "maps screen",
+            "نقشے والا صفحہ کس لیے ہے",
+            "نقشے میں کیا ہے",
+            "نقشے وچ کی اے",
+            "maps wala safha kis kaam ka hai",
+        ],
+        "نقشے میں قریبی مزدور مدد کے تصدیق شدہ دفاتر اور جہاں دستیاب ہوں راستے دکھتے ہیں۔",
+        "نقشے وچ نیڑے دے مزدور مدد دے تصدیق شدہ دفتر تے جتھے ہون رستے دسدے نیں۔",
+        "Maps shows verified worker support offices near you and directions where available.",
+        action="help_centres",
+    ),
+    K(
+        "screen.profile",
+        "screens",
+        [
+            "what can i do in profile",
+            "profile screen",
+            "پروفائل میں کیا کر سکتا ہوں",
+            "پروفائل والا صفحہ",
+            "پروفائل وچ کی کر سکدا واں",
+            "profile ke page mein kya kar sakte hain",
+        ],
+        "پروفائل میں معلومات، ملازمت، زبان، آواز اور رازداری کے بٹن ہیں۔ آپ وہاں تعارف، ڈیٹا برآمد کرنے، حذف کرنے اور لاگ آؤٹ کے بٹن بھی دیکھیں گے۔",
+        "پروفائل وچ معلومات، نوکری، بولی، آواز تے رازداری دے بٹن نیں۔ تعارف، ڈیٹا کڈھن، مٹاؤن تے لاگ آؤٹ دے بٹن وی اوتھے نیں۔",
+        "Profile has your personal, job, language, voice and privacy controls. It also has the tour, data export, account deletion and log-out controls.",
+        action="open_settings",
+    ),
+    K(
+        "screen.speak",
+        "screens",
+        [
+            "what can i say on the speak screen",
+            "speak screen",
+            "بولیں والے صفحے پر کیا کہوں",
+            "میں کیا بول سکتا ہوں",
+            "میں کی بول سکدا واں",
+            "speak wali screen par kya bolun",
+        ],
+        "کام، اجرت، اپنے ریکارڈ یا ایپ کے بارے میں پوچھیں۔ مائیک میں بولیں یا «تحریر» میں سوال لکھیں۔",
+        "کم، مزدوری، اپنے حساب یا ایپ بارے پچھو۔ مائیک وچ بولو یا «لکھو» وچ سوال لکھو۔",
+        "Ask about work, pay, your saved details or using HaqMera. Speak into the mic or use Text.",
+        action="speak",
+    ),
+    K(
+        "screen.documents",
+        "screens",
+        [
+            "what is the documents screen",
+            "documents screen",
+            "دستاویزات والا صفحہ کیا ہے",
+            "دستاویزات میں کیا ہے",
+            "دستاویزاں وچ کی اے",
+            "documents wale hissay mein kya hota hai",
+        ],
+        "شکایت اور ثبوت کے مرکز کا «ثبوت کا ذخیرہ» فائلیں رکھنے اور دیکھنے کی جگہ ہے۔ ثبوت کو بعد میں شکایت کے ساتھ جوڑ سکتے ہیں۔",
+        "شکایت تے ثبوت دے مرکز دا «ثبوتاں دا ذخیرہ» فائلاں رکھن تے ویکھن دی تھاں اے۔ ثبوت نوں فیر شکایت نال جوڑ سکدے او۔",
+        "The Evidence vault in the Complaint & Evidence Centre is where you keep files that you may want to link to a complaint.",
+        action="complaint",
+    ),
+    K(
+        "screen.rights",
+        "rights",
+        [
+            "what is the my rights screen",
+            "rights screen",
+            "میرے حقوق والا صفحہ کیا ہے",
+            "حقوق کا صفحہ",
+            "حقاں والا صفحہ",
+            "haqooq wala safha kis liye",
+        ],
+        "«مزدور کے حقوق اور ملازمت» میں حقوق کے مددگار سے سوال کریں۔ وہ جانچے ہوئے قانونی ذرائع سے جواب دیتا ہے۔",
+        "«مزدور دے حق تے نوکری» وچ حقاں دے مددگار توں پچھو۔ اوہ جانچے ہوئے قانونی ذریعاں توں جواب دیندا اے۔",
+        "In Worker Rights & Employment, ask the Rights helper. It answers from reviewed legal sources.",
+        action="rights",
+        fast=False,
+    ),
+    K(
+        "screen.records",
+        "screens",
+        [
+            "what is work records",
+            "my records screen",
+            "کام کا ریکارڈ والا صفحہ",
+            "میرا ریکارڈ کیا ہے",
+            "کم دا ریکارڈ",
+            "work records ka safha kya hai",
+        ],
+        "«کام کا ریکارڈ» ڈائری کھولتا ہے۔ وہاں اپنی ادائیگی، کام اور حاضری کے اندراج دیکھیں۔",
+        "«کم دا ریکارڈ» ڈائری کھولدا اے۔ اُتھے اپنی ادائیگی، کم تے حاضری دے اندراج ویکھو۔",
+        "Work Records opens Diary, where you can see your saved payments, work and attendance.",
+        action="records",
+    ),
+    K(
+        "screen.notifications",
+        "screens",
+        [
+            "what are notifications for",
+            "notification screen",
+            "اطلاعات کس لیے ہیں",
+            "اطلاعات میں کیا آتا ہے",
+            "اطلاعاں وچ کی آندا اے",
+            "ittilaon wala safha kis kaam ka",
+        ],
+        "اطلاعات میں اجرت کی کمی کے الرٹ، یاد دہانیاں اور کیس کی تازہ خبریں آتی ہیں۔",
+        "اطلاعاں وچ مزدوری دی کمی دے الرٹ، یاد دہانیاں تے کیس دیاں تازہ خبراں آندیاں نیں۔",
+        "Notifications show short-pay alerts, reminders and case updates.",
+    ),
+    K(
+        "card.today",
+        "screens",
+        [
+            "what is today's wage card",
+            "aaj ki dihari card",
+            "آج کی دیہاڑی والا خانہ",
+            "ہوم پر آج کی رقم",
+            "اج دی دیہاڑی والا خانہ",
+            "what does the card for today's pay show",
+        ],
+        'یہ خانہ آج درج کی گئی رقم دکھاتا ہے۔ ابھی کچھ درج نہ ہو تو "دیہاڑی درج کریں" دبائیں۔',
+        'ایہہ خانہ اج لکھوائی رقم وکھاندا اے۔ حالے کجھ نہ لکھیا ہووے تے "دیہاڑی لکھواؤ" دباؤ۔',
+        "This card shows the pay recorded today. If nothing is recorded yet, press Record wage.",
+        action="record_wage",
+    ),
+    K(
+        "card.monthly",
+        "screens",
+        [
+            "what is the monthly wages card",
+            "mahine ka card",
+            "مہینے کی کمائی والا خانہ",
+            "ماہانہ رقم کا خانہ",
+            "مہینے دی کمائی والا خانہ",
+            "what does the Home card for monthly wages show",
+        ],
+        "یہ خانہ اس مہینے آپ کی درج کی گئی کل رقم دکھاتا ہے۔ اس پر دبا کر ہر دن کی تفصیل دیکھیں۔",
+        "ایہہ خانہ ایس مہینے تہاڈی لکھوائی کل رقم وکھاندا اے۔ ایہدے اُتے دبا کے ہر دن دی تفصیل ویکھو۔",
+        "This card shows the total pay you recorded this month. Open it to see each day.",
+        action="wage_history",
+    ),
+    K(
+        "card.unavailable",
+        "screens",
+        [
+            "why does it say unavailable",
+            "data not loading",
+            "dastiyab nahi",
+            "دستیاب نہیں کیوں لکھا ہے",
+            "معلومات نہیں کھل رہی",
+            "دستیاب نئیں کیوں",
+        ],
+        'اس کا مطلب ہے کہ وہ حصہ ابھی لوڈ نہیں ہو سکا، عموماً کمزور انٹرنیٹ کی وجہ سے۔ "دوبارہ کوشش" دبائیں؛ آپ کا ریکارڈ محفوظ ہے۔',
+        'ایہدا مطلب اے کہ اوہ حصہ حالے لوڈ نئیں ہو سکیا، عموماً کمزور انٹرنیٹ پاروں۔ "دوبارہ کوشش" دباؤ؛ تہاڈا ریکارڈ محفوظ اے۔',
+        "It means that section could not load yet, usually because of a weak connection. Press Retry; your records "
+        "are safe.",
+    ),
+    K(
+        "record.typing",
+        "wages",
+        [
+            "can i type the amount",
+            "record without speaking",
+            "likh kar raqam",
+            "رقم لکھ کر درج کر سکتا ہوں",
+            "بغیر بولے دیہاڑی",
+            "رقم لکھ کے",
+        ],
+        'جی، "دیہاڑی درج کریں" دبائیں اور "ملنے والی رقم" کے خانے میں رقم لکھیں، پھر تصدیق کریں۔',
+        'جی، "دیہاڑی لکھواؤ" دباؤ تے "ملی رقم" دے خانے وچ رقم لکھو، فیر تصدیق کرو۔',
+        "Yes. Press Record wage, type the amount in Amount received, then confirm.",
+        action="record_wage",
+    ),
+]
+
+CONTROLS = [
+    K(
+        "tour.replay",
+        "tour",
+        ["play the tour again", "replay tour", "tour dobara", "ٹور دوبارہ چلائیں", "ٹور پھر سے", "ٹور فیر چلاؤ"],
+        'ایپ ٹور کھول کر "ٹور دوبارہ چلائیں" دبائیں، یا کہیں "ایپ ٹور دکھائیں"۔',
+        'ایپ ٹور کھول کے "ٹور فیر چلاؤ" دباؤ، یا آکھو "ایپ ٹور وکھاؤ"۔',
+        'Open the app tour and press Replay tour, or say "show the app tour".',
+        action="open_tour",
+    ),
+    K(
+        "tour.skip",
+        "tour",
+        ["skip the tour", "i don't want the tour", "tour chhor do", "ٹور چھوڑ دیں", "ٹور نہیں دیکھنا", "ٹور چھڈ دیو"],
+        '"ایپ ٹور چھوڑیں" دبائیں۔ آپ بعد میں جب چاہیں ٹور دوبارہ دیکھ سکتے ہیں۔',
+        '"ایپ ٹور چھڈو" دباؤ۔ تسی بعد وچ جدوں چاہو ٹور فیر ویکھ سکدے او۔',
+        "Press Skip App Tour. You can watch it again any time later.",
+    ),
+    K(
+        "tour.pause",
+        "tour",
+        ["pause the tour", "stop the tour for now", "tour roko", "ٹور روکیں", "ٹور تھوڑی دیر روکو", "ٹور روکو"],
+        '"ٹور روکیں" دبائیں، اور واپس آ کر "ٹور چلائیں" سے وہیں سے شروع کریں۔',
+        '"ٹور روکو" دباؤ، تے واپس آ کے "ٹور چلاؤ" نال اوتھوں ای شروع کرو۔',
+        "Press Pause tour, then Play tour to continue from the same step.",
+    ),
+    K(
+        "onboarding.go_back",
+        "profile",
+        [
+            "go back to the previous question",
+            "pichla sawal",
+            "پچھلے سوال پر جائیں",
+            "پچھلا سوال",
+            "پچھلے سوال تے چلو",
+            "profile banate hue pichlay sawal par jaoon",
+        ],
+        'جس سوال کا جواب بدلنا ہے اس کا نام لیں، جیسے "میرا نام غلط ہے"، میں اسی سوال پر واپس جاؤں گا۔ جائزے میں "نام والے سوال سے دوبارہ دیکھیں" بھی موجود ہے۔',
+        'جس سوال دا جواب بدلنا اے اوہدا ناں لوو، جیویں "میرا ناں غلط اے"، میں اوسے سوال اُتے واپس جاواں گا۔ جائزے وچ "ناں والے سوال توں فیر ویکھو" وی موجود اے۔',
+        'Name the answer you want to change, like "my name is wrong", and I go back to that question. In the '
+        "review there is also Review from the name question.",
+    ),
+    K(
+        "onboarding.after",
+        "profile",
+        [
+            "what happens after my profile is done",
+            "profile complete then what",
+            "پروفائل کے بعد کیا ہو گا",
+            "پروفائل مکمل ہو گیا اب",
+            "پروفائل توں بعد کی ہووے گا",
+            "where does the app go after setup",
+        ],
+        "پروفائل محفوظ ہونے کے بعد ہوم صفحہ کھلتا ہے۔ وہاں سے آپ روز کی دیہاڑی درج کریں، میں حساب رکھوں گا اور کمی ہو تو بتاؤں گا۔",
+        "پروفائل محفوظ ہون توں بعد ہوم صفحہ کھلدا اے۔ اوتھوں تسی روز دی دیہاڑی لکھواؤ، میں حساب رکھاں گا تے کمی ہووے تے دساں گا۔",
+        "Once your profile is saved, the Home screen opens. Record your pay each day there; I keep the account and "
+        "tell you if anything is short.",
+    ),
+    K(
+        "greeting.daily",
+        "settings",
+        [
+            "why do you greet me every day",
+            "greeting once a day",
+            "salam har roz",
+            "آپ ہر روز سلام کیوں کرتے ہیں",
+            "روز کا سلام",
+            "ہر روز سلام کیوں",
+        ],
+        "اگر «روز ایک بار» چنا ہے تو ہوم پر دن کا سلام آتا ہے۔ «خودکار صوتی سلام» میں اسے بدل سکتے ہیں۔",
+        "جے «روز اک وار» چنیا اے تے ہوم اُتے دن دا سلام آندا اے۔ «آپے بولیا سلام» وچ ایہہ بدل سکدے او۔",
+        "With Once per day selected, Home can greet you daily. Change it in Automatic Spoken Greetings in Profile.",
+        action="open_settings",
+    ),
+]
+
+SCREENS_ALL: list[Entry] = [*SCREENS, *CONTROLS]

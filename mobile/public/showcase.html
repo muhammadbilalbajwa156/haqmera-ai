@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b5d34" />
+    <meta
+      name="description"
+      content="HaqMera judges showcase for the GDG DevFest Pakistan 2026 Buildathon: the live app in a phone frame, feature highlights, project and technical details, and a private scoring sheet."
+    />
+    <title>HaqMera — Judges Showcase</title>
+    <link rel="stylesheet" href="showcase/theme.css" />
+    <script src="showcase/preview.js" defer></script>
+  </head>
+  <body>
+    <div class="backdrop" aria-hidden="true">
+      <div class="flag-sweep"></div>
+      <svg class="crescent" viewBox="0 0 160 152">
+        <path d="M49 10C20 27 13 65 33 94c19 27 55 35 85 20-18 30-57 41-88 21A73 73 0 0 1 49 10Z" fill="currentColor" />
+        <path d="m106 18 9 15 18-3-12 14 9 15-16-7-12 14 2-18-17-7 18-4Z" fill="currentColor" />
+      </svg>
+      <svg class="lahore" viewBox="0 0 615 348">
+        <defs>
+          <linearGradient id="skyline" x2="0" y2="1">
+            <stop stop-color="#478972" /><stop offset="1" stop-color="#a0c4ae" />
+          </linearGradient>
+          <linearGradient id="tower">
+            <stop stop-color="#94b9a9" /><stop offset=".47" stop-color="#56817a" /><stop offset="1" stop-color="#769e8a" />
+          </linearGradient>
+          <linearGradient id="mist" x2="0" y2="1">
+            <stop stop-color="#f7f8f5" stop-opacity="0" /><stop offset=".9" stop-color="#f7f8f5" />
+          </linearGradient>
+        </defs>
+        <g fill="url(#skyline)">
+          <path opacity=".55" d="M52 282h87v-19h14v-16h12l7-10 8 10h15v16h8v25h20v-48h12v-14h14l7-9 7 9h19v14h11v45h185v-52h16v-19h18l10-10 10 10h24v20h12v43h47v66H52Z" />
+          <path opacity=".75" d="M215 302h49v-40c-19 3-25-15-18-21-6-14 5-21 18-19-2-9 15-18 22-9 9-10 26-4 26 8 17-5 27 4 23 15 9 13-9 26-26 25v40h228v-23c-26 0-32-15-21-24-3-13 13-18 25-15 0-11 15-15 23-8 11-7 26-1 26 9 19-1 29 9 20 19 6 13-8 20-25 18v25h30v44H215Z" />
+        </g>
+        <g fill="url(#tower)">
+          <path d="M443 8h2v14c6 5 7 10 6 16l-1 5h-12l-1-5c-1-6 0-11 6-16Z" />
+          <path d="M438 42h12l1 26h-14Zm-3 27h18l3 4-5 6h-14l-5-6Zm3 10h12v30l7 7-5 6h-16l-5-6 7-7Z" />
+          <path d="M437 123h14c-1 48 5 94 20 130h-53c15-36 21-82 19-130Z" />
+          <path d="M418 252c-6 6-14 10-25 11l5 8h17c-4 15-10 23-20 32h98c-10-9-16-17-20-32h17l5-8c-11-1-19-5-25-11Z" />
+          <path d="M397 299c-13 10-23 10-36 11v7h165v-7c-13-1-23-1-36-11Z" />
+        </g>
+        <g stroke="#e5efe7" fill="none">
+          <path stroke-width="1.2" d="M441 34v32m6-32v32m-7 16v24m8-24v24m-7 18c0 55-6 102-16 128m19-128v129m3-129c0 55 6 102 16 128" />
+          <path stroke-width="2" d="M435 146h19m-20 25h21m-24 26h27m-34 29h41m-66 41h91m-126 48h159M436 301v-13a8 8 0 0 1 16 0v13m-36 0 6-16a5 5 0 0 1 9 1l-3 15m44 0-6-16a5 5 0 0 0-9 1l3 15" />
+        </g>
+        <path d="M0 236h615v112H0z" fill="url(#mist)" />
+      </svg>
+    </div>
+
+    <header class="topbar">
+      <a class="brand" href="showcase.html" aria-label="HaqMera judges showcase">
+        <svg class="scales" viewBox="0 0 116 102" aria-hidden="true">
+          <path d="M58 3c4 0 6 6 4 12l-1 5c10-4 17-1 24 4 5 3 10 4 14 3l2 5c-13 2-21-9-32-7-4 1-7 2-7 6v40c0 5 7 5 7 9 6 0 11 3 12 9H35c1-6 6-9 12-9 0-4 7-4 7-9V31c0-4-3-5-7-6-11-2-19 9-32 7l2-5c4 1 9 0 14-3 7-5 14-8 24-4l-1-5c-2-6 0-12 4-12Z" fill="currentColor" />
+          <path d="M19 31 3 66h33Zm78 0L80 66h33Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2.3" />
+          <path d="M19 33v33m78-33v33" fill="none" stroke="#b98339" stroke-width="1.2" />
+          <path d="M1 66h37c-2 9-9 13-18 13S3 75 1 66Zm77 0h37c-2 9-9 13-18 13s-17-4-19-13Z" fill="currentColor" />
+          <path d="M15 102c24-16 63-17 87 0-28-9-60-9-87 0Z" fill="#ff9228" />
+        </svg>
+        <span class="brand-text">
+          <span class="wordmark">Haq<span>Mera</span></span>
+          <small>Apke Haq, Hamara Saath</small>
+        </span>
+      </a>
+      <span class="divider" aria-hidden="true"></span>
+      <div class="event">
+        <h1>DevFest Pakistan 2026</h1>
+        <span>Buildathon Showcase</span>
+      </div>
+      <div class="topbar-right">
+        <span class="judge-pill">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#f6c343" /><path d="m12 5 2 4.6 5 .5-3.8 3.3 1.1 4.9L12 15.8l-4.3 2.5 1.1-4.9L5 10.1l5-.5z" fill="#0b5d34" /></svg>
+          Judge Panel
+        </span>
+        <span class="avatar" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4" fill="#fff" /><path d="M4.5 20c1.2-4.2 4-6 7.5-6s6.3 1.8 7.5 6z" fill="#fff" /></svg>
+        </span>
+      </div>
+    </header>
+
+    <main class="stage">
+      <aside class="left">
+        <nav class="card controls" aria-labelledby="controls-title">
+          <h2 id="controls-title">
+            <svg viewBox="0 0 24 24" class="shield" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z" fill="#1f8a4c" /><path d="m8 12 3 3 5-6" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round" /></svg>
+            Judges Controls
+          </h2>
+          <div class="tabs" role="tablist" aria-labelledby="controls-title" aria-orientation="vertical">
+            <button role="tab" id="tab-preview" data-panel="preview" aria-selected="true" aria-controls="panel-preview">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5" /><path d="M10.5 18.5h3" /></svg>
+              App Preview
+            </button>
+            <button role="tab" id="tab-features" data-panel="features" aria-selected="false" aria-controls="panel-features" tabindex="-1">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="m12 2.8 2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4-4.7-4.4 6.4-.8z" /></svg>
+              Feature Highlights
+            </button>
+            <button role="tab" id="tab-project" data-panel="project" aria-selected="false" aria-controls="panel-project" tabindex="-1">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle class="fill" cx="12" cy="12" r="10" /><path class="info-mark" d="M12 11v6M12 7.2v.1" stroke="#fff" stroke-width="2.4" /></svg>
+              Project Details
+            </button>
+            <button role="tab" id="tab-tech" data-panel="tech" aria-selected="false" aria-controls="panel-tech" tabindex="-1">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" /></svg>
+              Technical Overview
+            </button>
+            <button role="tab" id="tab-score" data-panel="score" aria-selected="false" aria-controls="panel-score" tabindex="-1">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path class="fill" d="M7 3h10v5a5 5 0 0 1-10 0zM10.5 13h3v4h-3zM8 18h8v3H8z" /><path d="M7 5H4c0 3 1.2 5 3.5 5.5M17 5h3c0 3-1.2 5-3.5 5.5" /></svg>
+              Score &amp; Feedback
+            </button>
+          </div>
+        </nav>
+        <div class="card trophy">
+          <svg viewBox="0 0 192 130" aria-hidden="true">
+            <defs>
+              <linearGradient id="cup"><stop stop-color="#f3a01b" /><stop offset=".3" stop-color="#ffda63" /><stop offset=".78" stop-color="#ffbb29" /><stop offset="1" stop-color="#e49011" /></linearGradient>
+              <linearGradient id="leaf" x2=".5" y2="1"><stop stop-color="#51ad63" /><stop offset="1" stop-color="#0b6135" /></linearGradient>
+              <g id="laurel">
+                <path d="M61 108C34 101 18 85 15 59" fill="none" stroke="#247443" stroke-width="2" />
+                <path d="M15 70c-9-5-11-12-9-19 7 5 10 12 9 19Zm3-5c-6-9-5-17 0-22 6 8 5 16 0 22Zm5 17C9 82 4 73 3 67c10 2 17 7 20 15Zm0-3c-5-9-2-17 4-23 4 9 2 17-4 23Zm9 15C20 97 12 92 9 84c11 0 19 4 23 10Zm-1-4c-4-9 0-17 7-21 3 9 0 16-7 21Zm13 13c-11 6-21 3-27-4 12-3 21-2 27 4Zm-2-3c-4-10 2-17 10-20 2 10-2 17-10 20Zm15 9c-11 7-19 6-27 0 9-5 20-6 27 0Z" fill="url(#leaf)" />
+              </g>
+            </defs>
+            <ellipse cx="96" cy="119" rx="50" ry="7" fill="#483f24" opacity=".12" />
+            <use href="#laurel" />
+            <use href="#laurel" transform="translate(192 0) scale(-1 1)" />
+            <path d="M60 26H48c-12 0-12 14-6 23 6 10 13 12 24 14m66-37h12c12 0 12 14 6 23-6 10-13 12-24 14" fill="none" stroke="url(#cup)" stroke-width="8" />
+            <path d="M62 105h68v10c0 9-68 9-68 0Z" fill="#182724" />
+            <ellipse cx="96" cy="105" rx="34" ry="8" fill="#394744" />
+            <path d="M84 78h24c-6 12-3 21 10 25v4c0 4-44 4-44 0v-4c13-4 16-13 10-25Z" fill="url(#cup)" />
+            <path d="M56 17h80l-5 37c-3 21-16 32-35 32S64 75 61 54Z" fill="url(#cup)" />
+            <ellipse cx="96" cy="18" rx="40" ry="9" fill="#ffe18a" />
+            <ellipse cx="96" cy="17" rx="35" ry="5" fill="#ec980d" />
+            <path d="m96 34 6 12 14 2-10 10 2 14-12-7-12 7 2-14-10-10 14-2Z" fill="#fff0a7" stroke="#ffcf5d" stroke-width="1.5" stroke-linejoin="round" />
+          </svg>
+          <p>Evaluate Innovation<br />Support Impact</p>
+          <span class="swoosh" aria-hidden="true"></span>
+        </div>
+      </aside>
+
+      <section class="center" aria-label="Live HaqMera app">
+        <div class="phone-wrap">
+          <div class="halo" aria-hidden="true"></div>
+          <div class="phone">
+            <span class="btn btn-a" aria-hidden="true"></span>
+            <span class="btn btn-b" aria-hidden="true"></span>
+            <span class="btn btn-c" aria-hidden="true"></span>
+            <div class="screen">
+              <div class="statusbar" aria-hidden="true">
+                <span>9:41</span>
+                <span class="island"></span>
+                <span class="sys"><i></i><i></i><i></i><i></i><svg viewBox="0 0 16 12"><path d="M1 3a11 11 0 0 1 14 0M4 6a6 6 0 0 1 8 0M7 9a2 2 0 0 1 2 0" /></svg><b></b></span>
+              </div>
+              <div class="viewport">
+                <iframe
+                  id="app-frame"
+                  name="haqmera-preview"
+                  title="HaqMera app, live and interactive"
+                  src="/"
+                  allow="microphone; autoplay; geolocation; clipboard-write"
+                ></iframe>
+              </div>
+              <div class="loading" id="loading">
+                <p id="loading-message" role="status">Loading the live app…</p>
+                <button class="ghost" id="retry-phone" type="button" hidden>Reload preview</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <aside class="right">
+        <section class="preview-panel" id="panel-preview" role="tabpanel" aria-labelledby="tab-preview" tabindex="0">
+          <div class="card panel live-card">
+            <h2 class="panel-title">
+              <svg viewBox="0 0 32 24" aria-hidden="true"><path d="M1 12C5 5 10 2 16 2s11 3 15 10c-4 7-9 10-15 10S5 19 1 12z" fill="#0b5d34" /><circle cx="16" cy="12" r="6" fill="#fff" /><circle cx="16" cy="12" r="3.4" fill="#0b5d34" /></svg>
+              Live App Preview
+            </h2>
+            <p class="lede">Explore the HaqMera app experience as a worker.</p>
+            <ul class="checks">
+              <li>Voice-First Assistant</li>
+              <li>Worker Rights Information</li>
+              <li>Wage Records</li>
+              <li>Nearby Help &amp; More</li>
+            </ul>
+            <hr />
+            <a class="fullscreen" href="/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5M4 4l6 6M20 4l-6 6M4 20l6-6M20 20l-6-6" /></svg>
+              Open in Full Screen
+            </a>
+          </div>
+          <div class="card panel demo" aria-labelledby="demo-title">
+            <div class="demo-heading">
+              <h3 id="demo-title">Demo login</h3>
+              <div class="langs" role="group" aria-label="App language">
+                <button data-lang="ur" lang="ur" aria-pressed="false">اردو</button>
+                <button data-lang="pa" lang="pa-Arab" aria-pressed="false">پنجابی</button>
+                <button data-lang="en" aria-pressed="true">English</button>
+              </div>
+            </div>
+            <div id="demo-body"><p class="pending">Loading demo account…</p></div>
+            <h3 id="jumps-title">Quick navigation</h3>
+            <div class="jumps" role="group" aria-labelledby="jumps-title">
+              <button data-screen="home">Home</button>
+              <button data-screen="assistant">Speak</button>
+              <button data-screen="diary">Diary</button>
+              <button data-screen="rights">Rights</button>
+              <button data-screen="cases">Cases</button>
+              <button data-screen="maps">Maps</button>
+            </div>
+            <p class="hint" id="navigation-status" role="status"></p>
+          </div>
+        </section>
+
+        <section class="card panel" id="panel-features" role="tabpanel" aria-labelledby="tab-features" tabindex="0" hidden>
+          <h2 class="panel-title"><span class="dot star"></span>Feature Highlights</h2>
+          <ul class="features">
+            <li><b>Voice-first assistant</b><span>Speak Urdu, Punjabi or English with Gemini Live and a safety gate.</span></li>
+            <li><b>HaqDiary wage ledger</b><span>Log work and payments. The backend calculates dues and totals.</span></li>
+            <li><b>Verified legal rights</b><span>Get plain-language answers with citations to the law.</span></li>
+            <li><b>Evidence vault + AI extraction</b><span>Workers review and confirm details AI extracts from receipts.</span></li>
+            <li><b>Complaint drafting</b><span>Workers submit drafts through verified official portals. HaqMera never auto-submits.</span></li>
+            <li><b>Case tracking</b><span>Track cases, evidence and next steps.</span></li>
+            <li><b>Nearby help</b><span>Find verified labour offices and help centres.</span></li>
+            <li><b>Push reminders</b><span>Get reminders for records and follow-ups.</span></li>
+          </ul>
+        </section>
+
+        <section class="card panel" id="panel-project" role="tabpanel" aria-labelledby="tab-project" tabindex="0" hidden>
+          <h2 class="panel-title"><span class="dot info"></span>Project Details</h2>
+          <div class="block">
+            <h3>Problem</h3>
+            <p>Workers in Pakistan’s informal economy face wage theft, often with few records to prove what they are owed.</p>
+          </div>
+          <div class="block">
+            <h3>Solution</h3>
+            <p>Workers can speak to log wages, check their rights, store evidence, draft complaints and find help.</p>
+          </div>
+          <div class="block">
+            <h3>Three AI agents</h3>
+            <ol class="agents">
+              <li><b>HaqMera Core Orchestrator</b><span>Routes each request and enforces the safety gate.</span></li>
+              <li><b>Personal Assistant Agent</b><span>Wage diary, reminders and everyday help.</span></li>
+              <li><b>Rights &amp; Resolution Agent</b><span>Verified rights, evidence, complaints and cases.</span></li>
+            </ol>
+          </div>
+          <div class="block">
+            <h3>Languages</h3>
+            <p>Urdu, Punjabi and English, by voice and text.</p>
+          </div>
+          <div class="block">
+            <h3>Privacy</h3>
+            <p>Short-lived signed URLs grant access to the private evidence vault. Workers confirm extracted details and decide whether to submit complaints.</p>
+          </div>
+        </section>
+
+        <section class="card panel" id="panel-tech" role="tabpanel" aria-labelledby="tab-tech" tabindex="0" hidden>
+          <h2 class="panel-title"><span class="dot code"></span>Technical Overview</h2>
+          <div class="block">
+            <h3>Google Cloud</h3>
+            <ul class="chips cloud-stack">
+              <li>Cloud Run · asia-south1</li>
+              <li>Gemini on Vertex AI</li>
+              <li>Gemini Live</li>
+              <li>Speech-to-Text v2 · Chirp 2</li>
+              <li>Text-to-Speech · Chirp 3 HD</li>
+              <li>Firestore</li>
+              <li class="wide">Cloud Storage · private evidence vault, signed URLs</li>
+              <li>Firebase Authentication</li>
+              <li>Vertex AI Search · legal library</li>
+              <li>Google Maps Platform</li>
+              <li>Firebase Cloud Messaging (FCM)</li>
+            </ul>
+          </div>
+          <div class="block">
+            <h3>App</h3>
+            <ul class="chips"><li>Expo / React Native web</li></ul>
+          </div>
+          <div class="block">
+            <h3>Quality</h3>
+            <div class="stats">
+              <div><strong>2,292</strong><span>backend tests</span></div>
+              <div><strong>263</strong><span>frontend browser tests</span></div>
+              <div><strong>97.9%</strong><span>live routing accuracy</span></div>
+              <div><strong>100%</strong><span>safety recall</span></div>
+            </div>
+            <p class="pass">22-step live acceptance journey passed</p>
+          </div>
+        </section>
+
+        <section class="card panel" id="panel-score" role="tabpanel" aria-labelledby="tab-score" tabindex="0" hidden>
+          <h2 class="panel-title"><span class="dot trophy-dot"></span>Score &amp; Feedback</h2>
+          <p class="notice">Scores and comments stay in this browser’s localStorage.</p>
+          <form id="score-form">
+            <div class="sliders" id="sliders"></div>
+            <div class="total">Total <strong id="total">0</strong> / <span id="score-max">50</span></div>
+            <label class="comments">Comments
+              <textarea id="comments" rows="3" placeholder="Strengths, questions, suggestions…"></textarea>
+            </label>
+            <div class="row">
+              <button type="submit" class="save">Save in this browser</button>
+              <button type="button" class="ghost" id="score-reset">Clear</button>
+            </div>
+            <p class="hint" id="score-status" role="status"></p>
+          </form>
+        </section>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <svg class="waves" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="footer-green" x2="1" y2="0"><stop stop-color="#04371f" /><stop offset="1" stop-color="#06492d" /></linearGradient>
+          <linearGradient id="footer-gold" x2="0" y2="1"><stop stop-color="#ff9128" /><stop offset="1" stop-color="#ffc44e" /></linearGradient>
+        </defs>
+        <path d="M0 23C218 44 353 109 642 111c350 3 399-28 609-77 80-19 127-21 189-4v130H0Z" fill="url(#footer-gold)" />
+        <path d="M0 52c232 11 322 53 584 59 309 11 489-30 672-48 85-8 126-16 184-10v107H0Z" fill="#118042" />
+        <path d="M0 76c178-31 349 10 549 22 257 17 498 0 696-30 75-11 140-24 195-14v106H0Z" fill="url(#footer-green)" />
+      </svg>
+      <div class="footer-text">
+        <span>HaqMera <i>|</i> DevFest Pakistan 2026</span>
+        <span class="rule" aria-hidden="true"></span>
+        <em>Empowering Workers. Building a Fairer Pakistan.</em>
+      </div>
+    </footer>
+  </body>
+</html>

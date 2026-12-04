@@ -1,0 +1,27 @@
+name: Bug report
+description: Report a reproducible problem in HaqMera.
+body:
+  - type: markdown
+    attributes:
+      value: Use fictional worker data and redact personal information, tokens and private deployment details. See `SECURITY.md` for private vulnerability reporting.
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: List the actions that trigger the problem, starting from the first relevant screen or API call.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+      description: Describe what you expected to happen and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include the commit or demo, device and browser, language or script, and relevant feature flags. Attach redacted screenshots or error messages if useful.
+    validations:
+      required: true

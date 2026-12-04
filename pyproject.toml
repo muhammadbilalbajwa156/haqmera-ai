@@ -1,0 +1,57 @@
+[project]
+name = "haqmera-backend"
+version = "0.1.0"
+description = "HaqMera AI - multilingual worker-rights agentic backend (Phase 1 orchestrator)"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.165,<1",
+    "firebase-admin>=7.8,<8",
+    "fpdf2>=2.8",
+    "google-adk>=2.15,<3",
+    "google-cloud-firestore>=2.34",
+    "google-cloud-storage>=3",
+    "google-genai>=2.34.0",
+    "httpx>=0.28.1",
+    "opentelemetry-api>=1.45.2",
+    "opentelemetry-exporter-gcp-trace>=1.15.0",
+    "opentelemetry-sdk>=1.45.2",
+    "pydantic>=2.14,<3",
+    "pydantic-settings>=2.16",
+    "sse-starlette>=3.7",
+    "uharfbuzz>=0.45",
+    "uvicorn[standard]>=0.55",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2",
+    "pytest-asyncio>=1.5.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["backend"]
+testpaths = ["backend/tests", "backend/tests_a", "backend/tests_b", "backend/tests_p2", "backend/tests_p3", "backend/tests_p45", "backend/tests_p6", "backend/tests_p7", "backend/tests_setup"]
+asyncio_mode = "auto"
+markers = [
+  "live: calls real Gemini / GCP (needs credentials; excluded by default)",
+  "security: security / isolation tests",
+]
+addopts = "-m 'not live'"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+src = ["backend"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "ASYNC", "RUF"]
+ignore = ["S101", "RUF001", "RUF003"]  # Urdu/Punjabi text uses Arabic-script punctuation by design
+
+[tool.ruff.lint.per-file-ignores]
+"backend/tests/**" = ["S", "B"]
+"backend/evaluations/**" = ["S"]
+# Worker-facing copy: full sentences in Urdu/Punjabi/English are kept on one line for translators.
+"backend/haqmera/core/localization.py" = ["E501"]
+"backend/haqmera/assistant/copy.py" = ["E501"]
