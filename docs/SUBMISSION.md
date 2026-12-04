@@ -35,9 +35,9 @@ Three agents coordinate language, personal records, and rights guidance. Gemini 
 | Form field | Value |
 | --- | --- |
 | GitHub repository | `<GITHUB_URL>` |
-| Deployed app | https://haqmera-preview.vercel.app |
+| Deployed app | Shared with judges in the submission form |
 | Demo video | [YouTube](https://youtu.be/Gn5sJ2dPTMw) · [Google Drive](https://drive.google.com/file/d/14-y93kBscrZI0onVSU0f153kh1nSw7vM/view) |
-| Judges' showcase, where the form accepts a supporting link | https://haqmera-preview.vercel.app/judges |
+| Judges' showcase | Shared with judges in the submission form |
 | Google Cloud credits proof | Owner uploads the Google Cloud credits screenshot to the form. Crop or redact private identifiers, email addresses and unrelated billing details. |
 
 ### How Google Cloud credits are used

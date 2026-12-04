@@ -3,7 +3,7 @@
 ## Start here
 
 - [Local quick start](../README.md#quick-start) and [contributor workflow](../CONTRIBUTING.md)
-- [Buildathon submission](SUBMISSION.md), [judges’ showcase](https://haqmera-preview.vercel.app/judges) and [worker demo walkthrough](DEMO_PHASE45.md)
+- [Buildathon submission](SUBMISSION.md), judges’ showcase and [worker demo walkthrough](DEMO_PHASE45.md)
 
 ## Architecture & agents
 

@@ -1,43 +1,83 @@
-# HaqMera AI · حق میرا
+<div align="center">
 
-[![Apache-2.0 license](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
-[![GitHub Actions CI](https://img.shields.io/badge/CI-GitHub_Actions-2088FF?logo=githubactions&logoColor=white)](.github/workflows/ci.yml)
-[![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](pyproject.toml)
-[![Tests](https://img.shields.io/badge/tests-2%2C636_passing-2EA44F)](docs/TESTING.md)
-[![Node.js 22](https://img.shields.io/badge/Node.js-22-339933?logo=nodedotjs&logoColor=white)](mobile/package.json)
+# حق میرا · HaqMera AI
 
-**A voice-first worker-rights assistant for Pakistani daily-wage and informal workers.** Speak or type in Urdu, Shahmukhi Punjabi, or English to record work and pay. Review proposed changes before saving, check what’s owed against your work agreement, and use verified sources to prepare a complaint you can submit yourself. The assistant also accepts Roman Urdu and Roman Punjabi input.
+### Your wages. Your rights. In your own voice.
 
-GDG DevFest Pakistan 2026 Buildathon · Agents of Change
+**A voice-first assistant that helps Pakistan's daily-wage workers record their work and pay, know what they are owed, and understand their rights — by speaking Urdu, Punjabi or English.**
 
-**Demo video:** [YouTube](https://youtu.be/Gn5sJ2dPTMw) · [Google Drive](https://drive.google.com/file/d/14-y93kBscrZI0onVSU0f153kh1nSw7vM/view) · [Submission and walkthrough](docs/SUBMISSION.md)
+[![Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+![Gemini](https://img.shields.io/badge/Gemini-Live_voice-8E75B2?logo=googlegemini&logoColor=white)
+![Cloud Run](https://img.shields.io/badge/Google_Cloud-Run_·_Firestore_·_Firebase-4285F4?logo=googlecloud&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-React_Native-000020?logo=expo&logoColor=white)
+![Languages](https://img.shields.io/badge/languages-اردو_·_پنجابی_·_English-2EA44F)
 
-### Three ways to try it
+**GDG DevFest Pakistan 2026 Buildathon · Agents of Change**
 
-| Preview | Who it is for | Link |
-| --- | --- | --- |
-| **Project overview** | Anyone: what HaqMera does, screenshots, architecture and setup | This README and [docs/](docs/README.md) |
-| **Full app from zero** | Anyone: create a new account and use every feature from an empty profile | [haqmera-preview.vercel.app](https://haqmera-preview.vercel.app) |
-| **Judges’ phone preview** | Judges: the app inside a phone frame with full control, plus a walkthrough | [haqmera-preview.vercel.app/judges](https://haqmera-preview.vercel.app/judges) |
+▶️ **[Watch the demo video](https://youtu.be/Gn5sJ2dPTMw)**
 
-**Voice:** the assistant is a live conversation. Tap the mic once, speak, and it answers out loud; tap again to stop. If the live line drops, your next question is answered the record-and-reply way without changing modes. Common questions about your own pay, profile and the app are answered instantly from a reviewed answer bank with about 1,950 pre-recorded Urdu, Punjabi and English clips.
+</div>
 
-**Tested:** 2,352 backend tests and 284 browser tests pass, and profile setup, the voice assistant and Gemini Live were verified on the live app in all three languages. [Test report](docs/TESTING.md)
+---
 
-| Voice profile setup · Urdu | Pay overview · English | Voice assistant · Punjabi | Rights guidance · Urdu |
-| --- | --- | --- | --- |
-| <img src="docs/images/ur-11-voice-onboarding.png" width="185" alt="Urdu voice profile setup: the assistant confirms the spoken name and asks the next question"> | <img src="docs/images/en-02-home.png" width="185" alt="Pay dashboard showing received and expected wages"> | <img src="docs/images/pa-03-assistant.png" width="185" alt="Shahmukhi Punjabi assistant with microphone and text controls"> | <img src="docs/images/ur-05-rights.png" width="185" alt="Urdu rights screen with employment and wage topics"> |
+## The problem
 
-## Voice agent: measured improvement
+Millions of construction workers, domestic workers, farm hands and labourers in Pakistan are paid in cash, by the day, with no written record. When an employer pays less or not at all, the worker has nothing to show — and most legal help is in English, on paper, and hard to read.
 
-Same 18 spoken and typed questions (Urdu, Punjabi, English) run against the live app before and after the final voice work:
+## What HaqMera does
+
+| | |
+| --- | --- |
+| 🎙️ **Talk, don't type** | Tap the mic once and have a real conversation. The assistant answers out loud in Urdu, Shahmukhi Punjabi or English, and understands Roman Urdu too. |
+| 📒 **HaqDiary** | Record attendance, hours and payments by voice. Nothing is saved until the worker says yes. |
+| 💰 **Know what you're owed** | Pay is worked out from the agreed wage and recorded days — received, expected and outstanding. |
+| ⚖️ **Verified rights** | Answers about wages and labour law come only from verified Punjab sources, with the source shown. No invented laws. |
+| 📝 **Complaint help** | Gathers evidence and prepares a complaint draft the worker reviews and submits themselves. Nothing is sent automatically. |
+| 📍 **Help nearby** | Finds labour offices and legal help close to the worker. |
+| 📄 **Reports** | A monthly earnings report the worker can download and show. |
+
+## Screenshots
+
+| Voice profile setup · Urdu | Pay overview · English | Voice assistant · Punjabi |
+| :---: | :---: | :---: |
+| <img src="docs/images/ur-11-voice-onboarding.png" width="220" alt="Urdu voice profile setup"> | <img src="docs/images/en-02-home.png" width="220" alt="Pay dashboard"> | <img src="docs/images/pa-03-assistant.png" width="220" alt="Punjabi voice assistant"> |
+| **Rights guidance · Urdu** | **Complaint help · English** | **Help nearby · Punjabi** |
+| <img src="docs/images/ur-05-rights.png" width="220" alt="Urdu rights screen"> | <img src="docs/images/en-07-complaints.png" width="220" alt="Complaint preparation"> | <img src="docs/images/pa-08-maps.png" width="220" alt="Help nearby map"> |
+
+## Three agents, one conversation
+
+```mermaid
+flowchart LR
+    W["🧑‍🔧 Worker<br/>speaks or types"] --> C["<b>HaqMeraCore</b><br/>orchestrator<br/>language · safety · routing"]
+    C --> P["<b>Personal Assistant</b><br/>profile · wages · HaqDiary<br/>reports · app help"]
+    C --> R["<b>Rights & Resolution</b><br/>verified law · evidence<br/>complaint drafts · cases"]
+    P --> A["✅ Worker approves<br/>every change"]
+    R --> A
+```
+
+- **HaqMeraCore** works out the language, catches emergencies, and sends each request to the right agent.
+- **Personal Assistant** handles the worker's profile, wages, diary, reports and questions about the app.
+- **Rights & Resolution** answers rights questions from verified sources and helps prepare complaints.
+
+**Safety by design:** money is never saved without an explicit yes, laws and amounts are never guessed, complaints are never sent for the worker, and personal details are kept out of logs.
+
+## Built with Google
+
+Gemini (Live voice, routing and reasoning) · Vertex AI embeddings for instant answers · Cloud Speech-to-Text and Text-to-Speech · Cloud Run · Firestore · Firebase Authentication · Cloud Storage · Secret Manager
+
+## The voice agent
+
+Common questions — "what's my daily wage?", "how do I mark attendance?", "how do I make a report?" — are answered instantly from a reviewed bank of 582 answers and 3,600+ phrasings, with about 1,950 pre-recorded clips in three languages. Everything else goes to Gemini.
+
+Same 18 spoken and typed questions, measured on the live app before and after the final voice work:
 
 | Measure | Before | After |
-| --- | --- | --- |
-| Typed answers correct | 12 / 18 | 18 / 18 |
-| Live voice answers correct | 13 / 18 | 14 / 18 (all 6 English correct; misses: 3 Punjabi, 1 Urdu) |
-| Typed replies slower than 2 s | 5 | 1 |
-| Pre-recorded answer clips | 0 | about 1,950 |
+| --- | :---: | :---: |
+| Typed answers correct | 12 / 18 | **18 / 18** |
+| Live voice answers correct | 13 / 18 | **14 / 18** |
+| Typed replies slower than 2 s | 5 | **1** |
+| Pre-recorded answer clips | 0 | **~1,950** |
 
 ## Quick start
 
@@ -94,7 +134,7 @@ FIRESTORE_EMULATOR_HOST=127.0.0.1:8150 GOOGLE_CLOUD_PROJECT=demo-haqmera make te
 
 The [dev container](.devcontainer/devcontainer.json) installs Python, uv and Node.js, runs `make setup` and forwards ports 3000 and 8000. Use the quick-start environment steps and start both services. The Codespaces browser preview can show the app and API docs. For development-token sign-in, open the Codespace in VS Code Desktop and use the private port forward at `localhost:3000`, which matches the app’s loopback sign-in check. [Codespaces port forwarding](https://docs.github.com/en/codespaces/developing-in-a-codespace/forwarding-ports-in-your-codespace?tool=vscode)
 
-## How it works
+## How it works (details)
 
 The Expo app sends worker requests to FastAPI. Cloud Run hosts the production API, Firebase Authentication verifies sign-in, and Firestore stores worker records. [Architecture](docs/ARCHITECTURE.md) · [Deployment](docs/DEPLOY.md)
 
