@@ -489,6 +489,24 @@ MORE_CHAT = [
         action="wage_check",
     ),
     K(
+        "chat.off_topic",
+        "chat",
+        [
+            "what is the weather today",
+            "will it rain tomorrow",
+            "what is the cricket score",
+            "aaj mausam kaisa hai",
+            "آج موسم کیسا ہے",
+            "کل بارش ہوگی",
+            "اج موسم کیسا اے",
+            "کرکٹ میچ کا سکور کیا ہے",
+        ],
+        "معذرت، میں موسم، کھیل یا خبروں کا نہیں بتا سکتا۔ میں صرف آپ کی ایپ، کام کے حساب اور مزدور حقوق میں مدد کرتا ہوں۔",
+        "معاف کرنا، میں موسم، کھیڈ یا خبراں بارے نئیں دس سکدا۔ میں صرف تہاڈی ایپ، کم دے حساب تے مزدور حقاں وچ مدد کردا آں۔",
+        "Sorry, I can't tell you about the weather, sports or news. I only help with the app, your work records "
+        "and workers' rights.",
+    ),
+    K(
         "chat.help",
         "chat",
         ["help", "madad", "مدد", "مدد چاہیے", "میری مدد کریں", "مدد کرو"],

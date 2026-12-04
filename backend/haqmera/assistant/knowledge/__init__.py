@@ -94,6 +94,30 @@ def routing_question(text: str) -> bool:
     return len(text) <= 160 and not _NUMBER.search(normalize_text(text)) and is_question(text)
 
 
+_SOUNDS_ALIKE = str.maketrans(
+    {"ح": "ہ", "ھ": "ہ", "ۃ": "ہ", "ة": "ہ", "ض": "ز", "ذ": "ز", "ظ": "ز", "ص": "س", "ث": "س", "ط": "ت",
+     "ق": "ک", "ك": "ک", "ع": "ا", "آ": "ا", "أ": "ا", "ے": "ی", "ئ": "ی", "ي": "ی", "ى": "ی", "ؤ": "و"}
+)
+
+
+def _fold(word: str) -> str:
+    """Spelling key that ignores letters spoken alike, so a misheard word can find the bank's spelling."""
+    return word.translate(_SOUNDS_ALIKE)
+
+
+def _one_edit(a: str, b: str) -> bool:
+    """True when a and b differ by exactly one inserted, deleted or replaced letter."""
+    if a == b or abs(len(a) - len(b)) > 1:
+        return False
+    if len(a) == len(b):
+        return sum(x != y for x, y in zip(a, b, strict=True)) == 1
+    short, long = (a, b) if len(a) < len(b) else (b, a)
+    i = 0
+    while i < len(short) and short[i] == long[i]:
+        i += 1
+    return short[i:] == long[i + 1 :]
+
+
 class KnowledgeBase:
     def __init__(self, entries: list[Entry]) -> None:
         ids = [entry.id for entry in entries]
@@ -111,6 +135,36 @@ class KnowledgeBase:
             counts.update(words)
         total = len(self._asks)
         self._idf = {word: math.log(1 + total / count) for word, count in counts.items()}
+
+    def respell(self, text: str) -> str:
+        """Swap each unknown word for the one bank word a single letter away, for misheard speech ("ورپورٹ")."""
+        if not hasattr(self, "_folded"):
+            folded: dict[str, set[str]] = {}
+            for known in self._idf:
+                folded.setdefault(_fold(known), set()).add(known)
+            self._folded = folded
+        words = text.split()
+        for i, word in enumerate(words):
+            found = tokens(word)
+            if len(found) != 1 or len(found[0]) < 3:
+                continue
+            said = _fold(found[0])
+            near = set(self._folded.get(said, ()))
+            if found[0] not in self._idf and not near and len(said) >= 4:
+                near = {known for key, group in self._folded.items() if _one_edit(key, said) for known in group}
+            near.discard(found[0])
+            if not near:
+                continue
+
+            def score(choice: str, i: int = i) -> float:
+                found = self.search(" ".join([*words[:i], choice, *words[i + 1 :]]), limit=1)
+                return found[0].score if found else 0.0
+
+            # Keep the word unless a near spelling fits a bank question better.
+            best = max(sorted(near), key=score)
+            if score(best) > score(word):
+                words[i] = best
+        return " ".join(words)
 
     def _weight(self, words: set[str]) -> float:
         return sum(self._idf.get(word, math.log(1 + len(self._asks))) for word in words)

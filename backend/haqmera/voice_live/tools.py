@@ -33,7 +33,9 @@ from haqmera.security.consent import Consent, allows
 from haqmera.storage.records import is_expired
 from haqmera.tools.number_parser import normalize_text
 from haqmera.voice.confirm import financial_readback
+from haqmera.voice.indic_script import to_urdu_script
 from haqmera.voice.spoken import without_source_excerpt
+from haqmera.voice.transcript_script import has_indic_script
 from haqmera.voice.wage_slots import voice_payment_slots
 from haqmera.voice_live.briefing import briefing_facts, wage_inputs
 from haqmera.voice_live.config import VoiceLiveSettings
@@ -126,6 +128,9 @@ def _failure(code: str) -> dict:
     return {"status": "error", "code": code}
 
 
+_RESPELLED_FIT = 0.8
+
+
 class LiveTools:
     def __init__(
         self,
@@ -147,6 +152,8 @@ class LiveTools:
         self.usage = usage
         self.emit = emit
         self.operation_scope = operation_scope
+        # Set by the bridge: awaits Cloud Speech-to-Text's Urdu-script caption of the worker's latest turn.
+        self.caption: Callable[[], Awaitable[str | None]] | None = None
 
     async def call(self, name: str, raw: dict, call_id: str) -> dict:
         # Consequential results carry backend-authored speech built only from the verified facts (O01).
@@ -196,6 +203,11 @@ class LiveTools:
         repo = self.services.repo
         key = self.language.value
         kb = knowledge_base()
+        if self.language != Language.ENGLISH and has_indic_script(question):
+            # Gemini often hears Urdu as Hindi (Devanagari) and Punjabi as Gurmukhi; the bank is in Urdu script.
+            # Use the worker's own words from this turn's caption, else a letter-by-letter rewrite.
+            caption = await self.caption() if self.caption is not None else None
+            question = caption or to_urdu_script(question)
         entry = matching_entry(kb, question)
         if legal(question) and (entry is None or not entry.fast):
             return with_say("ask_rights", await self._rights(question, ctx), self.language)
@@ -204,6 +216,11 @@ class LiveTools:
             if entry is not None:
                 break
             entry = matching_entry(kb, asked)
+        if entry is None and (respelled := kb.respell(question)) != question:
+            # Speech recognition sometimes adds or swaps one letter ("ورپورٹ" for "رپورٹ"); accept only a close fit.
+            close = kb.best(respelled, _RESPELLED_FIT)
+            if close is not None and not legal(respelled):
+                entry = matching_entry(kb, respelled, close.entry.id)
         heard = " ".join(getattr(self, "heard", "").split())
         if entry is None and heard and heard != question.strip():
             # The model sometimes rewords or translates the question; try the worker's own words from this turn.

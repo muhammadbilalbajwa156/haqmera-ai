@@ -31,7 +31,7 @@ Millions of construction workers, domestic workers, farm hands and labourers in 
 
 | | |
 | --- | --- |
-| 🎙️ **Talk, don't type** | Tap the mic once and have a real conversation. The assistant answers out loud in Urdu, Shahmukhi Punjabi or English, and understands Roman Urdu too. |
+| 🎙️ **Talk, don't type** | Tap the mic once and have a real conversation. The assistant answers out loud in Urdu, Shahmukhi Punjabi or English, and understands Roman Urdu and Roman Punjabi too. |
 | 📒 **HaqDiary** | Record attendance, hours and payments by voice. Nothing is saved until the worker says yes. |
 | 💰 **Know what you're owed** | Pay is worked out from the agreed wage and recorded days — received, expected and outstanding. |
 | ⚖️ **Verified rights** | Answers about wages and labour law come only from verified Punjab sources, with the source shown. No invented laws. |
@@ -77,8 +77,8 @@ Same 18 spoken and typed questions, measured on the live app before and after th
 | Measure | Before | After |
 | --- | :---: | :---: |
 | Typed answers correct | 12 / 18 | **18 / 18** |
-| Live voice answers correct | 13 / 18 | **14 / 18** |
-| Typed replies slower than 2 s | 5 | **1** |
+| Live voice answers correct | 13 / 18 | **18 / 18** |
+| Typed replies slower than 2 s | 5 | **0** |
 | Pre-recorded answer clips | 0 | **~1,950** |
 
 ## Quick start

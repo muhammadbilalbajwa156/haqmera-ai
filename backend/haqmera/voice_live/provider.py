@@ -31,6 +31,7 @@ def live_config(
         "Wait until the worker finishes speaking. On EVERY turn about the app or their saved details, or for "
         "small talk, call answer_app_question before speaking, even if they asked the same thing before. "
         "Set `question` to the worker's latest words verbatim, including their own language and wording. "
+        "Write Urdu and Punjabi in Urdu (Perso-Arabic) script, never in Devanagari or Gurmukhi. "
         "Never translate, summarize, reuse an earlier question, or add words from previous turns. "
         "Check the returned `question` against what they just said. If it differs, call answer_app_question "
         "with their latest words. Speak only the `say` from the matching call this turn. Never reuse a previous "

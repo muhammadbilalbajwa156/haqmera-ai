@@ -23,6 +23,7 @@ class VoiceLiveSettings(BaseSettings):
     max_connections: int = Field(default=16, ge=1, le=128)
     sessions_per_day: int = Field(default=30, ge=1)  # per worker; resets at Pakistan midnight
     caption_max_seconds: int = Field(default=15, ge=1, le=30)
+    caption_wait_seconds: float = Field(default=3.0, ge=0, le=10)
     max_turns: int = Field(default=12, ge=1, le=30)
     max_tools: int = Field(default=12, ge=1, le=30)
     max_rights_calls: int = Field(default=2, ge=0, le=5)

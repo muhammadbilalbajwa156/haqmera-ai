@@ -143,7 +143,8 @@ class Bridge:
         self.tool_phase = False
         self.recognize_caption = recognize_caption if state.language != Language.ENGLISH else None
         self.caption_audio = CaptionAudio(settings.caption_max_seconds)
-        self.caption_queue: asyncio.Queue[bytes] = asyncio.Queue(maxsize=1)
+        self.caption_queue: asyncio.Queue[tuple[bytes, asyncio.Future[str | None]]] = asyncio.Queue(maxsize=1)
+        self.caption_text: asyncio.Future[str | None] | None = None
         self.gate = (
             OutputGate(settings.gate_hold_seconds, settings.gate_chars_per_second) if settings.gate_enabled else None
         )
@@ -167,6 +168,7 @@ class Bridge:
     async def run(self, session, tools: LiveTools, reverify: Callable[[], Awaitable[None]]) -> None:
         self.session = session
         self.live_tools = tools
+        tools.caption = self.latest_caption
         tasks = [
             asyncio.create_task(self._upstream(session)),
             asyncio.create_task(self._downstream(session)),
@@ -280,6 +282,7 @@ class Bridge:
                     if starting:
                         self.state.idle_at = monotonic()
                         self.caption_audio.start()
+                        self._new_caption()
                     elif activity.voice_activity_type == "ACTIVITY_END":
                         await self._caption_end()
                     if starting or activity.voice_activity_type == "ACTIVITY_END":
@@ -320,6 +323,9 @@ class Bridge:
         for source, transcript in (("input", content.input_transcription), ("output", content.output_transcription)):
             if not transcript or not transcript.text:
                 continue
+            if source == "output" and self.state.language != Language.ENGLISH:
+                # Gemini sometimes ends an Urdu or Punjabi sentence with the Devanagari danda; show the Urdu full stop.
+                transcript.text = transcript.text.replace("\u0965", "۔").replace("\u0964", "۔")
             if source == "input":
                 # Keep what the worker actually said this turn, so a reworded bank lookup can fall back to it.
                 if (live_tools := getattr(self, "live_tools", None)) is not None:
@@ -384,47 +390,79 @@ class Bridge:
             await self.emit(event)
             self.check_budget()
 
+    async def latest_caption(self) -> str | None:
+        """The Urdu-script caption of the worker's latest turn, waiting briefly while it is being recognised."""
+        pending = self.caption_text
+        if pending is None:
+            return None
+        try:
+            async with asyncio.timeout(self.settings.caption_wait_seconds):
+                return await asyncio.shield(pending)
+        except TimeoutError:
+            return None
+
+    def _new_caption(self) -> None:
+        """Open the caption slot for a new worker turn; a tool call this turn waits on it."""
+        if self.recognize_caption is None:
+            return
+        if self.caption_text is not None and not self.caption_text.done():
+            self.caption_text.set_result(None)
+        self.caption_text = asyncio.get_running_loop().create_future()
+
     async def _caption_end(self) -> None:
         audio = self.caption_audio.end()
         if self.recognize_caption is None:
             return
+        if self.caption_text is None or self.caption_text.done():
+            self._new_caption()
+        assert self.caption_text is not None
         if not audio or self.caption_queue.full():
+            self.caption_text.set_result(None)
             await self.emit({"type": "caption_unavailable", "source": "input"})
         else:
-            self.caption_queue.put_nowait(audio)
+            self.caption_queue.put_nowait((audio, self.caption_text))
 
     async def _run_captions(self, recognize: RecognizeCaption) -> None:
+        while True:
+            audio, text = await self.caption_queue.get()
+            try:
+                await self._caption(recognize, audio, text)
+            finally:
+                if not text.done():
+                    text.set_result(None)
+
+    async def _caption(self, recognize: RecognizeCaption, audio: bytes, text: asyncio.Future[str | None]) -> None:
         usage = self.state.usage
         cap = Decimal(str(self.settings.max_estimated_usd))
-        while True:
-            audio = await self.caption_queue.get()
-            reserved = Decimal(str(recognition_reservation(len(audio) * 1000 // (2 * INPUT_RATE))))
-            if usage.caption_calls >= self.settings.max_turns or usage.known_cost + reserved >= cap:
-                await self.emit({"type": "caption_unavailable", "source": "input"})
-                continue
-            usage.caption_calls += 1
-            # Hold the upper estimate until the provider reports actual billed duration.
-            usage.estimated_caption_cost += reserved
-            try:
-                transcript = await recognize(audio)
-            except RuntimeFailure:
-                await self.emit({"type": "caption_unavailable", "source": "input"})
-                continue
-            if transcript.usage.estimated_cost_usd is not None:
-                usage.estimated_caption_cost += Decimal(str(transcript.usage.estimated_cost_usd)) - reserved
-            if transcript.status == "ok" and caption_script_matches(transcript.text, self.state.language):
-                await self.emit(
-                    {
-                        "type": "transcript",
-                        "source": "input",
-                        "text": transcript.text,
-                        "final": True,
-                        "provider": transcript.provider,
-                        "experimental": transcript.experimental,
-                    }
-                )
-            else:
-                await self.emit({"type": "caption_unavailable", "source": "input"})
+        reserved = Decimal(str(recognition_reservation(len(audio) * 1000 // (2 * INPUT_RATE))))
+        if usage.caption_calls >= self.settings.max_turns or usage.known_cost + reserved >= cap:
+            await self.emit({"type": "caption_unavailable", "source": "input"})
+            return
+        usage.caption_calls += 1
+        # Hold the upper estimate until the provider reports actual billed duration.
+        usage.estimated_caption_cost += reserved
+        try:
+            transcript = await recognize(audio)
+        except RuntimeFailure:
+            await self.emit({"type": "caption_unavailable", "source": "input"})
+            return
+        if transcript.usage.estimated_cost_usd is not None:
+            usage.estimated_caption_cost += Decimal(str(transcript.usage.estimated_cost_usd)) - reserved
+        if transcript.status == "ok" and caption_script_matches(transcript.text, self.state.language):
+            if not text.done():
+                text.set_result(transcript.text)
+            await self.emit(
+                {
+                    "type": "transcript",
+                    "source": "input",
+                    "text": transcript.text,
+                    "final": True,
+                    "provider": transcript.provider,
+                    "experimental": transcript.experimental,
+                }
+            )
+        else:
+            await self.emit({"type": "caption_unavailable", "source": "input"})
 
     async def _audio(self, blob: types.Blob) -> None:
         self.tool_phase = False
