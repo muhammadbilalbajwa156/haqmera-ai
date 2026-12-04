@@ -204,6 +204,12 @@ class LiveTools:
             if entry is not None:
                 break
             entry = matching_entry(kb, asked)
+        heard = " ".join(getattr(self, "heard", "").split())
+        if entry is None and heard and heard != question.strip():
+            # The model sometimes rewords or translates the question; try the worker's own words from this turn.
+            match = kb.fast_match(heard)
+            if match is not None and match.score == 1.0 and not legal(heard):
+                entry = matching_entry(kb, heard, match.entry.id)
         if entry is None:
             # Meaning search over the reviewed bank, then the small model among the closest entries.
             from haqmera.assistant.knowledge.semantic import smart_pick

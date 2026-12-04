@@ -166,6 +166,7 @@ class Bridge:
 
     async def run(self, session, tools: LiveTools, reverify: Callable[[], Awaitable[None]]) -> None:
         self.session = session
+        self.live_tools = tools
         tasks = [
             asyncio.create_task(self._upstream(session)),
             asyncio.create_task(self._downstream(session)),
@@ -320,11 +321,18 @@ class Bridge:
             if not transcript or not transcript.text:
                 continue
             if source == "input":
+                # Keep what the worker actually said this turn, so a reworded bank lookup can fall back to it.
+                if (live_tools := getattr(self, "live_tools", None)) is not None:
+                    if getattr(self, "heard_closed", True):
+                        live_tools.heard = ""
+                        self.heard_closed = False
+                    live_tools.heard = (live_tools.heard + transcript.text)[-500:]
                 if self.state.language != Language.ENGLISH or not caption_script_matches(
                     transcript.text, Language.ENGLISH
                 ):
                     continue
             else:
+                self.heard_closed = True
                 if self.mute_turn:
                     continue
                 if self.gate is not None:
