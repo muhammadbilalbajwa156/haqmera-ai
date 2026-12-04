@@ -11,6 +11,10 @@
     <title>HaqMera — Judges Showcase</title>
     <link rel="stylesheet" href="showcase/theme.css" />
     <script src="showcase/preview.js" defer></script>
+    <script>
+      // Judges always start the phone preview from the welcome screen.
+      try { localStorage.removeItem("haqmera.auth.v1"); } catch (e) {}
+    </script>
   </head>
   <body>
     <div class="backdrop" aria-hidden="true">

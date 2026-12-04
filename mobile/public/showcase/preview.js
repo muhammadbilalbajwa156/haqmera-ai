@@ -189,6 +189,8 @@
   }
 
   function loadFrame() {
+    // Judges always start the phone preview from the welcome screen, not a session left in this browser.
+    try { localStorage.removeItem("haqmera.auth.v1"); } catch { /* storage blocked */ }
     if (payload) frame.srcdoc = JSON.parse(payload.textContent);
     else frame.src = explicitLanguage ? `/?lang=${explicitLanguage}` : "/";
   }
