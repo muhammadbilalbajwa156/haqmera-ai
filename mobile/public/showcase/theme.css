@@ -358,12 +358,18 @@ a:focus-visible {
   transform: translateX(clamp(16px, 2.3vw, 35px));
 }
 .phone-wrap {
+  --app-width: 390;
+  --app-height: 844;
+  --bezel: 18;
+  --status-height: 51;
+  --phone-width: calc(var(--app-width) + 2 * var(--bezel));
+  --phone-height: calc(var(--app-height) + var(--status-height) + 2 * var(--bezel));
+  --fit-inset: 42px;
+  --available-height: calc(max(486px, 100svh - var(--top) - var(--foot)) - 4px);
   position: relative;
-  --w: min(95%, 365px, calc((max(486px, 100svh - var(--top) - var(--foot)) - 4px) / 2.015));
-  width: var(--w);
-  aspect-ratio: 1 / 2.015;
+  width: min(95%, 365px, calc(var(--available-height) * var(--phone-width) / var(--phone-height)));
+  aspect-ratio: var(--phone-width) / var(--phone-height);
   align-self: flex-start;
-  container-type: inline-size;
 }
 .halo {
   position: absolute;
@@ -381,12 +387,26 @@ a:focus-visible {
   border-radius: 50%;
   border: 1px solid #efb34e9f;
 }
+.phone-fit {
+  /* Keep the unscaled phone out of page overflow, with room for its shadow. */
+  position: absolute;
+  inset: calc(-1 * var(--fit-inset));
+  overflow: clip;
+  pointer-events: none;
+}
 .phone {
   position: absolute;
-  inset: 0;
-  border-radius: 15cqw;
+  top: var(--fit-inset);
+  left: var(--fit-inset);
+  width: calc(var(--phone-width) * 1px);
+  height: calc(var(--phone-height) * 1px);
+  transform: scale(var(--phone-scale, 1));
+  transform-origin: top left;
+  container-type: inline-size;
+  pointer-events: auto;
+  border-radius: 64px;
   background: linear-gradient(145deg, #999fa6, #11161b 12%, #454c56 48%, #121517 80%, #a8adb2);
-  padding: 4.2cqw;
+  padding: calc(var(--bezel) * 1px);
   box-shadow:
     0 16px 38px #15252744,
     inset 0 0 0 1px #131b22,
@@ -416,7 +436,7 @@ a:focus-visible {
 }
 .statusbar {
   flex: none;
-  height: 12cqw;
+  height: calc(var(--status-height) * 1px);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -484,7 +504,7 @@ a:focus-visible {
 }
 .loading {
   position: absolute;
-  inset: 12cqw 0 0;
+  inset: calc(var(--status-height) * 1px) 0 0;
   display: grid;
   place-content: center;
   justify-items: center;
@@ -1017,7 +1037,10 @@ hr {
     gap: 17px;
   }
   .center { padding-bottom: 6%; transform: none; }
-  .phone-wrap { --w: min(84%, 330px, max(238px, 42svh)); }
+  .phone-wrap {
+    --available-height: calc(100svh - 30px);
+    width: min(84%, 330px, calc(var(--available-height) * var(--phone-width) / var(--phone-height)));
+  }
   .halo { inset-inline: -7%; }
   .left, .right { padding: 0; }
   .left { gap: 10px; }

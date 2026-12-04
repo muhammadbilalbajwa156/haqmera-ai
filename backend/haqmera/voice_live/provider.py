@@ -75,7 +75,12 @@ def live_config(
         realtime_input_config={
             "activity_handling": "START_OF_ACTIVITY_INTERRUPTS",
             # Workers often pause mid-sentence to think; a longer pause avoids answering half a question.
-            "automatic_activity_detection": {"silence_duration_ms": 1100, "prefix_padding_ms": 300},
+            # Low start sensitivity: background noise or the app's own voice through the speaker must not cut a reply off.
+            "automatic_activity_detection": {
+                "silence_duration_ms": 1100,
+                "prefix_padding_ms": 300,
+                "start_of_speech_sensitivity": "START_SENSITIVITY_LOW",
+            },
         },
         session_resumption=types.SessionResumptionConfig(handle=handle) if resumable else None,
         # Output tokens include the spoken audio, so a low cap cut answers off mid-sentence; a small sliding

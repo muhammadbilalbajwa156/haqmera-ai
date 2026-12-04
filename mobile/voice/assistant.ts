@@ -380,12 +380,12 @@ export class VoiceAssistant {
   }
 
   private onLiveClose(code: number) {
-    this.stopAudio();
+    if (code !== 1000) this.stopAudio();
     this.stopCapture();
     this.flush("input");
     this.clearOutput();
     this.closeLive();
-    this.patch({ status: "idle", busy: false });
+    this.patch({ status: this.state.status === "speaking" ? "speaking" : "idle", busy: false });
     if (code === 1000) return;
     if (code === 4401) this.notice("signIn");
     else if (code === 4408) this.notice("limit");
@@ -417,7 +417,7 @@ export class VoiceAssistant {
       this.liveBytes += frame.byteLength;
     }
     if (!this.canPlay(this.language, true)) return;
-    if (this.audio.playPcm([frame], this.playbackFinished)) this.patch({ status: "speaking" });
+    if (this.audio.playPcm([frame], this.playbackFinished, true)) this.patch({ status: "speaking" });
   }
 
   private onLive(event: LiveEvent, sessionId: string) {
@@ -432,7 +432,9 @@ export class VoiceAssistant {
       }
       case "speech":
         if (event.active) this.discardLiveOutput = false;
-        this.patch({ status: event.active ? "listening" : "processing" });
+        if (event.active || this.state.status !== "speaking") {
+          this.patch({ status: event.active ? "listening" : "processing" });
+        }
         break;
       case "transcript_interim":
         this.interim = event.text;
@@ -453,7 +455,7 @@ export class VoiceAssistant {
         break;
       case "turn_complete":
         if (event.awaiting_response) {
-          this.patch({ status: "processing" });
+          if (this.state.status !== "speaking") this.patch({ status: "processing" });
           break;
         }
         this.flush("input");

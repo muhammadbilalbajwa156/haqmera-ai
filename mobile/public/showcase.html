@@ -144,28 +144,30 @@
       <section class="center" aria-label="Live HaqMera app">
         <div class="phone-wrap">
           <div class="halo" aria-hidden="true"></div>
-          <div class="phone">
-            <span class="btn btn-a" aria-hidden="true"></span>
-            <span class="btn btn-b" aria-hidden="true"></span>
-            <span class="btn btn-c" aria-hidden="true"></span>
-            <div class="screen">
-              <div class="statusbar" aria-hidden="true">
-                <span>9:41</span>
-                <span class="island"></span>
-                <span class="sys"><i></i><i></i><i></i><i></i><svg viewBox="0 0 16 12"><path d="M1 3a11 11 0 0 1 14 0M4 6a6 6 0 0 1 8 0M7 9a2 2 0 0 1 2 0" /></svg><b></b></span>
-              </div>
-              <div class="viewport">
-                <iframe
-                  id="app-frame"
-                  name="haqmera-preview"
-                  title="HaqMera app, live and interactive"
-                  src="/"
-                  allow="microphone; autoplay; geolocation; clipboard-write"
-                ></iframe>
-              </div>
-              <div class="loading" id="loading">
-                <p id="loading-message" role="status">Loading the live app…</p>
-                <button class="ghost" id="retry-phone" type="button" hidden>Reload preview</button>
+          <div class="phone-fit">
+            <div class="phone">
+              <span class="btn btn-a" aria-hidden="true"></span>
+              <span class="btn btn-b" aria-hidden="true"></span>
+              <span class="btn btn-c" aria-hidden="true"></span>
+              <div class="screen">
+                <div class="statusbar" aria-hidden="true">
+                  <span>9:41</span>
+                  <span class="island"></span>
+                  <span class="sys"><i></i><i></i><i></i><i></i><svg viewBox="0 0 16 12"><path d="M1 3a11 11 0 0 1 14 0M4 6a6 6 0 0 1 8 0M7 9a2 2 0 0 1 2 0" /></svg><b></b></span>
+                </div>
+                <div class="viewport">
+                  <iframe
+                    id="app-frame"
+                    name="haqmera-preview"
+                    title="HaqMera app, live and interactive"
+                    src="/"
+                    allow="microphone; autoplay; geolocation; clipboard-write"
+                  ></iframe>
+                </div>
+                <div class="loading" id="loading">
+                  <p id="loading-message" role="status">Loading the live app…</p>
+                  <button class="ghost" id="retry-phone" type="button" hidden>Reload preview</button>
+                </div>
               </div>
             </div>
           </div>

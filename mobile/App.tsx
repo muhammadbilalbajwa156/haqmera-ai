@@ -83,7 +83,7 @@ import {
   type PageAction,
 } from "./pages";
 import { WorkflowPanel } from "./panels";
-import { usePreviewBridge } from "./previewBridge";
+import { isPreviewFrame, usePreviewBridge } from "./previewBridge";
 import {
   Welcome,
   AssistantScreen,
@@ -1453,6 +1453,7 @@ function AuthenticatedRoutes({
       ref={scroll}
       keyboardShouldPersistTaps="handled"
       bounces={false}
+      showsVerticalScrollIndicator={!isPreviewFrame()}
       contentContainerStyle={s.scrollContent}
     >
       <View style={s.canvas}>

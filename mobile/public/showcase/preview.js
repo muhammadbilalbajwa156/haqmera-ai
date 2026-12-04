@@ -140,6 +140,12 @@
 
   const $ = (id) => document.getElementById(id);
   const frame = $("app-frame");
+  const phone = frame.closest(".phone");
+  const phoneWrap = phone.closest(".phone-wrap");
+  new ResizeObserver(([entry]) => {
+    phone.style.setProperty("--phone-scale", entry.contentRect.width / phone.offsetWidth);
+  }).observe(phoneWrap);
+
   const origin = window.origin;
   const target = origin === "null" ? "*" : origin;
   const channel = Array.from(crypto.getRandomValues(new Uint32Array(4)), (value) =>

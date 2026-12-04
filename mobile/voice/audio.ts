@@ -2,7 +2,7 @@ import { enhanceVoice, micConstraints } from "./enhance";
 
 const INPUT_RATE = 16000;
 const OUTPUT_RATE = 24000;
-const MAX_QUEUED_SECONDS = 15;
+const LIVE_BUFFER_SECONDS = 0.2;
 
 // AudioWorklet runs off the UI thread. Each transferred frame is 40 ms of mono PCM16 LE.
 const workletSource = `
@@ -158,11 +158,9 @@ export class VoiceAudio {
     sink.disconnect();
   }
 
-  playPcm(frames: ArrayBuffer[], onEnd: () => void) {
+  playPcm(frames: ArrayBuffer[], onEnd: () => void, live = false) {
     const context = this.context;
-    if (!context || context.state !== "running" || this.nextPlayback - context.currentTime >= MAX_QUEUED_SECONDS) {
-      return false;
-    }
+    if (!context || context.state !== "running") return false;
     const sampleCount = frames.reduce((total, frame) => total + frame.byteLength / 2, 0);
     if (!sampleCount) return false;
     const buffer = context.createBuffer(1, sampleCount, OUTPUT_RATE);
@@ -180,7 +178,10 @@ export class VoiceAudio {
       this.sources.delete(node);
       if (!this.sources.size) onEnd();
     };
-    const start = Math.max(this.nextPlayback, context.currentTime + 0.025);
+    const now = context.currentTime;
+    const startupDelay = live ? LIVE_BUFFER_SECONDS : 0.025;
+    // Buffer startup and recovery from an underrun. While queued, keep chunks contiguous.
+    const start = this.nextPlayback > now ? this.nextPlayback : now + startupDelay;
     this.nextPlayback = start + buffer.duration;
     this.sources.add(node);
     node.start(start);

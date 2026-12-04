@@ -667,18 +667,66 @@ test.describe("Voice assistant with mocked API", () => {
   });
 
   test("schedules and replays Live PCM and drops it on interrupt", async ({ page }) => {
+    type Chunk = { start: number; now: number; duration: number; sampleRate: number };
+    type AudioFixture = Window & { pcmChunks: Chunk[]; pcmStops: number };
+    await page.addInitScript(() => {
+      const host = window as unknown as AudioFixture;
+      host.pcmChunks = [];
+      host.pcmStops = 0;
+      const { start, stop } = AudioBufferSourceNode.prototype;
+      AudioBufferSourceNode.prototype.start = function (...args: Parameters<typeof start>) {
+        const [when = 0] = args;
+        if (this.buffer) host.pcmChunks.push({ start: when, now: this.context.currentTime,
+          duration: this.buffer.duration, sampleRate: this.buffer.sampleRate });
+        start.apply(this, args);
+      };
+      AudioBufferSourceNode.prototype.stop = function (when?: number) {
+        host.pcmStops++;
+        stop.call(this, when);
+      };
+    });
+    const playback = () => page.evaluate(() => {
+      const { pcmChunks, pcmStops } = window as unknown as AudioFixture;
+      return { pcmChunks, pcmStops };
+    });
     const transport = await mockLive(page);
     await ready(page);
     await startLive(page);
     transport.socket.send(Buffer.alloc(48000));
+    transport.socket.send(Buffer.alloc(48000));
     await expect(page.getByText("Playing reply…")).toBeVisible();
+    sendEvent(transport.socket, { type: "transcript", source: "output", text: "Fictional spoken reply.", final: true });
+    sendEvent(transport.socket, { type: "turn_complete", awaiting_response: true });
     sendEvent(transport.socket, { type: "turn_complete" });
     await expect(button(page, "Repeat")).toBeEnabled();
-    await button(page, "Repeat").click();
     await expect(page.getByText("Playing reply…")).toBeVisible();
+    const { pcmChunks, pcmStops } = await playback();
+    expect(pcmStops).toBe(0);
+    expect(pcmChunks.map((chunk) => chunk.sampleRate)).toEqual([24000, 24000]);
+    const first = pcmChunks[0]!;
+    const second = pcmChunks[1]!;
+    expect(first.start - first.now).toBeGreaterThanOrEqual(0.15);
+    expect(first.start - first.now).toBeLessThanOrEqual(0.25);
+    expect(second.start).toBeCloseTo(first.start + first.duration, 6);
+    await button(page, "Repeat").click();
+    await expect.poll(async () => (await playback()).pcmChunks.length).toBe(3);
+    const beforeInterrupt = (await playback()).pcmStops;
     await button(page, "Interrupt").click();
     await expect.poll(() => transport.controls.map((event) => event.type)).toContain("interrupt");
+    expect((await playback()).pcmStops).toBeGreaterThan(beforeInterrupt);
     await expect(button(page, "Repeat")).toBeDisabled();
+  });
+
+  test("drains scheduled Live PCM when the server ends normally", async ({ page }) => {
+    const transport = await mockLive(page);
+    await ready(page);
+    await startLive(page);
+    transport.socket.send(Buffer.alloc(48000));
+    sendEvent(transport.socket, { type: "turn_complete" });
+    sendEvent(transport.socket, { type: "ended" });
+    await expect(button(page, micName)).toBeVisible();
+    await expect(page.getByText("Playing reply…")).toBeVisible();
+    await expect(page.getByText("Ready to start", { exact: true })).toBeVisible();
   });
 
   test("sends end and releases Live microphone on ending a call", async ({ page }) => {
